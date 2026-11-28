@@ -1,0 +1,949 @@
+{
+ "chapter_no": "Lesson 56",
+ "chapter_title": "नियंत्रण और समन्वय",
+ "class_label": "NCERT Class 6–12 • Science",
+ "series": "NCERT Class Lessons",
+ "subject": "Science",
+ "playlist_id": "PLGeh9EDtxKus",
+ "yt_title": "नियंत्रण और समन्वय | Neuron, Reflex Arc और Hormones | NCERT Science",
+ "yt_desc": "NCERT Science combined lesson: Control and Coordination explained in simple Hindi with daily-life examples and exam drills. Based on Class 10 Science chapter on Control and Coordination. The lesson covers the nervous system, structure of a neuron, synapse, reflex action and reflex arc, human brain and spinal cord, the endocrine system and hormones like adrenaline, insulin and thyroxine, feedback mechanism, and coordination in plants including tropisms and plant hormones like auxin, gibberellin, cytokinin and abscisic acid. Watch the full NCERT Class Lessons series on Apna Bihar Samachar Live for Class 6 to 12 Science, Social Science and more exam preparation.",
+ "thumb_file": "Brain Anatomy (Sagittal).png",
+ "scenes": [
+  {
+   "head": "आज का अध्याय — नियंत्रण और समन्वय",
+   "img_file": "Brain Anatomy (Sagittal).png",
+   "img_query": "human brain anatomy diagram",
+   "points": [
+    "शरीर की हर क्रिया पर नियंत्रण कौन रखता है",
+    "Nervous System और Hormone — दो बड़ी प्रणालियाँ",
+    "Neuron से लेकर Reflex Arc तक की यात्रा",
+    "पौधे बिना Nervous System के कैसे प्रतिक्रिया देते हैं",
+    "आज NCERT Class 10 का महत्वपूर्ण अध्याय"
+   ],
+   "text": "अपना बिहार समाचार की NCERT Class Lessons श्रृंखला में आपका स्वागत है। आज का अध्याय है नियंत्रण और समन्वय, यानी Control and Coordination। आप गर्म तवे को छूते ही हाथ क्यों हटा लेते हैं? दौड़ते समय हृदय की धड़कन क्यों बढ़ जाती है? इन सभी प्रश्नों का उत्तर इसी अध्याय में है। आज हम Neuron, Brain, Reflex Arc, Hormone और पौधों की गतियों को सरल भाषा में समझेंगे।"
+  },
+  {
+   "head": "नियंत्रण और समन्वय क्यों ज़रूरी है",
+   "img_file": "",
+   "img_query": "multicellular organism body organs coordination",
+   "points": [
+    "बहुकोशिकीय जीवों में करोड़ों कोशिकाएँ होती हैं",
+    "हर अंग को सही समय पर कार्य करना होता है",
+    "बाहरी बदलाव पर तुरंत प्रतिक्रिया चाहिए",
+    "बिना समन्वय के शरीर का संतुलन बिगड़ जाएगा",
+    "भोजन, श्वसन, गति — सबमें तालमेल आवश्यक"
+   ],
+   "text": "हमारा शरीर करोड़ों कोशिकाओं से बना एक विशाल संगठन है। हर अंग अपना अलग कार्य करता है, लेकिन सभी को मिलकर काम करना होता है। जब हम खाना देखते हैं तो मुँह में लार बनती है, हाथ आगे बढ़ता है और पेट पाचन के लिए तैयार हो जाता है। यही तालमेल नियंत्रण और समन्वय कहलाता है। यदि यह व्यवस्था न हो तो शरीर की क्रियाएँ बिखर जाएँगी।"
+  },
+  {
+   "head": "दो प्रणालियाँ — एक झलक",
+   "img_file": "",
+   "img_query": "nervous system endocrine system comparison",
+   "points": [
+    "पहली प्रणाली — Nervous System, तेज़ संकेत",
+    "दूसरी प्रणाली — Endocrine System, धीमे Hormone",
+    "दोनों मिलकर शरीर का संतुलन बनाए रखती हैं",
+    "Nervous संकेत Electrical Impulse के रूप में चलते हैं",
+    "Hormone रक्त के माध्यम से यात्रा करते हैं"
+   ],
+   "text": "जंतुओं में नियंत्रण और समन्वय का कार्य दो प्रणालियाँ मिलकर करती हैं। पहली है Nervous System, जो बिजली जैसे तेज़ संकेतों से सेकंडों में प्रतिक्रिया देती है। दूसरी है Endocrine System, जो Hormone नामक रासायनिक संदेशवाहक रक्त में छोड़ती है। Hormone का प्रभाव धीरे आता है लेकिन लंबे समय तक रहता है। आज के अध्याय में हम दोनों प्रणालियों को विस्तार से पढ़ेंगे।"
+  },
+  {
+   "head": "Nervous System — परिचय",
+   "img_file": "",
+   "img_query": "human nervous system brain spinal cord nerves",
+   "points": [
+    "Nervous System शरीर का संदेश तंत्र है",
+    "Brain, Spinal Cord और Nerves से मिलकर बना है",
+    "यह बाहर और भीतर की जानकारी एकत्र करता है",
+    "जानकारी का विश्लेषण करके आदेश भेजता है",
+    "प्रतिक्रिया मांसपेशियों और ग्रंथियों तक पहुँचती है"
+   ],
+   "text": "Nervous System को शरीर का संदेश तंत्र कहा जा सकता है। इसमें Brain, Spinal Cord और पूरे शरीर में फैली Nerves शामिल हैं। आँख, कान, नाक, जीभ और त्वचा जैसे ज्ञानेन्द्रिय वातावरण से जानकारी लेते हैं। यह जानकारी Brain तक पहुँचती है, वहाँ उसका विश्लेषण होता है और फिर मांसपेशियों को कार्य करने का आदेश मिलता है। यह पूरी प्रक्रिया एक सेकंड से भी कम समय में हो जाती है।"
+  },
+  {
+   "head": "Neuron — तंत्रिका तंत्र की इकाई",
+   "img_file": "Neuron (PSF).png",
+   "img_query": "neuron cell diagram dendrite axon",
+   "points": [
+    "Neuron Nervous System की संरचनात्मक इकाई है",
+    "यह शरीर की सबसे लंबी कोशिकाओं में से एक है",
+    "Neuron के तीन मुख्य भाग होते हैं",
+    "Dendrite, Cell Body और Axon",
+    "Neuron संकेत ग्रहण करके आगे भेजता है"
+   ],
+   "text": "Nervous System की संरचनात्मक और कार्यात्मक इकाई Neuron है, जिसे तंत्रिका कोशिका भी कहते हैं। चित्र में Neuron की संरचना देखिए — ऊपर शाखाओं जैसे Dendrite, बीच में Cell Body और लंबा Axon। कुछ Neuron एक मीटर से भी लंबे हो सकते हैं, जैसे पैर से Spinal Cord तक जाने वाले। Neuron का कार्य है — संकेत को ग्रहण करना, उसे Electrical Impulse में बदलना और अगले Neuron या मांसपेशी तक पहुँचाना।"
+  },
+  {
+   "head": "Dendrite — संकेत ग्रहण करने वाली शाखाएँ",
+   "img_file": "",
+   "img_query": "dendrite neuron branches structure",
+   "points": [
+    "Dendrite Cell Body से निकली छोटी शाखाएँ हैं",
+    "ये दूसरे Neuron से संकेत प्राप्त करती हैं",
+    "ज्ञानेन्द्रियों से भी संकेत इन्हीं तक आते हैं",
+    "संकेत यहाँ Electrical Impulse में बदलता है",
+    "अधिक शाखाएँ यानी अधिक संपर्क"
+   ],
+   "text": "Neuron के ऊपरी सिरे पर पेड़ की शाखाओं जैसी संरचनाएँ होती हैं, इन्हें Dendrite कहते हैं। Dendrite का कार्य है आसपास के Neuron या ज्ञानेन्द्रियों से जानकारी प्राप्त करना। जैसे पेड़ की जड़ें मिट्टी से जल सोखती हैं, वैसे ही Dendrite संकेत सोखते हैं। प्राप्त जानकारी यहाँ Electrical Impulse का रूप लेती है और Cell Body की ओर बढ़ती है। Dendrite जितने अधिक होंगे, Neuron उतने अधिक स्रोतों से जुड़ सकेगा।"
+  },
+  {
+   "head": "Cell Body — Neuron का केंद्र",
+   "img_file": "",
+   "img_query": "neuron cell body nucleus cyton",
+   "points": [
+    "Cell Body को Cyton भी कहते हैं",
+    "इसमें Nucleus और Cytoplasm होता है",
+    "यह कोशिका की जीवन-क्रियाएँ चलाता है",
+    "Dendrite से आया संकेत यहाँ से Axon में जाता है",
+    "Cell Body क्षतिग्रस्त हो तो Neuron मर सकता है"
+   ],
+   "text": "Neuron का मध्य भाग Cell Body कहलाता है, इसे Cyton भी कहते हैं। इसमें Nucleus होता है जो कोशिका की सभी क्रियाओं का नियंत्रण करता है। Dendrite द्वारा लाया गया Electrical Impulse Cell Body से होकर Axon की ओर बढ़ता है। Cell Body Neuron को जीवित रखने का कार्य भी करता है — यदि यह भाग नष्ट हो जाए तो पूरा Neuron कार्य करना बंद कर देता है। इसलिए Cell Body को Neuron का केंद्र माना जाता है।"
+  },
+  {
+   "head": "Axon और Myelin Sheath",
+   "img_file": "",
+   "img_query": "axon myelin sheath neuron",
+   "points": [
+    "Axon Cell Body से निकला लंबा तंतु है",
+    "यह Impulse को दूर तक ले जाता है",
+    "Myelin Sheath Axon का सुरक्षा आवरण है",
+    "Myelin संकेत की गति तेज़ करता है",
+    "यह वसा और Protein से बनी परत होती है"
+   ],
+   "text": "Cell Body से निकलने वाला लंबा, धागे जैसा भाग Axon कहलाता है। Axon का कार्य Electrical Impulse को शरीर के दूर के भागों तक पहुँचाना है। कई Axon के चारों ओर Myelin Sheath नामक एक विशेष आवरण होता है। यह आवरण बिजली के तार पर लगे Plastic के खोल की तरह रोधक का काम करता है। Myelin के कारण Impulse बहुत तेज़ी से, छलांग लगाते हुए आगे बढ़ता है और ऊर्जा की भी बचत होती है।"
+  },
+  {
+   "head": "Axon Terminal और Synaptic Knob",
+   "img_file": "",
+   "img_query": "axon terminal synaptic knob",
+   "points": [
+    "Axon के अंत में शाखाएँ निकलती हैं",
+    "प्रत्येक शाखा के सिरे पर Synaptic Knob होता है",
+    "Knob में रासायनिक पदार्थ भरे होते हैं",
+    "यहीं से संकेत अगले Neuron को मिलता है",
+    "Axon Terminal मांसपेशी से भी जुड़ सकता है"
+   ],
+   "text": "Axon अपने अंतिम सिरे पर कई छोटी शाखाओं में बँट जाता है। प्रत्येक शाखा के सिरे पर एक घुंडी जैसी संरचना होती है, जिसे Synaptic Knob कहते हैं। इस Knob के अंदर छोटी-छोटी थैलियों में विशेष रसायन भरे रहते हैं। जब Electrical Impulse यहाँ पहुँचता है तो ये रसायन बाहर निकलते हैं और संकेत को अगले Neuron तक पहुँचाते हैं। कुछ Axon सीधे मांसपेशियों से जुड़कर उन्हें सिकुड़ने का आदेश देते हैं।"
+  },
+  {
+   "head": "Electrical Impulse कैसे बनता है",
+   "img_file": "",
+   "img_query": "electrical impulse nerve signal ions",
+   "points": [
+    "उद्दीपन मिलते ही कोशिका में बदलाव आता है",
+    "आयनों की गति से विद्युत संकेत बनता है",
+    "यह संकेत Axon में तेज़ी से दौड़ता है",
+    "संकेत हमेशा एक ही दिशा में चलता है",
+    "Dendrite से Axon Terminal की ओर"
+   ],
+   "text": "जब कोई ज्ञानेन्द्रिय किसी उद्दीपन को ग्रहण करती है, तो Neuron की झिल्ली में आयनों का संतुलन बदल जाता है। इसी बदलाव से एक हल्का विद्युत संकेत बनता है, जिसे Electrical Impulse कहते हैं। यह Impulse Dendrite से शुरू होकर Cell Body और फिर Axon में दौड़ता हुआ अंत तक पहुँचता है। ध्यान रखिए — संकेत हमेशा एक ही दिशा में चलता है, कभी उल्टा नहीं लौटता। यही दिशा-नियम पूरे Nervous System को व्यवस्थित रखता है।"
+  },
+  {
+   "head": "Synapse — दो Neuron के बीच की खाई",
+   "img_file": "",
+   "img_query": "synapse gap between neurons",
+   "points": [
+    "दो Neuron आपस में सीधे जुड़े नहीं होते",
+    "उनके बीच सूक्ष्म खाई होती है — Synapse",
+    "यहाँ संकेत का रूप बदल जाता है",
+    "Electrical संकेत Chemical संकेत बन जाता है",
+    "Synapse संकेत की दिशा सुनिश्चित करता है"
+   ],
+   "text": "एक महत्वपूर्ण बात — दो Neuron आपस में भौतिक रूप से जुड़े नहीं होते। एक Neuron के Axon Terminal और अगले Neuron के Dendrite के बीच एक अत्यंत सूक्ष्म खाई होती है, जिसे Synapse कहते हैं। Electrical Impulse इस खाई को सीधे पार नहीं कर सकता। इसलिए यहाँ संकेत का रूप बदल जाता है — बिजली वाला संकेत रसायन वाला संकेत बन जाता है। Synapse यह भी सुनिश्चित करता है कि संकेत केवल आगे बढ़े, पीछे नहीं।"
+  },
+  {
+   "head": "Synapse में संकेत कैसे पार होता है",
+   "img_file": "Synapse figure.png",
+   "img_query": "synapse neurotransmitter diagram",
+   "points": [
+    "Impulse पहुँचते ही रसायन मुक्त होते हैं",
+    "ये रसायन Neurotransmitter कहलाते हैं",
+    "रसायन खाई को पार करके Dendrite तक जाते हैं",
+    "वहाँ नया Electrical Impulse बन जाता है",
+    "चित्र में Synapse की कार्यप्रणाली देखिए"
+   ],
+   "text": "चित्र में देखिए कि Synapse में क्या होता है। जब Electrical Impulse Axon Terminal तक पहुँचता है, तो Synaptic Knob से Neurotransmitter नामक रसायन निकलते हैं। ये रसायन सूक्ष्म खाई को तैरकर पार करते हैं और अगले Neuron के Dendrite पर बने विशेष स्थानों से जुड़ जाते हैं। इससे उस Neuron में नया Electrical Impulse उत्पन्न हो जाता है। इस प्रकार संकेत एक Neuron से दूसरे Neuron तक बिना रुके आगे बढ़ता रहता है।"
+  },
+  {
+   "head": "Impulse की पूरी यात्रा",
+   "img_file": "",
+   "img_query": "sensory motor neuron impulse pathway",
+   "points": [
+    "Receptor — सबसे पहले संकेत ग्रहण करता है",
+    "Sensory Neuron संकेत को केंद्र तक ले जाता है",
+    "Brain या Spinal Cord में विश्लेषण होता है",
+    "Motor Neuron आदेश लेकर लौटता है",
+    "Effector — मांसपेशी या ग्रंथि कार्य करती है"
+   ],
+   "text": "अब Impulse की पूरी यात्रा समझिए। सबसे पहले Receptor, यानी ज्ञानेन्द्रिय का विशेष भाग, उद्दीपन को ग्रहण करता है। फिर Sensory Neuron उस संकेत को Brain या Spinal Cord तक ले जाता है। वहाँ निर्णय होता है कि क्या करना है। इसके बाद Motor Neuron आदेश लेकर मांसपेशी या ग्रंथि तक पहुँचता है। अंत में Effector, यानी मांसपेशी या ग्रंथि, आवश्यक कार्य करती है — हाथ हटता है या लार बनती है।"
+  },
+  {
+   "head": "Nerves के प्रकार",
+   "img_file": "",
+   "img_query": "types of nerves sensory motor mixed",
+   "points": [
+    "Sensory Nerve — केवल संकेत ले जाने वाली",
+    "Motor Nerve — केवल आदेश ले जाने वाली",
+    "Mixed Nerve — दोनों कार्य करने वाली",
+    "Nerve कई Neuron के Axon का बंडल होती है",
+    "Spinal Nerves अधिकतर Mixed होती हैं"
+   ],
+   "text": "कई Neuron के Axon मिलकर एक बंडल बनाते हैं, जिसे Nerve कहते हैं। कार्य के आधार पर Nerves तीन प्रकार की होती हैं। Sensory Nerve केवल ज्ञानेन्द्रियों से केंद्र की ओर संकेत ले जाती है। Motor Nerve केवल केंद्र से मांसपेशियों की ओर आदेश ले जाती है। Mixed Nerve दोनों कार्य करती है। शरीर की अधिकांश Nerves, विशेषकर Spinal Nerves, Mixed प्रकार की होती हैं, इसलिए एक ही Nerve से जानकारी आती भी है और आदेश जाता भी है।"
+  },
+  {
+   "head": "Central और Peripheral Nervous System",
+   "img_file": "",
+   "img_query": "central peripheral nervous system diagram",
+   "points": [
+    "Central Nervous System — Brain और Spinal Cord",
+    "Peripheral Nervous System — सभी Nerves",
+    "CNS निर्णय लेने का केंद्र है",
+    "PNS संदेश लाने-ले जाने का मार्ग है",
+    "दोनों के बिना तंत्र अधूरा है"
+   ],
+   "text": "पूरे Nervous System को दो भागों में बाँटा जाता है। Central Nervous System में Brain और Spinal Cord आते हैं — यह निर्णय लेने और नियंत्रण का मुख्य केंद्र है। Peripheral Nervous System में वे सभी Nerves आती हैं जो CNS को शरीर के हर भाग से जोड़ती हैं। सरल शब्दों में — CNS मस्तिष्क-रूपी मुख्यालय है और PNS उसके संदेशवाहक मार्ग। दोनों भाग मिलकर ही शरीर का पूरा नियंत्रण संभव होता है।"
+  },
+  {
+   "head": "Cranial Nerves और Spinal Nerves",
+   "img_file": "",
+   "img_query": "cranial nerves spinal nerves pairs",
+   "points": [
+    "Brain से 12 जोड़ी Cranial Nerves निकलती हैं",
+    "ये आँख, कान, नाक, चेहरा आदि से जुड़ती हैं",
+    "Spinal Cord से 31 जोड़ी Spinal Nerves निकलती हैं",
+    "ये धड़, हाथ और पैरों तक जाती हैं",
+    "संख्या याद रखिए — 12 और 31, परीक्षा में पूछा जाता है"
+   ],
+   "text": "Peripheral Nervous System की Nerves की संख्या परीक्षा की दृष्टि से बहुत महत्वपूर्ण है। Brain से सीधे निकलने वाली Nerves को Cranial Nerves कहते हैं और मनुष्य में इनकी 12 जोड़ियाँ होती हैं। ये मुख्यतः सिर और चेहरे के अंगों — आँख, कान, नाक, जीभ — से जुड़ी होती हैं। Spinal Cord से निकलने वाली Spinal Nerves की 31 जोड़ियाँ होती हैं, जो धड़, भुजाओं और टाँगों तक फैली होती हैं। 12 और 31 — यह जोड़ीदार संख्या अवश्य याद कर लीजिए।"
+  },
+  {
+   "head": "Reflex Action — बिना सोचे प्रतिक्रिया",
+   "img_file": "",
+   "img_query": "reflex action touching hot object",
+   "points": [
+    "गर्म वस्तु छूते ही हाथ अपने आप हटता है",
+    "सोचने का समय ही नहीं मिलता",
+    "ऐसी त्वरित प्रतिक्रिया Reflex Action है",
+    "इसमें Brain की सीधी भूमिका नहीं होती",
+    "Reflex शरीर की सुरक्षा के लिए होता है"
+   ],
+   "text": "मान लीजिए आपका हाथ अचानक गर्म तवे से छू जाता है। आप सोचने से पहले ही हाथ पीछे खींच लेते हैं। यह त्वरित, स्वतः होने वाली प्रतिक्रिया Reflex Action कहलाती है। यदि हर छोटी घटना पर Brain सोचता, तो समय लगता और तब तक हाथ जल चुका होता। Reflex Action शरीर की एक सुरक्षा व्यवस्था है, जिसमें प्रतिक्रिया सोच-विचार के बिना, अत्यंत तेज़ी से हो जाती है। अगला Scene इसी की कार्यप्रणाली समझाएगा।"
+  },
+  {
+   "head": "Reflex Arc — Reflex का मार्ग",
+   "img_file": "",
+   "img_query": "reflex arc pathway spinal cord",
+   "points": [
+    "Reflex के संकेत का मार्ग Reflex Arc कहलाता है",
+    "Receptor से Sensory Neuron तक",
+    "फिर Spinal Cord में Relay Neuron",
+    "Motor Neuron से Effector तक",
+    "पूरी क्रिया मिलीसेकंड में पूरी होती है"
+   ],
+   "text": "Reflex Action में संकेत जिस मार्ग से यात्रा करता है, उसे Reflex Arc कहते हैं। गर्म वस्तु के उदाहरण में — त्वचा के Receptor गर्मी को ग्रहण करते हैं, Sensory Neuron संकेत को Spinal Cord तक ले जाता है। Spinal Cord में Relay Neuron संकेत को तुरंत Motor Neuron को सौंप देता है। Motor Neuron मांसपेशी को सिकुड़ने का आदेश देता है और हाथ हट जाता है। संकेत Brain तक बाद में पहुँचता है, जब दर्द का एहसास होता है।"
+  },
+  {
+   "head": "घुटने का झटका — Knee Jerk Reflex",
+   "img_file": "Patellar tendon reflex arc.png",
+   "img_query": "knee jerk reflex arc diagram",
+   "points": [
+    "चिकित्सक घुटने के नीचे हल्की चोट मारता है",
+    "पैर अपने आप आगे की ओर झटकता है",
+    "यह प्रसिद्ध Knee Jerk Reflex है",
+    "चित्र में इसका पूरा Reflex Arc दिखाया गया है",
+    "इससे Nervous System की सेहत जाँची जाती है"
+   ],
+   "text": "चित्र में Knee Jerk Reflex का पूरा मार्ग दिखाया गया है। जब चिकित्सक घुटने के नीचे Tendon पर हल्का प्रहार करता है, तो मांसपेशी खिंचती है और Sensory Neuron संकेत Spinal Cord तक ले जाता है। वहाँ से Motor Neuron तुरंत आदेश भेजता है और पैर अपने आप आगे झटक जाता है। चिकित्सक इसी परीक्षण से जानते हैं कि रोगी का Nervous System ठीक से कार्य कर रहा है या नहीं। यह Reflex Arc का सबसे प्रसिद्ध उदाहरण है।"
+  },
+  {
+   "head": "Reflex Arc — क्रम याद कीजिए",
+   "img_file": "",
+   "img_query": "reflex arc five steps sequence",
+   "points": [
+    "पहला चरण — Receptor उद्दीपन ग्रहण करता है",
+    "दूसरा — Sensory Neuron संकेत ले जाता है",
+    "तीसरा — Spinal Cord में Relay Neuron जोड़ता है",
+    "चौथा — Motor Neuron आदेश पहुँचाता है",
+    "पाँचवाँ — Effector प्रतिक्रिया करता है"
+   ],
+   "text": "परीक्षा में Reflex Arc का क्रम अक्सर पूछा जाता है, इसलिए इसे क्रम से याद कीजिए। पहला — Receptor, जो गर्मी, दबाव या दर्द को ग्रहण करता है। दूसरा — Sensory Neuron, जो संकेत को केंद्र तक ले जाता है। तीसरा — Relay Neuron, जो Spinal Cord के अंदर दोनों को जोड़ता है। चौथा — Motor Neuron, जो आदेश लेकर लौटता है। पाँचवाँ — Effector, यानी मांसपेशी या ग्रंथि, जो अंत में कार्य करती है। यह पाँच चरणों की शृंखला ही Reflex Arc है।"
+  },
+  {
+   "head": "Reflex बनाम सोची-समझी क्रिया",
+   "img_file": "",
+   "img_query": "reflex action vs voluntary action",
+   "points": [
+    "Reflex में Brain का विचार नहीं होता",
+    "सोची क्रिया में Brain निर्णय लेता है",
+    "Reflex अत्यंत तेज़ होता है",
+    "सोची क्रिया में समय लगता है",
+    "लिखना, बोलना — सोची क्रियाएँ हैं"
+   ],
+   "text": "Reflex Action और सोची-समझी क्रिया में अंतर समझना आवश्यक है। लिखना, पढ़ना, साइकिल चलाना जैसी क्रियाओं में Brain सोचकर निर्णय लेता है, इसलिए इनमें समय लगता है और अभ्यास से ये सुधरती हैं। इसके विपरीत Reflex Action में सोचने का चरण ही नहीं होता — संकेत Spinal Cord से ही लौट आता है। यही कारण है कि Reflex इतना तेज़ होता है। दोनों व्यवस्थाएँ अपने-अपने स्थान पर आवश्यक हैं — गति जहाँ चाहिए वहाँ Reflex, और विवेक जहाँ चाहिए वहाँ Brain।"
+  },
+  {
+   "head": "रोज़मर्रा के Reflex उदाहरण",
+   "img_file": "",
+   "img_query": "everyday reflex examples blinking sneezing",
+   "points": [
+    "आँख में कुछ गिरते ही पलक झपकना",
+    "तेज़ धूल से छींक और खाँसी आना",
+    "तेज़ रोशनी में आँख की पुतली सिकुड़ना",
+    "खाना देखते ही मुँह में लार आना",
+    "ये सभी शरीर की सुरक्षा व्यवस्थाएँ हैं"
+   ],
+   "text": "हमारे दैनिक जीवन में Reflex Action के अनेक उदाहरण हैं। आँख की ओर कोई वस्तु आते ही पलकें अपने आप बंद हो जाती हैं। नाक में धूल जाने पर छींक आती है और श्वासनली में कुछ अटकने पर खाँसी। तेज़ रोशनी में आँख की पुतली सिकुड़ जाती है ताकि भीतर अधिक प्रकाश न जाए। खाना देखते या सूंघते ही मुँह में लार बनने लगती है। ये सभी उदाहरण बताते हैं कि Reflex शरीर की चौबीसों घंटे चलने वाली सुरक्षा सेवा है।"
+  },
+  {
+   "head": "Brain — नियंत्रण का मुख्य केंद्र",
+   "img_file": "",
+   "img_query": "human brain main control centre",
+   "points": [
+    "Brain शरीर का सबसे महत्वपूर्ण अंग है",
+    "यह खोपड़ी के अंदर सुरक्षित रहता है",
+    "Brain ही सोचता, याद करता और निर्णय लेता है",
+    "यह सभी ज्ञानेन्द्रियों से जानकारी पाता है",
+    "Brain के तीन भाग — अगला, मध्य और पिछला"
+   ],
+   "text": "अब हम शरीर के सबसे महत्वपूर्ण अंग Brain की ओर बढ़ते हैं। Brain खोपड़ी की मज़बूत हड्डियों के अंदर सुरक्षित रहता है। सोचना, याद करना, सीखना, भावनाएँ और निर्णय — ये सभी उच्च कार्य Brain ही करता है। शरीर की सभी ज्ञानेन्द्रियाँ जानकारी Brain तक पहुँचाती हैं और Brain शरीर के हर अंग को आदेश देता है। संरचना की दृष्टि से Brain को तीन भागों में बाँटा जाता है — Forebrain, Midbrain और Hindbrain। आगे हम इन्हें एक-एक करके समझेंगे।"
+  },
+  {
+   "head": "Brain की सुरक्षा व्यवस्था",
+   "img_file": "Brain Anatomy (Sagittal).png",
+   "img_query": "brain protection skull meninges cerebrospinal fluid",
+   "points": [
+    "बाहर से मज़बूत खोपड़ी का कवच",
+    "भीतर तीन झिल्लियाँ — Meninges",
+    "झिल्लियों के बीच Cerebrospinal Fluid",
+    "यह तरल झटकों से Brain को बचाता है",
+    "चित्र में Brain और Spinal Cord की स्थिति देखिए"
+   ],
+   "text": "चित्र में Brain की स्थिति और भाग देखिए। प्रकृति ने Brain की सुरक्षा की तीन परतें बनाई हैं। सबसे बाहर खोपड़ी की मज़बूत हड्डियाँ हैं। उनके भीतर Meninges नामक तीन झिल्लियाँ Brain को लपेटे रहती हैं। इन झिल्लियों के बीच एक विशेष तरल, Cerebrospinal Fluid, भरा होता है। यह तरल गद्दी की तरह कार्य करता है और सिर पर लगने वाले झटकों को सोखकर Brain को चोट से बचाता है। इतनी सुरक्षा इसलिए, क्योंकि Brain क्षतिग्रस्त हो तो शरीर का नियंत्रण ही बिखर जाएगा।"
+  },
+  {
+   "head": "Forebrain — Cerebrum",
+   "img_file": "",
+   "img_query": "cerebrum forebrain largest part",
+   "points": [
+    "Forebrain Brain का सबसे बड़ा भाग है",
+    "इसका मुख्य भाग Cerebrum कहलाता है",
+    "Cerebrum सोचने का प्रमुख केंद्र है",
+    "यह दो गोलार्धों में बँटा होता है",
+    "मनुष्य में यह सबसे अधिक विकसित है"
+   ],
+   "text": "Brain का सबसे बड़ा और सबसे विकसित भाग Forebrain है, जिसका मुख्य हिस्सा Cerebrum कहलाता है। मनुष्य में Cerebrum इतना विकसित है कि यह Brain का अधिकांश भाग घेरता है। सोच-विचार, तर्क, योजना और निर्णय जैसे उच्च कार्य यहीं होते हैं। Cerebrum दो गोलार्धों — बाएँ और दाएँ — में बँटा होता है, जो आपस में तंतुओं से जुड़े रहते हैं। मनुष्य की बुद्धि और चेतना का केंद्र यही भाग है, इसलिए इसे सोचने वाला Brain कहा जाता है।"
+  },
+  {
+   "head": "Cerebrum के कार्य-क्षेत्र",
+   "img_file": "",
+   "img_query": "cerebrum sensory motor association areas",
+   "points": [
+    "Sensory Area — संवेदनाएँ ग्रहण करता है",
+    "Motor Area — मांसपेशियों को आदेश देता है",
+    "Association Area — जानकारी जोड़ता है",
+    "स्मृति और बुद्धि भी Cerebrum से जुड़ी है",
+    "भाषा और भाषा-समझ के केंद्र भी यहीं हैं"
+   ],
+   "text": "Cerebrum के अंदर कार्य के आधार पर अलग-अलग क्षेत्र होते हैं। Sensory Area आँख, कान और त्वचा से आई संवेदनाओं को ग्रहण करता है — देखना, सुनना, स्पर्श पहचानना यहीं होता है। Motor Area शरीर की मांसपेशियों को गति का आदेश देता है। Association Area विभिन्न जानकारियों को जोड़कर अर्थ निकालता है — जैसे किसी चेहरे को पहचानना या पुरानी याद से जोड़ना। स्मृति, बुद्धि, भाषा और भावनाओं के केंद्र भी Cerebrum में ही स्थित हैं।"
+  },
+  {
+   "head": "Hypothalamus — शरीर की ज़रूरतों का केंद्र",
+   "img_file": "",
+   "img_query": "hypothalamus hunger thirst temperature",
+   "points": [
+    "Hypothalamus Forebrain का छोटा पर महत्वपूर्ण भाग है",
+    "यह भूख और प्यास का केंद्र है",
+    "शरीर का तापमान नियंत्रित रखता है",
+    "यह Brain को Hormone तंत्र से जोड़ता है",
+    "Pituitary Gland इसी के नीचे स्थित है"
+   ],
+   "text": "Forebrain के निचले भाग में स्थित Hypothalamus आकार में छोटा है, परंतु कार्य में अत्यंत महत्वपूर्ण है। भूख लगना, प्यास लगना और शरीर का तापमान स्थिर रखना — ये कार्य Hypothalamus से जुड़े हैं। जब शरीर का तापमान बढ़ता है तो यही केंद्र पसीना निकालने की प्रक्रिया शुरू करता है। Hypothalamus Nervous System और Endocrine System के बीच सेतु का काम भी करता है, क्योंकि इसके ठीक नीचे Master Gland कही जाने वाली Pituitary Gland स्थित होती है।"
+  },
+  {
+   "head": "Midbrain के कार्य",
+   "img_file": "",
+   "img_query": "midbrain functions pupil reflex",
+   "points": [
+    "Midbrain Forebrain और Hindbrain को जोड़ता है",
+    "यह कुछ Reflex क्रियाओं का केंद्र है",
+    "आँख की पुतली का आकार इससे नियंत्रित होता है",
+    "सिर और आँखों की कुछ गतियाँ भी यहीं से",
+    "यह Brain Stem का ऊपरी भाग है"
+   ],
+   "text": "Brain का मध्य भाग Midbrain कहलाता है। यह Forebrain को Hindbrain से जोड़ने का कार्य करता है। Midbrain कुछ अनैच्छिक और Reflex प्रकार की क्रियाओं का केंद्र है — जैसे प्रकाश के अनुसार आँख की पुतली का छोटा-बड़ा होना और ध्वनि की ओर सिर व आँखों का मुड़ना। ये क्रियाएँ सोचकर नहीं होतीं, फिर भी Brain के माध्यम से होती हैं। Midbrain, Pons और Medulla को मिलाकर Brain Stem कहा जाता है, जो Brain को Spinal Cord से जोड़ता है।"
+  },
+  {
+   "head": "Cerebellum — संतुलन का केंद्र",
+   "img_file": "",
+   "img_query": "cerebellum balance posture coordination",
+   "points": [
+    "Cerebellum Hindbrain का बड़ा भाग है",
+    "यह शरीर का संतुलन बनाए रखता है",
+    "मांसपेशियों की गतियों में सटीकता लाता है",
+    "चलना, दौड़ना, साइकिल चलाना इससे संभव है",
+    "शरीर की मुद्रा (Posture) भी यही संभालता है"
+   ],
+   "text": "Hindbrain का एक प्रमुख भाग Cerebellum है, जो Cerebrum के नीचे पीछे की ओर स्थित होता है। Cerebellum का मुख्य कार्य शरीर का संतुलन और मांसपेशियों की गतियों का समन्वय है। जब आप सीधी रेखा पर चलते हैं, साइकिल चलाते हैं या एक पैर पर खड़े होते हैं, तो संतुलन Cerebellum ही बनाए रखता है। यह मांसपेशियों की क्रियाओं को इतना सटीक बनाता है कि हाथ ठीक लक्ष्य तक पहुँचता है। Cerebellum क्षतिग्रस्त हो तो चाल लड़खड़ाने लगती है।"
+  },
+  {
+   "head": "Medulla — जीवन-क्रियाओं का केंद्र",
+   "img_file": "",
+   "img_query": "medulla involuntary actions blood pressure",
+   "points": [
+    "Medulla Hindbrain का अंतिम भाग है",
+    "यह अनैच्छिक क्रियाओं को नियंत्रित करता है",
+    "रक्तचाप और श्वसन का नियंत्रण यहीं से",
+    "लार बनना और उल्टी भी Medulla से जुड़े हैं",
+    "Medulla Spinal Cord से जुड़ता है"
+   ],
+   "text": "Medulla Hindbrain का वह भाग है जो सीधे Spinal Cord से जुड़ता है। शरीर की अनेक अनैच्छिक क्रियाएँ — जो हमारे सोचने से नहीं होतीं — Medulla द्वारा नियंत्रित होती हैं। रक्तचाप का संतुलन, श्वसन की गति, निगलना, लार का बनना, खाँसी, छींक और उल्टी — ये सभी Medulla के नियंत्रण में हैं। ये क्रियाएँ जीवन के लिए इतनी आवश्यक हैं कि इन्हें सोच-विचार पर नहीं छोड़ा जा सकता। इसीलिए Medulla को जीवन-क्रियाओं का केंद्र कहा जाता है।"
+  },
+  {
+   "head": "Pons और Brain Stem",
+   "img_file": "",
+   "img_query": "pons brain stem structure",
+   "points": [
+    "Pons Medulla के ऊपर स्थित भाग है",
+    "यह Brain के भागों के बीच संकेत पहुँचाता है",
+    "नींद से जुड़ी कुछ क्रियाएँ भी Pons से हैं",
+    "Midbrain, Pons, Medulla — मिलकर Brain Stem",
+    "Brain Stem Brain को Spinal Cord से जोड़ता है"
+   ],
+   "text": "Hindbrain में Cerebellum और Medulla के साथ एक और भाग होता है — Pons। Pons का अर्थ है पुल, और यह सचमुच Brain के विभिन्न भागों के बीच संकेतों के आदान-प्रदान का पुल है। यह Cerebellum के दोनों गोलार्धों को भी जोड़ता है। Midbrain, Pons और Medulla को सम्मिलित रूप से Brain Stem कहते हैं। शरीर से आने-जाने वाले लगभग सभी संकेत Brain Stem से होकर गुजरते हैं, इसलिए यह भाग अत्यंत महत्वपूर्ण है।"
+  },
+  {
+   "head": "Spinal Cord — संरचना और कार्य",
+   "img_file": "",
+   "img_query": "spinal cord structure functions",
+   "points": [
+    "Spinal Cord रीढ़ की हड्डी के अंदर स्थित है",
+    "यह Brain से नीचे की ओर लंबी रज्जु है",
+    "Spinal Cord Reflex का केंद्र है",
+    "यह Brain और शरीर के बीच सेतु है",
+    "इसकी क्षति से अंगों का नियंत्रण खो सकता है"
+   ],
+   "text": "Spinal Cord Brain के Medulla से शुरू होकर रीढ़ की हड्डियों के अंदर नीचे तक जाती एक लंबी, बेलनाकार संरचना है। इसके दो मुख्य कार्य हैं। पहला — यह शरीर से आने वाले संकेतों को Brain तक और Brain के आदेशों को शरीर तक पहुँचाती है। दूसरा — यह स्वयं अनेक Reflex Actions का केंद्र है, जैसे गर्म वस्तु से हाथ हटाना। Spinal Cord की चोट गंभीर होती है, क्योंकि इससे नीचे के अंगों का Brain से संपर्क टूट सकता है।"
+  },
+  {
+   "head": "मांसपेशियाँ कार्य कैसे करती हैं",
+   "img_file": "",
+   "img_query": "muscle contraction protein shape change",
+   "points": [
+    "आदेश मिलते ही मांसपेशी कोशिकाएँ सक्रिय होती हैं",
+    "विशेष Protein अपना आकार बदलते हैं",
+    "आकार बदलने से कोशिका छोटी हो जाती है",
+    "कोशिकाओं के सिकुड़ने से मांसपेशी सिकुड़ती है",
+    "इसी से शरीर में गति उत्पन्न होती है"
+   ],
+   "text": "एक रोचक प्रश्न — Motor Neuron का आदेश पाकर मांसपेशी सिकुड़ती कैसे है? मांसपेशी कोशिकाओं में विशेष Protein होते हैं। जब Electrical Impulse मांसपेशी तक पहुँचता है, तो ये Protein अपना आकार और व्यवस्था बदल लेते हैं। इससे कोशिका लंबाई में छोटी हो जाती है। लाखों कोशिकाओं के एक साथ सिकुड़ने से पूरी मांसपेशी सिकुड़ती है और हड्डी खिंचकर गति उत्पन्न होती है। अर्थात अंतिम कार्य रासायनिक ऊर्जा के यांत्रिक कार्य में बदलने से होता है।"
+  },
+  {
+   "head": "Nervous System — त्वरित जाँच",
+   "img_file": "",
+   "img_query": "nervous system quick revision questions",
+   "points": [
+    "प्रश्न — Neuron की इकाई कौन-सी है",
+    "प्रश्न — Reflex में Brain क्यों शामिल नहीं",
+    "प्रश्न — Cerebellum का कार्य क्या है",
+    "प्रश्न — Medulla कौन-सी क्रियाएँ चलाता है",
+    "उत्तर अगले भागों से मिलान कीजिए"
+   ],
+   "text": "आइए अब तक के भाग की त्वरित जाँच कर लें। पहला प्रश्न — Nervous System की संरचनात्मक इकाई क्या है? उत्तर है Neuron। दूसरा — Reflex Action में Brain सीधे क्यों शामिल नहीं होता? क्योंकि गति के लिए संकेत Spinal Cord से ही लौट आता है। तीसरा — Cerebellum का कार्य है संतुलन और गतियों का समन्वय। चौथा — Medulla रक्तचाप, श्वसन और लार जैसी अनैच्छिक क्रियाएँ नियंत्रित करता है। यदि ये उत्तर स्पष्ट हैं, तो Nervous System का भाग आपका पक्का हो गया है।"
+  },
+  {
+   "head": "Endocrine System — रासायनिक संदेशवाहक",
+   "img_file": "",
+   "img_query": "endocrine glands hormones bloodstream",
+   "points": [
+    "कुछ ग्रंथियाँ रसायन सीधे रक्त में छोड़ती हैं",
+    "ये रसायन Hormone कहलाते हैं",
+    "ऐसी ग्रंथियाँ Endocrine Glands कहलाती हैं",
+    "इनमें नलिकाएँ नहीं होतीं — Ductless Glands",
+    "Hormone लक्ष्य अंग तक रक्त से पहुँचता है"
+   ],
+   "text": "अब अध्याय का दूसरा बड़ा भाग — Endocrine System। शरीर में कुछ विशेष ग्रंथियाँ ऐसे रसायन बनाती हैं जो सीधे रक्त में मिल जाते हैं। इन रसायनों को Hormone कहते हैं और इन्हें बनाने वाली ग्रंथियों को Endocrine Glands या नलिकाविहीन ग्रंथियाँ कहा जाता है। Hormone रक्त के साथ बहकर अपने लक्ष्य अंग तक पहुँचता है और वहाँ धीमा लेकिन स्थायी प्रभाव डालता है। वृद्धि, विकास और शरीर का आंतरिक संतुलन इन्हीं Hormone पर निर्भर करता है।"
+  },
+  {
+   "head": "Hormone बनाम Nervous संकेत",
+   "img_file": "",
+   "img_query": "hormone vs nervous signal speed duration",
+   "points": [
+    "Nervous संकेत — अत्यंत तेज़, क्षणिक प्रभाव",
+    "Hormone — धीमा प्रसार, लंबे समय का प्रभाव",
+    "Nervous संकेत निश्चित मार्ग से जाता है",
+    "Hormone रक्त से पूरे शरीर में फैलता है",
+    "दोनों का लक्ष्य एक — समन्वित कार्य"
+   ],
+   "text": "Nervous संकेत और Hormone की तुलना परीक्षा में अक्सर पूछी जाती है। Nervous संकेत Electrical Impulse के रूप में निश्चित Nerve मार्ग से जाता है — यह अत्यंत तेज़ होता है, परंतु प्रभाव क्षण भर का होता है। इसके विपरीत Hormone रक्त में घुलकर धीरे-धीरे फैलता है, इसलिए प्रभाव देर से शुरू होता है, किंतु लंबे समय तक बना रहता है। Hormone केवल उन्हीं कोशिकाओं पर कार्य करता है जिन पर उसके विशेष ग्राही होते हैं। दोनों प्रणालियाँ एक-दूसरे की पूरक हैं।"
+  },
+  {
+   "head": "Pituitary Gland — Master Gland",
+   "img_file": "",
+   "img_query": "pituitary gland master gland",
+   "points": [
+    "Pituitary Brain के नीचे स्थित छोटी ग्रंथि है",
+    "यह अनेक Hormone बनाती है",
+    "इसके Hormone अन्य ग्रंथियों को नियंत्रित करते हैं",
+    "इसीलिए इसे Master Gland कहते हैं",
+    "Growth Hormone भी यहीं से निकलता है"
+   ],
+   "text": "Endocrine ग्रंथियों में सबसे प्रमुख है Pituitary Gland, जो Brain के नीचे Hypothalamus से जुड़ी होती है। यह मटर के दाने जितनी छोटी है, लेकिन इसके Hormone शरीर की अनेक अन्य ग्रंथियों — Thyroid, Adrenal आदि — की क्रिया को नियंत्रित करते हैं। इसी कारण Pituitary को Master Gland कहा जाता है। इसका एक प्रमुख Hormone है Growth Hormone, जो शरीर की वृद्धि को नियंत्रित करता है। आगे हम इसी Hormone के असंतुलन के प्रभाव देखेंगे।"
+  },
+  {
+   "head": "Growth Hormone — कमी और अधिकता",
+   "img_file": "",
+   "img_query": "growth hormone dwarfism gigantism",
+   "points": [
+    "बचपन में कमी से वृद्धि रुक जाती है",
+    "ऐसे व्यक्ति का कद छोटा रह जाता है — Dwarfism",
+    "अधिकता से शरीर असामान्य रूप से बड़ा होता है",
+    "इस स्थिति को Gigantism कहते हैं",
+    "Hormone का संतुलन ही स्वास्थ्य है"
+   ],
+   "text": "Growth Hormone का संतुलन कितना आवश्यक है, यह इसके असंतुलन से समझिए। यदि बचपन में यह Hormone कम बने, तो हड्डियों और शरीर की वृद्धि रुक जाती है और व्यक्ति का कद बहुत छोटा रह जाता है — इस स्थिति को Dwarfism कहते हैं। इसके विपरीत, यदि यह Hormone आवश्यकता से अधिक बनने लगे, तो शरीर असामान्य रूप से विशाल हो जाता है, जिसे Gigantism कहते हैं। सीख स्पष्ट है — Hormone न कम होना चाहिए, न अधिक; संतुलन ही स्वास्थ्य की कुंजी है।"
+  },
+  {
+   "head": "Thyroid Gland और Thyroxine",
+   "img_file": "",
+   "img_query": "thyroid gland thyroxine metabolism",
+   "points": [
+    "Thyroid गले में स्थित तितली-आकार की ग्रंथि है",
+    "यह Thyroxine नामक Hormone बनाती है",
+    "Thyroxine शरीर की उपापचय दर नियंत्रित करता है",
+    "Carbohydrate, Protein, वसा का उपयोग इससे जुड़ा है",
+    "Thyroxine बनने के लिए Iodine आवश्यक है"
+   ],
+   "text": "गले में श्वासनली के पास स्थित Thyroid Gland Thyroxine नामक Hormone बनाती है। Thyroxine शरीर की उपापचय दर, यानी Metabolic Rate, को नियंत्रित करता है — शरीर भोजन से ऊर्जा कितनी तेज़ी से बनाएगा, यह इसी पर निर्भर करता है। Carbohydrate, Protein और वसा के उपयोग का नियमन भी Thyroxine करता है। एक आवश्यक बात — Thyroxine के निर्माण के लिए Iodine अनिवार्य है। भोजन में Iodine की कमी हो तो यह Hormone ठीक से नहीं बन पाता।"
+  },
+  {
+   "head": "Iodine की कमी — Goitre",
+   "img_file": "",
+   "img_query": "goitre iodine deficiency thyroid swelling",
+   "points": [
+    "Iodine की कमी से Thyroid फूल जाती है",
+    "गला सूजा हुआ दिखता है — यह Goitre है",
+    "बच्चों की वृद्धि और विकास प्रभावित होता है",
+    "Iodine युक्त नमक इसका सरल उपाय है",
+    "भारत में Iodized Salt का प्रचलन इसीलिए है"
+   ],
+   "text": "जब भोजन में लंबे समय तक Iodine की कमी रहती है, तो Thyroid Gland अधिक कार्य करने के प्रयास में फूल जाती है। गले के अगले भाग में सूजन दिखाई देने लगती है — इसी रोग को Goitre, यानी गलगंड, कहते हैं। बच्चों में Thyroxine की कमी से शारीरिक और मानसिक विकास भी प्रभावित हो सकता है। इसका सरल और प्रभावी उपाय है — Iodine युक्त नमक का प्रयोग। भारत में नमक में Iodine मिलाना अनिवार्य किया गया है ताकि यह रोग रोका जा सके।"
+  },
+  {
+   "head": "Adrenal Gland और Adrenaline",
+   "img_file": "",
+   "img_query": "adrenal gland adrenaline emergency hormone",
+   "points": [
+    "Adrenal Glands गुर्दों के ऊपर स्थित हैं",
+    "इनसे Adrenaline Hormone निकलता है",
+    "इसे Emergency Hormone भी कहते हैं",
+    "भय, क्रोध या तनाव में यह अधिक बनता है",
+    "यह शरीर को संकट के लिए तैयार करता है"
+   ],
+   "text": "दोनों गुर्दों के ऊपर टोपी की तरह स्थित Adrenal Glands से Adrenaline नामक Hormone निकलता है। कल्पना कीजिए — अचानक सामने कोई संकट आ जाए, या परीक्षा-भवन में घबराहट हो। ऐसे क्षणों में Adrenaline रक्त में तेज़ी से बढ़ जाता है और शरीर को लड़ने या भागने के लिए तैयार करता है। इसी कारण Adrenaline को Emergency Hormone कहा जाता है। अगले भाग में हम देखेंगे कि यह शरीर में क्या-क्या परिवर्तन करता है।"
+  },
+  {
+   "head": "Adrenaline का शरीर पर प्रभाव",
+   "img_file": "",
+   "img_query": "adrenaline effects heartbeat breathing",
+   "points": [
+    "हृदय की धड़कन तेज़ हो जाती है",
+    "श्वसन दर बढ़ जाती है",
+    "मांसपेशियों को अधिक Oxygen और Glucose मिलता है",
+    "पाचन जैसी क्रियाएँ अस्थायी रूप से धीमी होती हैं",
+    "शरीर संकट से निपटने को तैयार हो जाता है"
+   ],
+   "text": "Adrenaline का प्रभाव पूरे शरीर में एक साथ दिखता है। हृदय तेज़ धड़कने लगता है, जिससे मांसपेशियों तक अधिक रक्त पहुँचता है। श्वसन दर बढ़ जाती है ताकि अधिक Oxygen मिल सके। यकृत से Glucose रक्त में छूटता है, जिससे मांसपेशियों को तुरंत ऊर्जा मिलती है। दूसरी ओर पाचन जैसी अनावश्यक क्रियाएँ अस्थायी रूप से धीमी पड़ जाती हैं। यह समस्त व्यवस्था शरीर को संकट का सामना करने योग्य बनाती है — यही Hormone द्वारा समन्वय का सुंदर उदाहरण है।"
+  },
+  {
+   "head": "Pancreas और Insulin",
+   "img_file": "",
+   "img_query": "pancreas insulin blood glucose",
+   "points": [
+    "Pancreas से Insulin Hormone निकलता है",
+    "Insulin रक्त में Glucose का स्तर घटाता है",
+    "यह कोशिकाओं को Glucose ग्रहण करने में मदद करता है",
+    "Pancreas एक मिश्रित ग्रंथि है",
+    "यह पाचक रस भी बनाती है और Hormone भी"
+   ],
+   "text": "अग्न्याशय, यानी Pancreas, से Insulin नामक Hormone निकलता है। भोजन के बाद रक्त में Glucose का स्तर बढ़ जाता है। Insulin कोशिकाओं को संकेत देता है कि वे रक्त से Glucose ग्रहण करें और अतिरिक्त Glucose को यकृत में संग्रहीत किया जाता है। इस प्रकार रक्त-शर्करा का स्तर सामान्य बना रहता है। Pancreas को मिश्रित ग्रंथि कहते हैं, क्योंकि यह नलिका द्वारा पाचक रस भी छोड़ती है और रक्त में Hormone भी।"
+  },
+  {
+   "head": "Insulin की कमी — Diabetes",
+   "img_file": "",
+   "img_query": "diabetes insulin deficiency blood sugar",
+   "points": [
+    "Insulin कम हो तो रक्त-शर्करा बढ़ जाती है",
+    "इस रोग को Diabetes कहते हैं",
+    "अतिरिक्त Glucose मूत्र से बाहर निकलने लगता है",
+    "रोगी को Insulin के Injection दिए जाते हैं",
+    "आहार नियंत्रण भी उपचार का भाग है"
+   ],
+   "text": "यदि शरीर में Insulin पर्याप्त मात्रा में न बने, तो कोशिकाएँ Glucose ग्रहण नहीं कर पातीं और रक्त में शर्करा का स्तर बढ़ा रहता है। इस रोग को Diabetes, यानी मधुमेह, कहते हैं। रक्त-शर्करा अत्यधिक बढ़ने पर Glucose मूत्र के साथ बाहर निकलने लगता है। ऐसे रोगियों को चिकित्सक Insulin के Injection देते हैं ताकि शर्करा नियंत्रित रहे। साथ ही मीठे और आहार पर नियंत्रण भी आवश्यक होता है। यह उदाहरण बताता है कि एक Hormone की कमी पूरे शरीर को प्रभावित कर सकती है।"
+  },
+  {
+   "head": "Feedback Mechanism — संतुलन की कुंजी",
+   "img_file": "",
+   "img_query": "feedback mechanism hormone regulation homeostasis",
+   "points": [
+    "शरीर Hormone की मात्रा स्वयं नियंत्रित करता है",
+    "स्तर बढ़ने पर उत्पादन घटा दिया जाता है",
+    "स्तर घटने पर उत्पादन बढ़ा दिया जाता है",
+    "इसे Feedback Mechanism कहते हैं",
+    "उदाहरण — Insulin और रक्त-शर्करा का संतुलन"
+   ],
+   "text": "शरीर में Hormone की मात्रा एक सुंदर व्यवस्था से नियंत्रित होती है, जिसे Feedback Mechanism कहते हैं। रक्त-शर्करा का उदाहरण लीजिए — भोजन के बाद Glucose बढ़ता है, तो Pancreas अधिक Insulin छोड़ता है। जब Glucose सामान्य स्तर पर आ जाता है, तो Insulin का उत्पादन अपने आप घट जाता है। यदि Glucose बहुत घट जाए, तो Insulin और कम हो जाता है। इस प्रकार स्तर न अधिक बढ़ता है, न अधिक घटता। यही स्व-नियमन शरीर के आंतरिक संतुलन, यानी Homeostasis, का आधार है।"
+  },
+  {
+   "head": "Testes और Testosterone",
+   "img_file": "",
+   "img_query": "testes testosterone puberty changes",
+   "points": [
+    "Testes पुरुषों की युग्म ग्रंथियाँ हैं",
+    "इनसे Testosterone Hormone निकलता है",
+    "यह यौवन के परिवर्तनों को लाता है",
+    "आवाज़ भारी होना, दाढ़ी-मूँछ आना इसके प्रभाव हैं",
+    "यह पुरुष जनन-कोशिकाएँ भी बनाते हैं"
+   ],
+   "text": "पुरुषों में स्थित Testes, यानी वृषण, Testosterone नामक Hormone बनाते हैं। किशोरावस्था में जब यह Hormone बढ़ता है, तो शरीर में यौवन के परिवर्तन दिखाई देते हैं — आवाज़ भारी होना, दाढ़ी-मूँछ आना और मांसपेशियों का विकास। Testes एक मिश्रित भूमिका निभाते हैं — ये पुरुष जनन-कोशिकाएँ भी बनाते हैं और Hormone भी रक्त में छोड़ते हैं। यौवन के ये परिवर्तन अचानक नहीं आते; Hormone के क्रमिक वृद्धि का परिणाम होते हैं।"
+  },
+  {
+   "head": "Ovaries और Estrogen",
+   "img_file": "",
+   "img_query": "ovaries estrogen female puberty",
+   "points": [
+    "Ovaries महिलाओं की युग्म ग्रंथियाँ हैं",
+    "इनसे Estrogen Hormone निकलता है",
+    "यह किशोरियों में यौवन-परिवर्तन लाता है",
+    "मासिक चक्र का नियमन भी Hormone से होता है",
+    "ये अंड-कोशिकाएँ भी बनाती हैं"
+   ],
+   "text": "महिलाओं में स्थित Ovaries, यानी अंडाशय, Estrogen नामक Hormone बनाते हैं। किशोरावस्था में Estrogen की वृद्धि से शरीर में यौवन के परिवर्तन होते हैं और मासिक चक्र का नियमन भी Hormone के नियंत्रण में रहता है। Ovaries अंड-कोशिकाओं का निर्माण भी करती हैं। ध्यान दीजिए — पुरुषों और महिलाओं दोनों में यौवन के परिवर्तन Hormone के कारण होते हैं। यही कारण है कि इस आयु में शरीर और भावनाओं में अनेक बदलाव एक साथ दिखाई देते हैं।"
+  },
+  {
+   "head": "अन्य प्रमुख ग्रंथियाँ — एक झलक",
+   "img_file": "",
+   "img_query": "parathyroid pineal thymus glands overview",
+   "points": [
+    "Parathyroid — रक्त में Calcium नियंत्रित करती है",
+    "Pineal Gland — नींद-जागने के चक्र से जुड़ी है",
+    "Thymus — बचपन में रोग-प्रतिरोध से जुड़ी है",
+    "Hypothalamus स्वयं भी Hormone बनाता है",
+    "प्रत्येक ग्रंथि का अपना निश्चित कार्य है"
+   ],
+   "text": "Pituitary, Thyroid, Adrenal और Pancreas के अलावा भी कुछ ग्रंथियाँ महत्वपूर्ण हैं। Thyroid के पीछे स्थित छोटी Parathyroid ग्रंथियाँ रक्त में Calcium का स्तर नियंत्रित करती हैं, जो हड्डियों के लिए आवश्यक है। Brain में स्थित Pineal Gland नींद और जागरण के दैनिक चक्र से जुड़ी मानी जाती है। Thymus बचपन में रोग-प्रतिरोधक क्षमता के विकास में सहायक होती है। इन सबका सम्मिलित कार्य ही शरीर के रासायनिक समन्वय को पूर्ण बनाता है।"
+  },
+  {
+   "head": "Hormone का संतुलन और यौवन",
+   "img_file": "",
+   "img_query": "puberty hormones balance adolescence",
+   "points": [
+    "किशोरावस्था में Hormone तेज़ी से बदलते हैं",
+    "शारीरिक वृद्धि की गति बढ़ जाती है",
+    "भावनात्मक उतार-चढ़ाव भी सामान्य है",
+    "संतुलित आहार और नींद आवश्यक है",
+    "ये परिवर्तन प्राकृतिक और स्वस्थ हैं"
+   ],
+   "text": "किशोरावस्था वह समय है जब Endocrine तंत्र सबसे अधिक सक्रिय होता है। Growth Hormone से लंबाई तेज़ी से बढ़ती है और Testosterone व Estrogen से यौवन के परिवर्तन आते हैं। इस दौरान भावनात्मक उतार-चढ़ाव, कभी उत्साह और कभी चिड़चिड़ापन भी Hormone के परिवर्तनों से जुड़ा हो सकता है — यह पूरी तरह प्राकृतिक है। इस अवस्था में संतुलित आहार, पर्याप्त नींद और नियमित व्यायाम Hormone के संतुलन में सहायक होते हैं। विद्यार्थियों को इन परिवर्तनों को सामान्य समझकर घबराना नहीं चाहिए।"
+  },
+  {
+   "head": "पौधों में समन्वय — अलग व्यवस्था",
+   "img_file": "",
+   "img_query": "plant coordination without nervous system",
+   "points": [
+    "पौधों में Nervous System नहीं होता",
+    "फिर भी पौधे उद्दीपनों पर प्रतिक्रिया देते हैं",
+    "उनकी प्रतिक्रिया प्रायः वृद्धि के रूप में होती है",
+    "पौधे रासायनिक संकेतों का उपयोग करते हैं",
+    "कुछ प्रतिक्रियाएँ तुरंत भी दिखाई देती हैं"
+   ],
+   "text": "अब हम पौधों की ओर चलते हैं। पौधों में न तो Nervous System होता है, न मांसपेशियाँ, फिर भी वे प्रकाश, गुरुत्व, जल और स्पर्श जैसे उद्दीपनों पर स्पष्ट प्रतिक्रिया देते हैं। पौधों की अधिकांश प्रतिक्रियाएँ वृद्धि की दिशा बदलने के रूप में होती हैं, इसलिए धीरे दिखाई देती हैं। कुछ पौधों में प्रतिक्रिया तुरंत भी होती है। पौधे अपने समन्वय के लिए विशेष रसायनों, यानी Plant Hormone, का प्रयोग करते हैं और कोशिकाओं के बीच Electrical-Chemical संकेत भी चलते हैं।"
+  },
+  {
+   "head": "छुईमुई — तुरंत प्रतिक्रिया का उदाहरण",
+   "img_file": "",
+   "img_query": "touch me not mimosa leaves folding",
+   "points": [
+    "छुईमुई को स्पर्श करते ही पत्तियाँ झुक जाती हैं",
+    "यह पौधा Mimosa नाम से जाना जाता है",
+    "यह गति वृद्धि से नहीं होती",
+    "कोशिकाओं में जल की मात्रा बदलती है",
+    "कुछ समय बाद पत्तियाँ फिर खुल जाती हैं"
+   ],
+   "text": "छुईमुई के पौधे को आपने अवश्य देखा होगा। इसकी पत्तियों को छूते ही वे तुरंत मुड़कर झुक जाती हैं। यह आश्चर्यजनक प्रतिक्रिया वृद्धि के कारण नहीं होती, क्योंकि वृद्धि इतनी तेज़ नहीं हो सकती। वास्तव में स्पर्श का संकेत Electrical-Chemical रूप में पत्तियों के आधार तक पहुँचता है, जहाँ विशेष कोशिकाओं से जल बाहर निकल जाता है। जल घटते ही वे कोशिकाएँ सिकुड़ जाती हैं और पत्ती झुक जाती है। कुछ देर बाद जल लौटता है और पत्तियाँ फिर से खुल जाती हैं।"
+  },
+  {
+   "head": "वृद्धि-गतियाँ — Tropism का परिचय",
+   "img_file": "",
+   "img_query": "tropism plant growth movements types",
+   "points": [
+    "वृद्धि की दिशा उद्दीपन से तय हो तो Tropism",
+    "उद्दीपन की ओर वृद्धि — Positive Tropism",
+    "उद्दीपन से दूर वृद्धि — Negative Tropism",
+    "प्रकाश, गुरुत्व, जल, रसायन — मुख्य उद्दीपन",
+    "ये गतियाँ Plant Hormone से नियंत्रित होती हैं"
+   ],
+   "text": "पौधों की वृद्धि जब किसी बाहरी उद्दीपन की दिशा से प्रभावित होती है, तो उसे Tropism या अनुवर्ती गति कहते हैं। यदि भाग उद्दीपन की ओर बढ़े तो यह Positive Tropism है और यदि विपरीत दिशा में बढ़े तो Negative Tropism। प्रकाश, गुरुत्व, जल और रसायन — ये मुख्य उद्दीपन हैं। ध्यान रखिए, ये गतियाँ बहुत धीमी होती हैं और घंटों-दिनों में दिखाई देती हैं। इनका नियंत्रण पौधों के Hormone, विशेषकर Auxin, द्वारा होता है, जिसे हम आगे समझेंगे।"
+  },
+  {
+   "head": "Phototropism — प्रकाश की ओर",
+   "img_file": "",
+   "img_query": "phototropism shoot bending towards light",
+   "points": [
+    "प्ररोह प्रकाश की ओर मुड़ता है — Positive",
+    "जड़ें प्रकाश से दूर बढ़ती हैं — Negative",
+    "खिड़की के पास रखा गमला इसका प्रमाण है",
+    "पत्तियों को अधिक प्रकाश मिलता है",
+    "इससे Photosynthesis अधिक होता है"
+   ],
+   "text": "Phototropism अर्थात प्रकाश के प्रति गति। पौधे का प्ररोह, यानी तना और पत्तियाँ वाला भाग, हमेशा प्रकाश की ओर मुड़ता और बढ़ता है — यह Positive Phototropism है। इसके विपरीत जड़ें प्रकाश से दूर, अंधकार की ओर बढ़ती हैं — Negative Phototropism। खिड़की के पास रखे गमले का पौधा खिड़की की ओर झुका हुआ आपने देखा होगा। इसका लाभ स्पष्ट है — पत्तियों को अधिकतम सूर्य-प्रकाश मिलता है और Photosynthesis अधिक होता है, जिससे पौधे को अधिक भोजन मिलता है।"
+  },
+  {
+   "head": "Geotropism — गुरुत्व की प्रतिक्रिया",
+   "img_file": "",
+   "img_query": "geotropism roots down shoot up gravity",
+   "points": [
+    "जड़ें गुरुत्व की ओर बढ़ती हैं — Positive",
+    "प्ररोह गुरुत्व के विरुद्ध ऊपर उठता है — Negative",
+    "बीज किसी भी दिशा में बोएँ, जड़ नीचे ही जाएगी",
+    "जड़ को मिट्टी से जल और खनिज मिलते हैं",
+    "प्ररोह को ऊपर प्रकाश मिलता है"
+   ],
+   "text": "Geotropism अर्थात गुरुत्व के प्रति गति। बीज को मिट्टी में किसी भी दिशा में रख दीजिए — निकलने वाली जड़ सदैव नीचे, पृथ्वी की ओर ही बढ़ेगी। यह Positive Geotropism है, क्योंकि जड़ गुरुत्व की दिशा में जाती है। इसके विपरीत प्ररोह गुरुत्व के विरुद्ध ऊपर उठता है — Negative Geotropism। इस व्यवस्था का लाभ देखिए — जड़ को नीचे मिट्टी से जल और खनिज मिलते हैं और प्ररोह को ऊपर प्रकाश। प्रकृति ने दोनों की दिशाएँ पहले से तय कर रखी हैं।"
+  },
+  {
+   "head": "Hydrotropism और Chemotropism",
+   "img_file": "",
+   "img_query": "hydrotropism chemotropism pollen tube",
+   "points": [
+    "जड़ें जल की ओर बढ़ती हैं — Hydrotropism",
+    "शुष्क मिट्टी में भी जड़ नमी खोज लेती है",
+    "रसायनों की ओर गति — Chemotropism",
+    "Pollen Tube अंडाशय की ओर बढ़ता है",
+    "यह वृद्धि रासायनिक संकेत से होती है"
+   ],
+   "text": "जड़ें केवल गुरुत्व से नहीं, जल से भी दिशा पाती हैं। जड़ों का जल या नमी की ओर बढ़ना Hydrotropism कहलाता है — इसीलिए पेड़ों की जड़ें अक्सर नालियों और जल-स्रोतों की ओर फैल जाती हैं। इसी प्रकार रसायनों के प्रति गति को Chemotropism कहते हैं। इसका प्रसिद्ध उदाहरण है Pollen Tube — परागकण से निकली नली अंडाशय द्वारा छोड़े गए रसायनों की ओर बढ़ती है, जिससे निषेचन संभव होता है। ये उदाहरण बताते हैं कि पौधे बिना Nervous System के भी कितनी सटीक प्रतिक्रियाएँ देते हैं।"
+  },
+  {
+   "head": "Tendril — सहारे के चारों ओर लिपटना",
+   "img_file": "",
+   "img_query": "tendril climbing support thigmotropism",
+   "points": [
+    "मटर, कद्दू आदि की बेलों में Tendril होते हैं",
+    "Tendril स्पर्श के प्रति अत्यंत संवेदनशील है",
+    "सहारा छूते ही वह उसके चारों ओर लिपटता है",
+    "यह Thigmotropism का उदाहरण है",
+    "लिपटने से बेल ऊपर चढ़कर प्रकाश पाती है"
+   ],
+   "text": "मटर और कद्दू जैसी बेलों में पतली, कुंडलित संरचनाएँ होती हैं, जिन्हें Tendril कहते हैं। Tendril स्पर्श के प्रति बहुत संवेदनशील होता है। जैसे ही यह किसी डंडे, तार या दूसरे पौधे को छूता है, स्पर्श वाले भाग की वृद्धि धीमी और विपरीत भाग की वृद्धि तेज़ हो जाती है। इसी असमान वृद्धि से Tendril सहारे के चारों ओर लिपट जाता है। स्पर्श-आधारित इस गति को Thigmotropism कहते हैं। लिपटकर चढ़ने से कमज़ोर तने वाली बेल भी ऊँचाई तक पहुँचकर प्रकाश प्राप्त कर लेती है।"
+  },
+  {
+   "head": "मटर की बेल — Tendril चित्र में",
+   "img_file": "Pisum sativum Grey Sugar (snow pea, mangetout) (SaatPilot).jpg",
+   "img_query": "pea plant tendrils climbing",
+   "points": [
+    "चित्र में मटर का पौधा और उसके Tendril देखिए",
+    "घुमावदार Tendril सहारा पकड़ने को तैयार है",
+    "मटर की पत्तियाँ Tendril में बदल जाती हैं",
+    "बेल इसी से रस्सी व जाली पर चढ़ती है",
+    "प्रकृति की सरल पर प्रभावी व्यवस्था"
+   ],
+   "text": "इस चित्र में मटर के पौधे को ध्यान से देखिए। हरी पत्तियों के बीच पतले, घुमावदार Tendril स्पष्ट दिखाई दे रहे हैं। मटर में पत्ती का एक भाग ही Tendril में रूपांतरित हो जाता है। जब यह किसी सहारे को छूता है तो कुंडली बनाकर उसे मज़बूती से पकड़ लेता है। किसानों द्वारा लगाई गई जाली या रस्सी पर मटर की बेल इसी व्यवस्था से चढ़ती है। बिना हड्डी और बिना मांसपेशी के, केवल वृद्धि की दिशा बदलकर पौधा ऊँचाई प्राप्त कर लेता है — यही पौधों के समन्वय की खूबी है।"
+  },
+  {
+   "head": "Plant Hormone — परिचय",
+   "img_file": "",
+   "img_query": "plant hormones auxin gibberellin cytokinin",
+   "points": [
+    "पौधे भी Hormone बनाते हैं",
+    "ये बहुत कम मात्रा में कार्य करते हैं",
+    "वृद्धि की दिशा और गति इन्हीं से तय होती है",
+    "मुख्य हैं — Auxin, Gibberellin, Cytokinin",
+    "Abscisic Acid वृद्धि का अवरोधक है"
+   ],
+   "text": "जिस प्रकार जंतुओं में Hormone समन्वय करते हैं, उसी प्रकार पौधों में भी विशेष रसायन होते हैं, जिन्हें Plant Hormone कहते हैं। ये अत्यंत कम मात्रा में बनते हैं, परंतु पौधे की वृद्धि, फूल आना, फल पकना और पत्तियों का गिरना जैसी क्रियाओं को नियंत्रित करते हैं। मुख्य Plant Hormone हैं — Auxin, Gibberellin और Cytokinin, जो वृद्धि को बढ़ावा देते हैं। इनके विपरीत Abscisic Acid वृद्धि को रोकने का कार्य करता है। आगे हम इन्हें एक-एक करके समझेंगे।"
+  },
+  {
+   "head": "Auxin — कोशिका-दीर्घीकरण का Hormone",
+   "img_file": "",
+   "img_query": "auxin phototropism cell elongation",
+   "points": [
+    "Auxin प्ररोह के शीर्ष भाग में बनता है",
+    "यह कोशिकाओं को लंबा करता है",
+    "Phototropism की व्याख्या Auxin से होती है",
+    "छाया वाले भाग में Auxin अधिक जमा होता है",
+    "वहाँ वृद्धि तेज़ होकर तना प्रकाश की ओर मुड़ता है"
+   ],
+   "text": "Auxin पौधों का सबसे प्रसिद्ध Hormone है। यह मुख्यतः प्ररोह के शीर्ष भाग में बनता है और कोशिकाओं की लंबाई बढ़ाता है। Phototropism की असली व्याख्या Auxin से ही होती है। जब प्रकाश एक ओर से आता है, तो Auxin छाया वाले भाग की ओर चले जाता है। छाया वाले भाग में Auxin अधिक होने से वहाँ की कोशिकाएँ तेज़ी से लंबी होती हैं, जबकि प्रकाश वाला भाग धीरे बढ़ता है। इस असमान वृद्धि से तना प्रकाश की ओर मुड़ जाता है। परीक्षा में यह व्याख्या अक्सर पूछी जाती है।"
+  },
+  {
+   "head": "Gibberellin — तने की वृद्धि",
+   "img_file": "",
+   "img_query": "gibberellin stem growth seed germination",
+   "points": [
+    "Gibberellin तने की लंबाई बढ़ाता है",
+    "यह बीजों के अंकुरण में भी सहायक है",
+    "अंगूर आदि के फलों का आकार बढ़ाने में उपयोग",
+    "यह Auxin की तरह वृद्धि-वर्धक है",
+    "बौने पौधों पर इसका प्रभाव स्पष्ट दिखता है"
+   ],
+   "text": "दूसरा प्रमुख Plant Hormone है Gibberellin। इसका मुख्य कार्य तने की लंबाई बढ़ाना है — यह तने के खंडों को लंबा करता है, जिससे पौधा ऊँचा होता है। आनुवंशिक रूप से बौने पौधों पर Gibberellin का प्रयोग करने से वे सामान्य लंबाई प्राप्त कर लेते हैं। यह बीजों के अंकुरण में भी सहायक होता है। कृषि में इसका उपयोग कुछ फलों, जैसे बीज-रहित अंगूरों, का आकार बढ़ाने के लिए किया जाता है। Auxin की भाँति यह भी वृद्धि-वर्धक Hormone है।"
+  },
+  {
+   "head": "Cytokinin — कोशिका-विभाजन का Hormone",
+   "img_file": "",
+   "img_query": "cytokinin cell division fruits seeds",
+   "points": [
+    "Cytokinin कोशिका-विभाजन को बढ़ावा देता है",
+    "यह फलों और बीजों में अधिक पाया जाता है",
+    "तेज़ विभाजन वाले भागों में इसकी मात्रा अधिक",
+    "नारियल के तरल भाग में यह प्रचुर होता है",
+    "यह नई कलियों के विकास में सहायक है"
+   ],
+   "text": "तीसरा वृद्धि-वर्धक Hormone है Cytokinin। इसका मुख्य कार्य कोशिका-विभाजन को बढ़ावा देना है। जहाँ कोशिकाएँ तेज़ी से विभाजित हो रही होती हैं — जैसे फलों, बीजों और बढ़ते शीर्ष भागों में — वहाँ Cytokinin की मात्रा अधिक पाई जाती है। नारियल के अंदर का तरल पदार्थ Cytokinin से भरपूर होता है। नई कलियों का फूटना और ऊतकों का विकास इसी Hormone से जुड़ा है। सरल नियम याद रखिए — Auxin लंबाई बढ़ाता है, Cytokinin विभाजन बढ़ाता है।"
+  },
+  {
+   "head": "Abscisic Acid — वृद्धि-अवरोधक",
+   "img_file": "",
+   "img_query": "abscisic acid growth inhibitor dormancy",
+   "points": [
+    "Abscisic Acid वृद्धि को रोकता है",
+    "इसे ABA भी कहते हैं",
+    "यह बीजों को सुप्त अवस्था में रखता है",
+    "पत्तियों के मुरझाने से भी यह जुड़ा है",
+    "यह तनाव की स्थिति में पौधे की रक्षा करता है"
+   ],
+   "text": "अब तक के तीनों Hormone वृद्धि बढ़ाने वाले थे, परंतु Abscisic Acid उनका उल्टा कार्य करता है — यह वृद्धि का अवरोधक है। इसे संक्षेप में ABA कहते हैं। ABA बीजों को अनुकूल समय आने तक सुप्त अवस्था में रखता है ताकि वे गलत मौसम में अंकुरित न हों। जल की कमी जैसे तनाव में यह पत्तियों के रंध्र बंद करवाकर जल-हानि घटाता है और पत्तियों के मुरझाने से भी जुड़ा है। अर्थात पौधों में भी बढ़ाने और रोकने — दोनों प्रकार के संकेतों का संतुलन होता है।"
+  },
+  {
+   "head": "पौधे बनाम जंतु — समन्वय की तुलना",
+   "img_file": "",
+   "img_query": "plant animal coordination comparison table",
+   "points": [
+    "जंतुओं में Nervous और Endocrine दोनों तंत्र",
+    "पौधों में केवल रासायनिक समन्वय",
+    "जंतुओं की प्रतिक्रिया तेज़, पौधों की धीमी",
+    "पौधों की प्रतिक्रिया प्रायः वृद्धि द्वारा",
+    "दोनों में Hormone समान भूमिका निभाते हैं"
+   ],
+   "text": "अब पूरे अध्याय की तुलना एक साथ देखिए। जंतुओं में दो समन्वय तंत्र हैं — Nervous System तेज़ प्रतिक्रिया के लिए और Endocrine System धीमे, स्थायी नियंत्रण के लिए। पौधों में Nervous System नहीं होता; वहाँ समन्वय केवल रासायनिक संकेतों और Hormone से होता है। इसलिए पौधों की प्रतिक्रियाएँ प्रायः धीमी होती हैं और वृद्धि की दिशा बदलने के रूप में दिखती हैं। एक समानता अवश्य है — दोनों में ही Hormone संदेशवाहक का कार्य करते हैं। यही तुलना परीक्षा में तालिका के रूप में पूछी जाती है।"
+  },
+  {
+   "head": "शरीर का आंतरिक संतुलन — Homeostasis",
+   "img_file": "",
+   "img_query": "homeostasis internal balance body",
+   "points": [
+    "शरीर का भीतरी वातावरण स्थिर रखा जाता है",
+    "तापमान, जल, Glucose — सब नियंत्रण में",
+    "Nervous और Endocrine तंत्र मिलकर कार्य करते हैं",
+    "संतुलन बिगड़ना ही रोग का कारण बनता है",
+    "Homeostasis जीवन की मूल आवश्यकता है"
+   ],
+   "text": "नियंत्रण और समन्वय का अंतिम लक्ष्य है शरीर के भीतरी वातावरण को स्थिर रखना, जिसे Homeostasis कहते हैं। बाहर चाहे गर्मी हो या सर्दी, शरीर का तापमान लगभग स्थिर रहता है। रक्त में जल, लवण और Glucose की मात्रा भी निश्चित सीमा में रहती है। यह कार्य Nervous System और Endocrine System मिलकर करते हैं — एक तेज़ सुधार करता है, दूसरा स्थायी संतुलन। जब यही संतुलन बिगड़ता है, तो Diabetes जैसी बीमारियाँ सामने आती हैं। इसलिए समन्वय केवल सुविधा नहीं, जीवन की शर्त है।"
+  },
+  {
+   "head": "Exam Drill 1 — Neuron प्रश्न",
+   "img_file": "",
+   "img_query": "exam questions neuron synapse myelin",
+   "points": [
+    "प्रश्न — Synapse में संकेत किस रूप में चलता है",
+    "उत्तर — रासायनिक रूप में, Neurotransmitter द्वारा",
+    "प्रश्न — Myelin Sheath का कार्य क्या है",
+    "उत्तर — Impulse की गति तेज़ करना",
+    "ये दो प्रश्न बोर्ड परीक्षा में बार-बार आते हैं"
+   ],
+   "text": "अब परीक्षा अभ्यास का समय है। पहला प्रश्न — दो Neuron के बीच Synapse में संकेत किस रूप में आगे बढ़ता है? उत्तर — Electrical रूप में नहीं, बल्कि Neurotransmitter नामक रसायनों के माध्यम से रासायनिक रूप में। दूसरा प्रश्न — Myelin Sheath का कार्य क्या है? उत्तर — यह Axon का रोधक आवरण है, जो Impulse की गति को तेज़ करता है और ऊर्जा बचाता है। ये दोनों प्रश्न Class 10 की बोर्ड परीक्षाओं में बार-बार पूछे गए हैं, इसलिए इन्हें लिखकर अभ्यास अवश्य कीजिए।"
+  },
+  {
+   "head": "Exam Drill 2 — Reflex Arc प्रश्न",
+   "img_file": "",
+   "img_query": "exam questions reflex arc order",
+   "points": [
+    "प्रश्न — Reflex Arc का सही क्रम लिखिए",
+    "Receptor, Sensory Neuron, Relay Neuron",
+    "Motor Neuron और अंत में Effector",
+    "प्रश्न — Reflex का केंद्र कहाँ होता है",
+    "उत्तर — Spinal Cord"
+   ],
+   "text": "दूसरा अभ्यास Reflex Arc पर है। प्रश्न — काँटा चुभने पर पैर हटाने की क्रिया में संकेत का मार्ग क्रम से लिखिए। उत्तर — पहले त्वचा का Receptor, फिर Sensory Neuron, Spinal Cord में Relay Neuron, फिर Motor Neuron और अंत में पैर की मांसपेशी यानी Effector। दूसरा प्रश्न — अधिकांश Reflex का केंद्र कहाँ होता है? उत्तर — Spinal Cord, Brain नहीं। यदि आप Reflex Arc का नामांकित चित्र बनाना सीख लें, तो इस अध्याय के सबसे बड़े अंक आपके पक्के हो जाएँगे।"
+  },
+  {
+   "head": "Exam Drill 3 — Hormone मिलान",
+   "img_file": "",
+   "img_query": "exam questions hormone gland matching",
+   "points": [
+    "प्रश्न — Insulin किस ग्रंथि से निकलता है",
+    "उत्तर — Pancreas से",
+    "प्रश्न — Emergency Hormone कौन-सा है",
+    "उत्तर — Adrenaline, Adrenal Gland से",
+    "प्रश्न — Goitre किसकी कमी से होता है — Iodine"
+   ],
+   "text": "तीसरा अभ्यास Hormone और ग्रंथियों के मिलान पर है। पहला — Insulin किस ग्रंथि से निकलता है? उत्तर — Pancreas से, और इसकी कमी से Diabetes होता है। दूसरा — Emergency Hormone कौन-सा है? उत्तर — Adrenaline, जो Adrenal Gland से निकलता है। तीसरा — Goitre किसकी कमी से होता है? उत्तर — भोजन में Iodine की कमी से, जिससे Thyroxine नहीं बन पाता। चौथा — Master Gland कौन-सी है? उत्तर — Pituitary। यह मिलान-तालिका बनाकर दीवार पर लगा लीजिए, परीक्षा तक याद रहेगी।"
+  },
+  {
+   "head": "Exam Drill 4 — Tropism प्रश्न",
+   "img_file": "",
+   "img_query": "exam questions tropism phototropism auxin",
+   "points": [
+    "प्रश्न — प्ररोह का प्रकाश की ओर मुड़ना क्या है",
+    "उत्तर — Positive Phototropism",
+    "प्रश्न — Tendril का लिपटना किस पर आधारित है",
+    "उत्तर — स्पर्श पर, यानी Thigmotropism",
+    "प्रश्न — Auxin छाया वाले भाग में क्यों जमा होता है"
+   ],
+   "text": "चौथा अभ्यास पौधों की गतियों पर है। पहला प्रश्न — प्ररोह का प्रकाश की ओर मुड़ना क्या कहलाता है? उत्तर — Positive Phototropism। दूसरा — मटर के Tendril का सहारे पर लिपटना किस उद्दीपन पर आधारित है? उत्तर — स्पर्श पर, अर्थात Thigmotropism। तीसरा — जड़ों का नीचे बढ़ना Positive Geotropism क्यों है? क्योंकि जड़ गुरुत्व की दिशा में बढ़ती है। चौथा — Phototropism में Auxin की भूमिका लिखिए — Auxin छाया वाले भाग में जमा होकर वहाँ वृद्धि तेज़ करता है, जिससे तना मुड़ता है।"
+  },
+  {
+   "head": "सामान्य गलतियाँ — इनसे बचिए",
+   "img_file": "",
+   "img_query": "common mistakes control coordination chapter",
+   "points": [
+    "गलती — Reflex में Brain को केंद्र मानना",
+    "गलती — Synapse में Electrical संकेत लिखना",
+    "गलती — Insulin को यकृत से जोड़ना",
+    "गलती — जड़ को Negative Geotropism लिखना",
+    "सही तथ्य — जड़ Positive, प्ररोह Negative Geotropic"
+   ],
+   "text": "इस अध्याय में विद्यार्थी कुछ गलतियाँ बार-बार करते हैं। पहली — Reflex Action का केंद्र Brain लिख देना; सही है Spinal Cord। दूसरी — Synapse में संकेत को Electrical बताना; वहाँ संकेत रासायनिक होता है। तीसरी — Insulin को यकृत से जोड़ना; Insulin Pancreas से निकलता है। चौथी — जड़ को Negative Geotropic लिखना; जड़ गुरुत्व की ओर बढ़ती है, अतः Positive है और प्ररोह Negative। पाँचवीं — Adrenaline को सामान्य Hormone समझना; यह Emergency Hormone है। इन पाँच गलतियों से बच गए तो पूरे अंक संभव हैं।"
+  },
+  {
+   "head": "त्वरित दोहराव — भाग एक",
+   "img_file": "",
+   "img_query": "quick revision nervous system summary",
+   "points": [
+    "Neuron — Dendrite, Cell Body, Axon",
+    "Synapse — रासायनिक संकेत का स्थान",
+    "Reflex Arc — पाँच चरणों का क्रम",
+    "Cerebrum — सोच, Cerebellum — संतुलन",
+    "Medulla — अनैच्छिक क्रियाओं का केंद्र"
+   ],
+   "text": "अब अध्याय का त्वरित दोहराव कीजिए। Nervous System की इकाई Neuron है — Dendrite संकेत ग्रहण करता है, Cell Body केंद्र है और Axon संकेत ले जाता है। दो Neuron के बीच की खाई Synapse है, जहाँ संकेत Neurotransmitter द्वारा रासायनिक रूप में चलता है। Reflex Arc का क्रम है — Receptor, Sensory Neuron, Relay Neuron, Motor Neuron, Effector। Brain में Cerebrum सोच का, Cerebellum संतुलन का और Medulla अनैच्छिक क्रियाओं का केंद्र है। ये पंक्तियाँ दोहराते ही आधा अध्याय स्मरण हो जाएगा।"
+  },
+  {
+   "head": "त्वरित दोहराव — भाग दो",
+   "img_file": "",
+   "img_query": "quick revision hormones plants summary",
+   "points": [
+    "Pituitary — Master Gland, Growth Hormone",
+    "Thyroxine — Iodine आवश्यक, कमी से Goitre",
+    "Adrenaline — Emergency Hormone",
+    "Insulin — कमी से Diabetes",
+    "Auxin — Phototropism, ABA — अवरोधक"
+   ],
+   "text": "दूसरे भाग में Hormone दोहराइए। Pituitary Master Gland है और Growth Hormone बनाती है — कमी से Dwarfism, अधिकता से Gigantism। Thyroid का Thyroxine उपापचय चलाता है; इसके लिए Iodine चाहिए, कमी से Goitre होता है। Adrenal का Adrenaline Emergency Hormone है। Pancreas का Insulin रक्त-शर्करा घटाता है; कमी से Diabetes होता है। पौधों में Auxin Phototropism कराता है, Gibberellin तना बढ़ाता है, Cytokinin विभाजन कराता है और Abscisic Acid वृद्धि रोकता है।"
+  },
+  {
+   "head": "समापन — अगले अध्याय में हमारा पर्यावरण",
+   "img_file": "",
+   "img_query": "chapter closing next lesson environment",
+   "points": [
+    "नियंत्रण और समन्वय — अध्याय पूर्ण हुआ",
+    "Nervous और Endocrine तंत्र दोनों पक्के कीजिए",
+    "अगला अध्याय — हमारा पर्यावरण",
+    "वहाँ Food Chain और Ozone Layer पढ़ेंगे",
+    "वह इस श्रृंखला का अंतिम अध्याय होगा"
+   ],
+   "text": "आज का अध्याय यहीं समाप्त होता है। आपने जाना कि Neuron कैसे संकेत पहुँचाता है, Reflex Arc कैसे शरीर की रक्षा करता है, Brain के भाग क्या कार्य करते हैं, Hormone कैसे संतुलन बनाते हैं और पौधे बिना Nervous System के कैसे प्रतिक्रिया देते हैं। अगले और इस श्रृंखला के अंतिम अध्याय में हम हमारा पर्यावरण पढ़ेंगे — वहाँ Ecosystem, Food Chain, ऊर्जा का 10 प्रतिशत नियम और Ozone Layer की कहानी आपका इंतज़ार कर रही है। अभ्यास प्रश्न लिखकर हल कीजिए। आप सभी को हार्दिक शुभकामनाएँ।"
+  }
+ ]
+}
