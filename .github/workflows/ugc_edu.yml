@@ -1,8 +1,6 @@
 name: UGC NET Paper 2 Education Lesson
 
 on:
-  schedule:
-    - cron: "0 15 * * *"   # 20:30 IST
   workflow_dispatch:
     inputs:
       lesson_file:
