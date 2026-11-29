@@ -22398,5 +22398,1405 @@
   "q_en": "What is the range of the pH scale?",
   "q_hi": "pH पैमाने की सीमा क्या होती है?",
   "subject": "Science | Class 10"
+ },
+ {
+  "answer": 1,
+  "explanation": "मोहनजोदड़ो की खोज 1922 में राखालदास बनर्जी ने की थी, जबकि हड़प्पा की खुदाई 1921 में दयाराम साहनी ने की थी।",
+  "n": 1601,
+  "options": [
+   "दयाराम साहनी / Daya Ram Sahni",
+   "राखालदास बनर्जी / Rakhal Das Banerji",
+   "जॉन मार्शल / John Marshall",
+   "मॉर्टिमर व्हीलर / Mortimer Wheeler"
+  ],
+  "q_en": "The excavation of Mohenjo-daro (1922) was carried out under which archaeologist?",
+  "q_hi": "मोहनजोदड़ो की खुदाई (1922) किस पुरातत्वविद् के नेतृत्व में हुई थी?",
+  "subject": "History | Class 6"
+ },
+ {
+  "answer": 2,
+  "explanation": "गायत्री मंत्र ऋग्वेद के तीसरे मंडल में है और यह सूर्य देवता सावित्री (सविता) को समर्पित है।",
+  "n": 1602,
+  "options": [
+   "इंद्र / Indra",
+   "अग्नि / Agni",
+   "सावित्री (सविता) / Savitri (Savita)",
+   "वरुण / Varuna"
+  ],
+  "q_en": "The Gayatri Mantra, taken from the Rigveda, is dedicated to which deity?",
+  "q_hi": "ऋग्वेद से लिया गया गायत्री मंत्र किस देवता को समर्पित है?",
+  "subject": "History | Class 6"
+ },
+ {
+  "answer": 1,
+  "explanation": "आर्यभट्ट गुप्त काल के महान गणितज्ञ-खगोलशास्त्री थे। उन्होंने 'आर्यभटीय' ग्रंथ लिखा और बताया कि पृथ्वी अपनी धुरी पर घूमती है।",
+  "n": 1603,
+  "options": [
+   "मौर्य काल / Maurya period",
+   "गुप्त काल / Gupta period",
+   "मुगल काल / Mughal period",
+   "वैदिक काल / Vedic period"
+  ],
+  "q_en": "The famous ancient Indian mathematician and astronomer Aryabhatta belonged to which period?",
+  "q_hi": "प्राचीन भारत के प्रसिद्ध गणितज्ञ और खगोलशास्त्री आर्यभट्ट किस काल में हुए थे?",
+  "subject": "History | Class 6"
+ },
+ {
+  "answer": 3,
+  "explanation": "अशोक के अधिकांश अभिलेख प्राकृत भाषा और ब्राह्मी लिपि में हैं; उत्तर-पश्चिम के कुछ अभिलेख खरोष्ठी लिपि में मिलते हैं।",
+  "n": 1604,
+  "options": [
+   "खरोष्ठी / Kharoshthi",
+   "देवनागरी / Devanagari",
+   "यूनानी / Greek",
+   "ब्राह्मी / Brahmi"
+  ],
+  "q_en": "Most of Emperor Ashoka's inscriptions are written in which script?",
+  "q_hi": "सम्राट अशोक के अधिकांश अभिलेख किस लिपि में लिखे गए हैं?",
+  "subject": "History | Class 12"
+ },
+ {
+  "answer": 1,
+  "explanation": "सेल्यूकस निकेटर का राजदूत मेगास्थनीज चंद्रगुप्त मौर्य के दरबार में आया था और उसने 'इंडिका' में भारत का वर्णन किया।",
+  "n": 1605,
+  "options": [
+   "अर्थशास्त्र / Arthashastra",
+   "इंडिका / Indica",
+   "राजतरंगिणी / Rajatarangini",
+   "मुद्राराक्षस / Mudrarakshasa"
+  ],
+  "q_en": "What is the name of Megasthenes' famous book?",
+  "q_hi": "मेगास्थनीज की प्रसिद्ध पुस्तक का नाम क्या है?",
+  "subject": "History | Class 6"
+ },
+ {
+  "answer": 2,
+  "explanation": "फाह्यान चंद्रगुप्त द्वितीय (विक्रमादित्य) के शासनकाल में भारत आया और उसने गुप्तकालीन समाज का विस्तृत वर्णन छोड़ा।",
+  "n": 1606,
+  "options": [
+   "समुद्रगुप्त / Samudragupta",
+   "चंद्रगुप्त प्रथम / Chandragupta I",
+   "चंद्रगुप्त द्वितीय / Chandragupta II",
+   "कुमारगुप्त प्रथम / Kumaragupta I"
+  ],
+  "q_en": "Chinese pilgrim Fa-Hien visited India during the reign of which Gupta ruler?",
+  "q_hi": "चीनी यात्री फाह्यान किस गुप्त शासक के काल में भारत आया था?",
+  "subject": "History | Class 6"
+ },
+ {
+  "answer": 0,
+  "explanation": "आर्यभट्ट गुप्त काल के विद्वान थे; उन्होंने 'आर्यभट्टीय' ग्रंथ में पृथ्वी के घूर्णन और ग्रहण का वैज्ञानिक कारण बताया।",
+  "n": 1607,
+  "options": [
+   "गुप्त काल / Gupta period",
+   "मौर्य काल / Mauryan period",
+   "मुगल काल / Mughal period",
+   "वैदिक काल / Vedic period"
+  ],
+  "q_en": "The famous mathematician-astronomer Aryabhata belonged to which period?",
+  "q_hi": "प्रसिद्ध गणितज्ञ-खगोलशास्त्री आर्यभट्ट किस काल के विद्वान थे?",
+  "subject": "History | Class 6"
+ },
+ {
+  "answer": 3,
+  "explanation": "कुतुब मीनार का निर्माण ऐबक ने शुरू कराया था, लेकिन इसे पूरा इल्तुतमिश ने कराया; बाद में फ़िरोज़ शाह तुगलक ने इसकी मरम्मत कराई।",
+  "n": 1608,
+  "options": [
+   "कुतुबुद्दीन ऐबक / Qutbuddin Aibak",
+   "बलबन / Balban",
+   "अलाउद्दीन खिलजी / Alauddin Khalji",
+   "इल्तुतमिश / Iltutmish"
+  ],
+  "q_en": "Which Sultan completed the construction of the Qutub Minar in Delhi?",
+  "q_hi": "दिल्ली की कुतुब मीनार का निर्माण किस सुल्तान ने पूरा कराया था?",
+  "subject": "History | Class 7"
+ },
+ {
+  "answer": 1,
+  "explanation": "अलाउद्दीन खिलजी ने दिल्ली में वस्तुओं के दाम तय करके बाज़ार नियंत्रण व्यवस्था लागू की, ताकि वह बड़ी सेना रख सके।",
+  "n": 1609,
+  "options": [
+   "भूमि दान व्यवस्था / Land grant system",
+   "बाज़ार नियंत्रण व्यवस्था / Market control system",
+   "मनसबदारी व्यवस्था / Mansabdari system",
+   "दीन-ए-इलाही / Din-i-Ilahi"
+  ],
+  "q_en": "Alauddin Khalji is especially famous in history for which system?",
+  "q_hi": "अलाउद्दीन खिलजी इतिहास में विशेष रूप से किस व्यवस्था के लिए प्रसिद्ध है?",
+  "subject": "History | Class 7"
+ },
+ {
+  "n": 1610,
+  "subject": "History | Class 7",
+  "q_hi": "बहमनी साम्राज्य के संस्थापक कौन थे?",
+  "q_en": "Who was the founder of the Bahmani Kingdom?",
+  "options": [
+   "मुहम्मद बिन तुगलक / Muhammad bin Tughlaq",
+   "फ़िरोज़ शाह बहमनी / Firoz Shah Bahmani",
+   "महमूद गवाँ / Mahmud Gawan",
+   "अलाउद्दीन हसन बहमन शाह / Alauddin Hasan Bahman Shah"
+  ],
+  "answer": 3,
+  "explanation": "1347 ई. में अलाउद्दीन हसन बहमन शाह ने दिल्ली सल्तनत के विरुद्ध विद्रोह करके दक्कन में बहमनी राज्य की स्थापना की; गुलबर्गा उसकी राजधानी थी।"
+ },
+ {
+  "answer": 0,
+  "explanation": "पानीपत का प्रथम युद्ध 1526 में बाबर और इब्राहिम लोदी के बीच हुआ, जिसमें बाबर की जीत से मुगल साम्राज्य की नींव पड़ी।",
+  "n": 1611,
+  "options": [
+   "1526 ई. / 1526 CE",
+   "1556 ई. / 1556 CE",
+   "1540 ई. / 1540 CE",
+   "1761 ई. / 1761 CE"
+  ],
+  "q_en": "In which year was the First Battle of Panipat fought?",
+  "q_hi": "पानीपत का प्रथम युद्ध किस वर्ष हुआ था?",
+  "subject": "History | Class 7"
+ },
+ {
+  "answer": 3,
+  "explanation": "शेरशाह सूरी ने 'रुपिया' नाम का चाँदी का सिक्का चलाया; उसने डाक व्यवस्था और सड़क-ए-आज़म (जी.टी. रोड) भी बनवाई।",
+  "n": 1612,
+  "options": [
+   "अकबर / Akbar",
+   "हुमायूँ / Humayun",
+   "बाबर / Babur",
+   "शेरशाह सूरी / Sher Shah Suri"
+  ],
+  "q_en": "Which ruler first issued the silver coin called 'Rupiya'?",
+  "q_hi": "'रुपिया' नाम का चाँदी का सिक्का सबसे पहले किस शासक ने चलाया था?",
+  "subject": "History | Class 11"
+ },
+ {
+  "answer": 1,
+  "explanation": "परंपरा के अनुसार कबीर स्वामी रामानंद के शिष्य थे; कबीर ने जाति-पाति और आडंबर का विरोध कर राम-रहीम की एकता का संदेश दिया।",
+  "n": 1613,
+  "options": [
+   "रामानुज / Ramanuja",
+   "रामानंद / Ramananda",
+   "चैतन्य महाप्रभु / Chaitanya Mahaprabhu",
+   "वल्लभाचार्य / Vallabhacharya"
+  ],
+  "q_en": "According to tradition, who is regarded as the guru of the Bhakti saint Kabir?",
+  "q_hi": "परंपरा के अनुसार भक्ति संत कबीर के गुरु कौन माने जाते हैं?",
+  "subject": "History | Class 7"
+ },
+ {
+  "answer": 2,
+  "explanation": "10 मई 1857 को मेरठ के सिपाहियों ने विद्रोह शुरू किया और अगले दिन दिल्ली पहुँचकर बहादुर शाह ज़फ़र को नेता घोषित किया।",
+  "n": 1614,
+  "options": [
+   "29 मार्च 1857 / 29 March 1857",
+   "24 अप्रैल 1857 / 24 April 1857",
+   "10 मई 1857 / 10 May 1857",
+   "31 मई 1857 / 31 May 1857"
+  ],
+  "q_en": "When did the Revolt of 1857 begin from Meerut?",
+  "q_hi": "1857 का विद्रोह मेरठ से कब शुरू हुआ था?",
+  "subject": "History | Class 8"
+ },
+ {
+  "answer": 0,
+  "explanation": "झाँसी में विद्रोह का नेतृत्व रानी लक्ष्मीबाई ने किया; बेगम हज़रत महल ने लखनऊ (अवध) में नेतृत्व संभाला था।",
+  "n": 1615,
+  "options": [
+   "रानी लक्ष्मीबाई / Rani Lakshmibai",
+   "बेगम हज़रत महल / Begum Hazrat Mahal",
+   "रानी अवंतीबाई / Rani Avantibai",
+   "झलकारी बाई / Jhalkari Bai"
+  ],
+  "q_en": "Who led the Revolt of 1857 in Jhansi?",
+  "q_hi": "1857 के विद्रोह में झाँसी का नेतृत्व किसने किया था?",
+  "subject": "History | Class 8"
+ },
+ {
+  "answer": 3,
+  "explanation": "कांग्रेस का पहला अधिवेशन दिसंबर 1885 में बंबई के गोकुलदास तेजपाल संस्कृत कॉलेज में हुआ, जिसकी अध्यक्षता डब्ल्यू.सी. बनर्जी ने की।",
+  "n": 1616,
+  "options": [
+   "कलकत्ता / Calcutta",
+   "मद्रास / Madras",
+   "दिल्ली / Delhi",
+   "बंबई / Bombay"
+  ],
+  "q_en": "Where was the first session of the Indian National Congress (1885) held?",
+  "q_hi": "भारतीय राष्ट्रीय कांग्रेस का पहला अधिवेशन (1885) कहाँ हुआ था?",
+  "subject": "History | Class 8"
+ },
+ {
+  "answer": 1,
+  "explanation": "1907 के सूरत अधिवेशन में कांग्रेस गरम दल और नरम दल में बँट गई; दोनों दल 1916 के लखनऊ अधिवेशन में फिर एक हुए।",
+  "n": 1617,
+  "options": [
+   "1905 ई. / 1905 CE",
+   "1907 ई. / 1907 CE",
+   "1916 ई. / 1916 CE",
+   "1920 ई. / 1920 CE"
+  ],
+  "q_en": "In which year did the Congress split (Extremists–Moderates) at the Surat session?",
+  "q_hi": "सूरत अधिवेशन में कांग्रेस का विभाजन (गरम दल–नरम दल) किस वर्ष हुआ?",
+  "subject": "History | Class 12"
+ },
+ {
+  "answer": 2,
+  "explanation": "गांधी जी ने 12 मार्च 1930 को साबरमती आश्रम से दांडी यात्रा शुरू की और 6 अप्रैल 1930 को दांडी में नमक कानून तोड़ा।",
+  "n": 1618,
+  "options": [
+   "26 जनवरी 1930 / 26 January 1930",
+   "6 अप्रैल 1930 / 6 April 1930",
+   "12 मार्च 1930 / 12 March 1930",
+   "5 मई 1930 / 5 May 1930"
+  ],
+  "q_en": "When did Mahatma Gandhi begin the Dandi March (Salt Satyagraha)?",
+  "q_hi": "महात्मा गांधी ने दांडी यात्रा (नमक सत्याग्रह) कब शुरू की थी?",
+  "subject": "History | Class 10"
+ },
+ {
+  "n": 1619,
+  "subject": "History | Class 10",
+  "q_hi": "साइमन कमीशन भारत कब आया था?",
+  "q_en": "When did the Simon Commission arrive in India?",
+  "options": [
+   "1928 ई. / 1928 CE",
+   "1927 ई. / 1927 CE",
+   "1929 ई. / 1929 CE",
+   "1930 ई. / 1930 CE"
+  ],
+  "answer": 0,
+  "explanation": "साइमन कमीशन फरवरी 1928 में भारत पहुँचा था; इसमें एक भी भारतीय सदस्य न होने के कारण पूरे देश में 'साइमन वापस जाओ' के नारों के साथ इसका बहिष्कार हुआ।"
+ },
+ {
+  "answer": 3,
+  "explanation": "काकोरी कांड 9 अगस्त 1925 को हुआ, जिसमें रामप्रसाद बिस्मिल, अशफ़ाक़उल्ला खाँ आदि क्रांतिकारी शामिल थे।",
+  "n": 1620,
+  "options": [
+   "1919 ई. / 1919 CE",
+   "1922 ई. / 1922 CE",
+   "1928 ई. / 1928 CE",
+   "1925 ई. / 1925 CE"
+  ],
+  "q_en": "In which year did the Kakori train robbery take place?",
+  "q_hi": "काकोरी ट्रेन डकैती कांड किस वर्ष हुआ था?",
+  "subject": "History | Class 12"
+ },
+ {
+  "answer": 1,
+  "explanation": "कांग्रेस अध्यक्ष पद से इस्तीफ़ा देने के बाद सुभाष चंद्र बोस ने 1939 में फ़ॉरवर्ड ब्लॉक की स्थापना की।",
+  "n": 1621,
+  "options": [
+   "1938 ई. / 1938 CE",
+   "1939 ई. / 1939 CE",
+   "1941 ई. / 1941 CE",
+   "1943 ई. / 1943 CE"
+  ],
+  "q_en": "In which year did Subhas Chandra Bose found the 'Forward Bloc'?",
+  "q_hi": "सुभाष चंद्र बोस ने 'फ़ॉरवर्ड ब्लॉक' की स्थापना किस वर्ष की थी?",
+  "subject": "History | Class 12"
+ },
+ {
+  "answer": 2,
+  "explanation": "11 दिसंबर 1946 को डॉ. राजेंद्र प्रसाद संविधान सभा के स्थायी अध्यक्ष चुने गए; डॉ. सच्चिदानंद सिन्हा अस्थायी (अंतरिम) अध्यक्ष थे।",
+  "n": 1622,
+  "options": [
+   "जवाहरलाल नेहरू / Jawaharlal Nehru",
+   "सरदार वल्लभभाई पटेल / Sardar Vallabhbhai Patel",
+   "डॉ. राजेंद्र प्रसाद / Dr. Rajendra Prasad",
+   "मौलाना अबुल कलाम आज़ाद / Maulana Abul Kalam Azad"
+  ],
+  "q_en": "Who was the permanent President of the Constituent Assembly?",
+  "q_hi": "संविधान सभा के स्थायी अध्यक्ष कौन थे?",
+  "subject": "History | Class 11"
+ },
+ {
+  "answer": 0,
+  "explanation": "तिनकठिया व्यवस्था में किसानों को अपनी भूमि के 3/20 भाग पर नील की खेती करनी पड़ती थी; गांधी जी का भारत में पहला सत्याग्रह इसी के विरुद्ध चंपारण में हुआ।",
+  "n": 1623,
+  "options": [
+   "तिनकठिया व्यवस्था / Tinkathia system",
+   "ज़मींदारी व्यवस्था / Zamindari system",
+   "रैयतवाड़ी व्यवस्था / Ryotwari system",
+   "महालवाड़ी व्यवस्था / Mahalwari system"
+  ],
+  "q_en": "The Champaran Satyagraha (1917) was against which system?",
+  "q_hi": "चंपारण सत्याग्रह (1917) किस व्यवस्था के विरुद्ध किया गया था?",
+  "subject": "History | Bihar Special"
+ },
+ {
+  "answer": 3,
+  "explanation": "नालंदा विश्वविद्यालय की स्थापना गुप्त शासक कुमारगुप्त प्रथम ने 5वीं शताब्दी में की थी; धर्मपाल ने विक्रमशिला विश्वविद्यालय बनवाया था।",
+  "n": 1624,
+  "options": [
+   "हर्षवर्धन / Harshavardhana",
+   "धर्मपाल / Dharmapala",
+   "चंद्रगुप्त द्वितीय / Chandragupta II",
+   "कुमारगुप्त प्रथम / Kumaragupta I"
+  ],
+  "q_en": "Which Gupta ruler founded the ancient Nalanda University?",
+  "q_hi": "प्राचीन नालंदा विश्वविद्यालय की स्थापना किस गुप्त शासक ने की थी?",
+  "subject": "History | Bihar Special"
+ },
+ {
+  "answer": 1,
+  "explanation": "22 मार्च 1912 को बिहार (उड़ीसा सहित) बंगाल से अलग प्रांत बना — इसीलिए 22 मार्च को बिहार दिवस मनाया जाता है; 1936 में उड़ीसा अलग प्रांत बना।",
+  "n": 1625,
+  "options": [
+   "1905 ई. / 1905 CE",
+   "1912 ई. / 1912 CE",
+   "1936 ई. / 1936 CE",
+   "1947 ई. / 1947 CE"
+  ],
+  "q_en": "When did Bihar become a separate province from Bengal?",
+  "q_hi": "बिहार बंगाल से अलग होकर एक पृथक प्रांत कब बना?",
+  "subject": "History | Bihar Special"
+ },
+ {
+  "answer": 0,
+  "explanation": "संविधान सभा की पहली बैठक 9 दिसंबर 1946 को हुई, जिसमें डॉ. सच्चिदानंद सिन्हा को अस्थायी अध्यक्ष बनाया गया।",
+  "n": 1626,
+  "options": [
+   "9 दिसंबर 1946 / 9 December 1946",
+   "26 जनवरी 1950 / 26 January 1950",
+   "15 अगस्त 1947 / 15 August 1947",
+   "26 नवंबर 1949 / 26 November 1949"
+  ],
+  "q_en": "When was the first meeting of the Constituent Assembly held?",
+  "q_hi": "संविधान सभा की पहली बैठक कब हुई थी?",
+  "subject": "Polity | Class 11"
+ },
+ {
+  "answer": 2,
+  "explanation": "डॉ. राजेंद्र प्रसाद संविधान सभा के स्थायी अध्यक्ष थे, जबकि एच. सी. मुखर्जी इसके उपाध्यक्ष चुने गए थे।",
+  "n": 1627,
+  "options": [
+   "डॉ. राजेंद्र प्रसाद / Dr. Rajendra Prasad",
+   "डॉ. बी. आर. अंबेडकर / Dr. B. R. Ambedkar",
+   "एच. सी. मुखर्जी / H. C. Mookerjee",
+   "जवाहरलाल नेहरू / Jawaharlal Nehru"
+  ],
+  "q_en": "Who was the Vice-President of the Constituent Assembly?",
+  "q_hi": "संविधान सभा के उपाध्यक्ष कौन थे?",
+  "subject": "Polity | Class 11"
+ },
+ {
+  "answer": 2,
+  "explanation": "42वें संविधान संशोधन, 1976 द्वारा प्रस्तावना में 'समाजवादी', 'धर्मनिरपेक्ष' और 'अखंडता' शब्द जोड़े गए।",
+  "n": 1628,
+  "options": [
+   "44वाँ संशोधन, 1978 / 44th Amendment, 1978",
+   "52वाँ संशोधन, 1985 / 52nd Amendment, 1985",
+   "42वाँ संशोधन, 1976 / 42nd Amendment, 1976",
+   "61वाँ संशोधन, 1988 / 61st Amendment, 1988"
+  ],
+  "q_en": "By which Constitutional Amendment were the words 'Socialist', 'Secular' and 'Integrity' added to the Preamble?",
+  "q_hi": "प्रस्तावना में 'समाजवादी', 'धर्मनिरपेक्ष' और 'अखंडता' शब्द किस संविधान संशोधन से जोड़े गए?",
+  "subject": "Polity | Class 11"
+ },
+ {
+  "answer": 3,
+  "explanation": "संविधान 26 नवंबर 1949 को अपनाया गया, जबकि यह लागू 26 जनवरी 1950 को हुआ।",
+  "n": 1629,
+  "options": [
+   "15 अगस्त 1947 / 15 August 1947",
+   "26 जनवरी 1950 / 26 January 1950",
+   "9 दिसंबर 1946 / 9 December 1946",
+   "26 नवंबर 1949 / 26 November 1949"
+  ],
+  "q_en": "When was the Constitution of India adopted by the Constituent Assembly?",
+  "q_hi": "भारत का संविधान संविधान सभा द्वारा कब अपनाया गया?",
+  "subject": "Polity | Class 11"
+ },
+ {
+  "answer": 0,
+  "explanation": "मौलिक अधिकार संविधान के भाग III में अनुच्छेद 12 से 35 तक वर्णित हैं।",
+  "n": 1630,
+  "options": [
+   "भाग III, अनुच्छेद 12–35 / Part III, Articles 12–35",
+   "भाग II, अनुच्छेद 5–11 / Part II, Articles 5–11",
+   "भाग IV, अनुच्छेद 36–51 / Part IV, Articles 36–51",
+   "भाग IVA, अनुच्छेद 51A / Part IVA, Article 51A"
+  ],
+  "q_en": "In which Part and Articles of the Constitution are the Fundamental Rights given?",
+  "q_hi": "मौलिक अधिकार संविधान के किस भाग और किन अनुच्छेदों में दिए गए हैं?",
+  "subject": "Polity | Class 11"
+ },
+ {
+  "answer": 1,
+  "explanation": "समानता का अधिकार अनुच्छेद 14 से 18 तक दिया गया है, जिसमें विधि के समक्ष समानता और अस्पृश्यता का अंत शामिल है।",
+  "n": 1631,
+  "options": [
+   "अनुच्छेद 19–22 / Articles 19–22",
+   "अनुच्छेद 14–18 / Articles 14–18",
+   "अनुच्छेद 23–24 / Articles 23–24",
+   "अनुच्छेद 25–28 / Articles 25–28"
+  ],
+  "q_en": "In which Articles is the Right to Equality given?",
+  "q_hi": "समानता का अधिकार किन अनुच्छेदों में दिया गया है?",
+  "subject": "Polity | Class 11"
+ },
+ {
+  "answer": 2,
+  "explanation": "अनुच्छेद 21 कहता है कि किसी व्यक्ति को विधि द्वारा स्थापित प्रक्रिया के अनुसार ही जीवन या दैहिक स्वतंत्रता से वंचित किया जाएगा।",
+  "n": 1632,
+  "options": [
+   "अनुच्छेद 14 / Article 14",
+   "अनुच्छेद 19 / Article 19",
+   "अनुच्छेद 21 / Article 21",
+   "अनुच्छेद 32 / Article 32"
+  ],
+  "q_en": "In which Article is the protection of life and personal liberty given?",
+  "q_hi": "प्राण और दैहिक स्वतंत्रता का संरक्षण किस अनुच्छेद में दिया गया है?",
+  "subject": "Polity | Class 11"
+ },
+ {
+  "answer": 3,
+  "explanation": "मौलिक कर्तव्य भाग IVA के अनुच्छेद 51A में हैं; इन्हें 42वें संशोधन, 1976 से जोड़ा गया था।",
+  "n": 1633,
+  "options": [
+   "भाग III / Part III",
+   "भाग IV / Part IV",
+   "भाग II / Part II",
+   "भाग IVA / Part IVA"
+  ],
+  "q_en": "In which Part of the Constitution are the Fundamental Duties?",
+  "q_hi": "मौलिक कर्तव्य संविधान के किस भाग में हैं?",
+  "subject": "Polity | Class 11"
+ },
+ {
+  "answer": 0,
+  "explanation": "राज्य के नीति निदेशक तत्त्व भाग IV में अनुच्छेद 36 से 51 तक दिए गए हैं और ये न्यायालय में प्रवर्तनीय नहीं हैं।",
+  "n": 1634,
+  "options": [
+   "भाग IV, अनुच्छेद 36–51 / Part IV, Articles 36–51",
+   "भाग III, अनुच्छेद 12–35 / Part III, Articles 12–35",
+   "भाग V, अनुच्छेद 52–151 / Part V, Articles 52–151",
+   "भाग VI, अनुच्छेद 152–237 / Part VI, Articles 152–237"
+  ],
+  "q_en": "In which Part are the Directive Principles of State Policy given?",
+  "q_hi": "राज्य के नीति निदेशक तत्त्व किस भाग में दिए गए हैं?",
+  "subject": "Polity | Class 11"
+ },
+ {
+  "answer": 1,
+  "explanation": "अनुच्छेद 54 के अनुसार राष्ट्रपति का चुनाव संसद के दोनों सदनों और राज्य विधानसभाओं के निर्वाचित सदस्यों से बने निर्वाचक मंडल द्वारा होता है।",
+  "n": 1635,
+  "options": [
+   "केवल संसद के निर्वाचित सदस्य / Only elected members of Parliament",
+   "संसद और राज्य विधानसभाओं के निर्वाचित सदस्य / Elected members of Parliament and State Legislative Assemblies",
+   "संसद और विधानसभाओं के सभी सदस्य, मनोनीत सहित / All members of Parliament and Assemblies, including nominated",
+   "प्रधानमंत्री और मंत्रिपरिषद / Prime Minister and Council of Ministers"
+  ],
+  "q_en": "Who are included in the electoral college for the election of the President?",
+  "q_hi": "राष्ट्रपति के चुनाव के निर्वाचक मंडल में कौन शामिल होते हैं?",
+  "subject": "Polity | Class 9"
+ },
+ {
+  "answer": 1,
+  "explanation": "अनुच्छेद 64 के अनुसार भारत का उपराष्ट्रपति राज्य सभा का पदेन सभापति होता है।",
+  "n": 1636,
+  "options": [
+   "राष्ट्रपति / The President",
+   "भारत का उपराष्ट्रपति / The Vice-President of India",
+   "प्रधानमंत्री / The Prime Minister",
+   "राज्य सभा का उपसभापति / The Deputy Chairman of Rajya Sabha"
+  ],
+  "q_en": "Who is the ex-officio Chairman of the Rajya Sabha?",
+  "q_hi": "राज्य सभा का पदेन (ex-officio) सभापति कौन होता है?",
+  "subject": "Polity | Class 11"
+ },
+ {
+  "answer": 3,
+  "explanation": "अनुच्छेद 109 के अनुसार धन विधेयक केवल लोकसभा में पेश किया जा सकता है; राज्यसभा उसे अधिकतम 14 दिन रोक सकती है।",
+  "n": 1637,
+  "options": [
+   "केवल राज्यसभा में / Only in Rajya Sabha",
+   "किसी भी सदन में / In either House",
+   "राष्ट्रपति कार्यालय में / In the President's office",
+   "केवल लोकसभा में / Only in Lok Sabha"
+  ],
+  "q_en": "Where can a Money Bill be introduced in Parliament?",
+  "q_hi": "धन विधेयक (Money Bill) संसद में केवल कहाँ पेश किया जा सकता है?",
+  "subject": "Polity | Class 11"
+ },
+ {
+  "answer": 0,
+  "explanation": "अनुच्छेद 75 के अनुसार प्रधानमंत्री की नियुक्ति राष्ट्रपति करता है; सामान्यतः लोकसभा में बहुमत दल का नेता प्रधानमंत्री बनता है।",
+  "n": 1638,
+  "options": [
+   "राष्ट्रपति / The President",
+   "लोकसभा अध्यक्ष / Speaker of Lok Sabha",
+   "भारत के मुख्य न्यायाधीश / Chief Justice of India",
+   "उपराष्ट्रपति / The Vice-President"
+  ],
+  "q_en": "Who appoints the Prime Minister of India?",
+  "q_hi": "प्रधानमंत्री की नियुक्ति कौन करता है?",
+  "subject": "Polity | Class 9"
+ },
+ {
+  "answer": 0,
+  "explanation": "अनुच्छेद 76 के तहत महान्यायवादी की नियुक्ति राष्ट्रपति करता है और वह राष्ट्रपति के प्रसादपर्यंत पद पर रहता है।",
+  "n": 1639,
+  "options": [
+   "राष्ट्रपति / The President",
+   "प्रधानमंत्री / The Prime Minister",
+   "भारत के मुख्य न्यायाधीश / The Chief Justice of India",
+   "संसद / Parliament"
+  ],
+  "q_en": "Who appoints the Attorney General of India?",
+  "q_hi": "भारत के महान्यायवादी (Attorney General) की नियुक्ति कौन करता है?",
+  "subject": "Polity | Class 9"
+ },
+ {
+  "answer": 2,
+  "explanation": "अनुच्छेद 155 के अनुसार राज्यपाल की नियुक्ति राष्ट्रपति अपने हस्ताक्षर और मुहर सहित अधिपत्र द्वारा करता है।",
+  "n": 1640,
+  "options": [
+   "मुख्यमंत्री / The Chief Minister",
+   "प्रधानमंत्री / The Prime Minister",
+   "राष्ट्रपति / The President",
+   "उच्च न्यायालय के मुख्य न्यायाधीश / Chief Justice of the High Court"
+  ],
+  "q_en": "Who appoints the Governor of a State?",
+  "q_hi": "राज्य के राज्यपाल की नियुक्ति कौन करता है?",
+  "subject": "Polity | Class 7"
+ },
+ {
+  "answer": 3,
+  "explanation": "73वाँ संविधान संशोधन 24 अप्रैल 1993 से लागू हुआ था, इसलिए हर वर्ष 24 अप्रैल को राष्ट्रीय पंचायती राज दिवस मनाया जाता है।",
+  "n": 1641,
+  "options": [
+   "24 जनवरी / 24 January",
+   "2 अक्टूबर / 2 October",
+   "26 जनवरी / 26 January",
+   "24 अप्रैल / 24 April"
+  ],
+  "q_en": "When is National Panchayati Raj Day celebrated?",
+  "q_hi": "राष्ट्रीय पंचायती राज दिवस कब मनाया जाता है?",
+  "subject": "Polity | Class 6"
+ },
+ {
+  "answer": 0,
+  "explanation": "74वें संशोधन, 1992 से शहरी स्थानीय निकायों — नगर पंचायत, नगरपालिका और नगर निगम — को संवैधानिक दर्जा मिला।",
+  "n": 1642,
+  "options": [
+   "74वाँ संशोधन, 1992 / 74th Amendment, 1992",
+   "73वाँ संशोधन, 1992 / 73rd Amendment, 1992",
+   "86वाँ संशोधन, 2002 / 86th Amendment, 2002",
+   "97वाँ संशोधन, 2011 / 97th Amendment, 2011"
+  ],
+  "q_en": "Which Constitutional Amendment relates to Municipalities and Municipal Corporations?",
+  "q_hi": "नगरपालिकाओं और नगर निगमों से संबंधित संविधान संशोधन कौन-सा है?",
+  "subject": "Polity | Class 7"
+ },
+ {
+  "answer": 1,
+  "explanation": "अनुच्छेद 169 के तहत राज्य विधानसभा के प्रस्ताव पर संसद विधि बनाकर विधान परिषद का सृजन या समाप्ति कर सकती है।",
+  "n": 1643,
+  "options": [
+   "अनुच्छेद 168 / Article 168",
+   "अनुच्छेद 169 / Article 169",
+   "अनुच्छेद 170 / Article 170",
+   "अनुच्छेद 171 / Article 171"
+  ],
+  "q_en": "Under which Article can a Legislative Council in a State be created or abolished?",
+  "q_hi": "किसी राज्य में विधान परिषद का सृजन या समाप्ति किस अनुच्छेद के तहत होती है?",
+  "subject": "Polity | Class 7"
+ },
+ {
+  "answer": 1,
+  "explanation": "पटना उच्च न्यायालय की स्थापना 1916 में हुई थी; यह बिहार राज्य का उच्च न्यायालय है।",
+  "n": 1644,
+  "options": [
+   "1912 / 1912",
+   "1916 / 1916",
+   "1925 / 1925",
+   "1948 / 1948"
+  ],
+  "q_en": "In which year was the Patna High Court established?",
+  "q_hi": "पटना उच्च न्यायालय की स्थापना किस वर्ष हुई थी?",
+  "subject": "Polity | Class 8"
+ },
+ {
+  "answer": 3,
+  "explanation": "उच्च न्यायालय के न्यायाधीश 62 वर्ष की आयु तक पद पर रहते हैं (अनुच्छेद 217)।",
+  "n": 1645,
+  "options": [
+   "65 वर्ष / 65 years",
+   "60 वर्ष / 60 years",
+   "58 वर्ष / 58 years",
+   "62 वर्ष / 62 years"
+  ],
+  "q_en": "At what age do the judges of a High Court retire?",
+  "q_hi": "उच्च न्यायालय के न्यायाधीश किस आयु में सेवानिवृत्त होते हैं?",
+  "subject": "Polity | Class 8"
+ },
+ {
+  "answer": 0,
+  "explanation": "अनुच्छेद 32 मौलिक अधिकारों के उल्लंघन पर सीधे सर्वोच्च न्यायालय जाने का अधिकार देता है; अंबेडकर ने इसे संविधान की आत्मा और हृदय कहा।",
+  "n": 1646,
+  "options": [
+   "अनुच्छेद 32 / Article 32",
+   "अनुच्छेद 21 / Article 21",
+   "अनुच्छेद 19 / Article 19",
+   "अनुच्छेद 370 / Article 370"
+  ],
+  "q_en": "Which Article did Dr. Ambedkar call the 'heart and soul' of the Constitution?",
+  "q_hi": "डॉ. अंबेडकर ने किस अनुच्छेद को संविधान की 'आत्मा और हृदय' कहा था?",
+  "subject": "Polity | Class 11"
+ },
+ {
+  "answer": 1,
+  "explanation": "अनुच्छेद 324 निर्वाचन आयोग को संसद, राज्य विधानमंडलों, राष्ट्रपति और उपराष्ट्रपति के चुनावों का अधीक्षण, निर्देशन और नियंत्रण देता है।",
+  "n": 1647,
+  "options": [
+   "अनुच्छेद 280 / Article 280",
+   "अनुच्छेद 324 / Article 324",
+   "अनुच्छेद 315 / Article 315",
+   "अनुच्छेद 76 / Article 76"
+  ],
+  "q_en": "Under which Article is the Election Commission of India constituted?",
+  "q_hi": "भारत निर्वाचन आयोग का गठन किस अनुच्छेद के तहत होता है?",
+  "subject": "Polity | Class 11"
+ },
+ {
+  "answer": 2,
+  "explanation": "सातवीं अनुसूची में संघ, राज्य और समवर्ती सूचियों द्वारा केंद्र व राज्यों के बीच शक्तियों का विभाजन संघीय व्यवस्था की मुख्य विशेषता है।",
+  "n": 1648,
+  "options": [
+   "एकल नागरिकता / Single citizenship",
+   "लचीला संविधान / Flexible constitution",
+   "केंद्र और राज्यों के बीच शक्तियों का विभाजन / Division of powers between the Centre and the States",
+   "राज्यों को अलग होने का अधिकार / Right of states to secede"
+  ],
+  "q_en": "Which of the following is a feature of the Indian federal system?",
+  "q_hi": "निम्न में से कौन-सी भारतीय संघीय व्यवस्था की विशेषता है?",
+  "subject": "Polity | Class 11"
+ },
+ {
+  "answer": 3,
+  "explanation": "अनुच्छेद 352 के तहत युद्ध, बाह्य आक्रमण या सशस्त्र विद्रोह के आधार पर राष्ट्रपति राष्ट्रीय आपातकाल घोषित कर सकता है।",
+  "n": 1649,
+  "options": [
+   "अनुच्छेद 356 / Article 356",
+   "अनुच्छेद 360 / Article 360",
+   "अनुच्छेद 368 / Article 368",
+   "अनुच्छेद 352 / Article 352"
+  ],
+  "q_en": "Under which Article is National Emergency proclaimed?",
+  "q_hi": "राष्ट्रीय आपातकाल किस अनुच्छेद के तहत घोषित किया जाता है?",
+  "subject": "Polity | Class 11"
+ },
+ {
+  "answer": 0,
+  "explanation": "अनुच्छेद 280 के तहत राष्ट्रपति प्रत्येक पाँच वर्ष पर वित्त आयोग का गठन करता है, जो केंद्र और राज्यों के बीच कर-राजस्व के बँटवारे की सिफारिश करता है।",
+  "n": 1650,
+  "options": [
+   "अनुच्छेद 280, प्रत्येक 5 वर्ष / Article 280, every 5 years",
+   "अनुच्छेद 324, प्रत्येक 6 वर्ष / Article 324, every 6 years",
+   "अनुच्छेद 263, प्रत्येक 4 वर्ष / Article 263, every 4 years",
+   "अनुच्छेद 312, प्रत्येक 10 वर्ष / Article 312, every 10 years"
+  ],
+  "q_en": "Under which Article is the Finance Commission constituted, and at what interval?",
+  "q_hi": "वित्त आयोग का गठन किस अनुच्छेद के तहत, कितने वर्षों के अंतराल पर होता है?",
+  "subject": "Polity | Class 11"
+ },
+ {
+  "answer": 0,
+  "explanation": "पृथ्वी अपने अक्ष पर पश्चिम से पूर्व की ओर लगभग 24 घंटे में एक चक्कर पूरा करती है; इसी घूर्णन से दिन और रात होते हैं।",
+  "n": 1651,
+  "options": [
+   "24 घंटे / 24 hours",
+   "365 दिन / 365 days",
+   "30 दिन / 30 days",
+   "12 घंटे / 12 hours"
+  ],
+  "q_en": "In approximately how much time does the Earth complete one rotation on its axis?",
+  "q_hi": "पृथ्वी अपने अक्ष पर एक पूरा चक्कर लगाने में लगभग कितना समय लेती है?",
+  "subject": "Geography | Class 6"
+ },
+ {
+  "answer": 2,
+  "explanation": "पृथ्वी का अक्ष कक्षीय तल से 66½° का कोण बनाता है; इसी झुकाव के कारण पृथ्वी पर ऋतुएँ बदलती हैं।",
+  "n": 1652,
+  "options": [
+   "23½ डिग्री / 23½ degrees",
+   "45 डिग्री / 45 degrees",
+   "66½ डिग्री / 66½ degrees",
+   "90 डिग्री / 90 degrees"
+  ],
+  "q_en": "At what angle is the Earth's axis inclined to its orbital plane?",
+  "q_hi": "पृथ्वी का अक्ष उसके कक्षीय तल से कितने डिग्री का कोण बनाता है?",
+  "subject": "Geography | Class 6"
+ },
+ {
+  "answer": 1,
+  "explanation": "21 जून को सूर्य कर्क रेखा पर लंबवत चमकता है; उत्तरी गोलार्ध में यह सबसे लंबा दिन होता है।",
+  "n": 1653,
+  "options": [
+   "मकर रेखा / Tropic of Capricorn",
+   "कर्क रेखा / Tropic of Cancer",
+   "विषुवत रेखा / Equator",
+   "आर्कटिक वृत्त / Arctic Circle"
+  ],
+  "q_en": "On 21 June, the Sun shines directly overhead on which line?",
+  "q_hi": "21 जून को सूर्य किस रेखा के ठीक ऊपर चमकता है?",
+  "subject": "Geography | Class 6"
+ },
+ {
+  "answer": 3,
+  "explanation": "कंचनजंघा (8,586 मीटर) सिक्किम में स्थित भारत की सबसे ऊँची चोटी है; माउंट एवरेस्ट नेपाल में है।",
+  "n": 1654,
+  "options": [
+   "माउंट एवरेस्ट / Mount Everest",
+   "के-2 / K2",
+   "नंदा देवी / Nanda Devi",
+   "कंचनजंघा / Kangchenjunga"
+  ],
+  "q_en": "Which is the highest mountain peak located in India?",
+  "q_hi": "भारत में स्थित सबसे ऊँची पर्वत चोटी कौन-सी है?",
+  "subject": "Geography | Class 9"
+ },
+ {
+  "answer": 3,
+  "explanation": "थार मरुस्थल का सबसे बड़ा भाग राजस्थान के पश्चिमी हिस्से में है; यहाँ वर्षा बहुत कम होती है।",
+  "n": 1655,
+  "options": [
+   "गुजरात / Gujarat",
+   "हरियाणा / Haryana",
+   "मध्य प्रदेश / Madhya Pradesh",
+   "राजस्थान / Rajasthan"
+  ],
+  "q_en": "The Thar Desert is mainly spread over which state?",
+  "q_hi": "थार का मरुस्थल मुख्य रूप से किस राज्य में फैला है?",
+  "subject": "Geography | Class 9"
+ },
+ {
+  "answer": 0,
+  "explanation": "उत्तरी मैदान सिंधु, गंगा और ब्रह्मपुत्र तथा उनकी सहायक नदियों द्वारा लाए गए जलोढ़ के निक्षेप से बना है।",
+  "n": 1656,
+  "options": [
+   "सिंधु, गंगा और ब्रह्मपुत्र / Indus, Ganga and Brahmaputra",
+   "गंगा, यमुना और गोदावरी / Ganga, Yamuna and Godavari",
+   "नर्मदा, तापी और महानदी / Narmada, Tapi and Mahanadi",
+   "कृष्णा, कावेरी और महानदी / Krishna, Kaveri and Mahanadi"
+  ],
+  "q_en": "The vast Northern Plain of India is formed by the alluvium brought by which rivers?",
+  "q_hi": "उत्तरी भारत का विशाल मैदान किन नदियों द्वारा लाए गए जलोढ़ से बना है?",
+  "subject": "Geography | Class 9"
+ },
+ {
+  "answer": 3,
+  "explanation": "पूर्वी घाट और पश्चिमी घाट नीलगिरि की पहाड़ियों में मिलते हैं; यहीं प्रसिद्ध दोदाबेट्टा चोटी स्थित है।",
+  "n": 1657,
+  "options": [
+   "अरावली पहाड़ियाँ / Aravalli Hills",
+   "विंध्य पहाड़ियाँ / Vindhya Hills",
+   "सतपुड़ा पहाड़ियाँ / Satpura Hills",
+   "नीलगिरि पहाड़ियाँ / Nilgiri Hills"
+  ],
+  "q_en": "The Eastern Ghats and the Western Ghats meet at which hill region?",
+  "q_hi": "पूर्वी घाट और पश्चिमी घाट किस पहाड़ी क्षेत्र में आकर मिलते हैं?",
+  "subject": "Geography | Class 9"
+ },
+ {
+  "answer": 2,
+  "explanation": "डोडाबेट्टा (लगभग 2,637 मीटर) नीलगिरि पहाड़ियों की सबसे ऊँची चोटी है। यह तमिलनाडु में है और वहाँ एक वेधशाला भी स्थित है।",
+  "n": 1658,
+  "options": [
+   "गुरु शिखर / Guru Shikhar",
+   "धूपगढ़ / Dhupgarh",
+   "डोडाबेट्टा / Doddabetta",
+   "महेंद्रगिरि / Mahendragiri"
+  ],
+  "q_en": "Which is the highest peak of the Nilgiri Hills?",
+  "q_hi": "नीलगिरि पहाड़ियों की सबसे ऊँची चोटी कौन-सी है?",
+  "subject": "Geography | Class 9"
+ },
+ {
+  "answer": 1,
+  "explanation": "भाखड़ा नांगल बांध सतलुज नदी पर बना है; इससे बनी गोबिंद सागर झील हिमाचल प्रदेश में है।",
+  "n": 1659,
+  "options": [
+   "ब्यास / Beas",
+   "सतलुज / Satluj",
+   "रावी / Ravi",
+   "चिनाब / Chenab"
+  ],
+  "q_en": "The Bhakra Nangal Dam is built on which river?",
+  "q_hi": "भाखड़ा नांगल बांध किस नदी पर बनाया गया है?",
+  "subject": "Geography | Class 9"
+ },
+ {
+  "answer": 2,
+  "explanation": "ब्रह्मपुत्र बांग्लादेश में जमुना कहलाती है और आगे गंगा (पद्मा) से मिलकर मेघना बन जाती है।",
+  "n": 1660,
+  "options": [
+   "पद्मा / Padma",
+   "मेघना / Meghna",
+   "जमुना / Jamuna",
+   "हुगली / Hugli"
+  ],
+  "q_en": "By what name is the Brahmaputra river known in Bangladesh?",
+  "q_hi": "ब्रह्मपुत्र नदी बांग्लादेश में किस नाम से जानी जाती है?",
+  "subject": "Geography | Class 9"
+ },
+ {
+  "answer": 3,
+  "explanation": "हीराकुंड बांध ओडिशा में महानदी पर बना है; यह विश्व के सबसे लंबे बांधों में से एक है।",
+  "n": 1661,
+  "options": [
+   "गोदावरी / Godavari",
+   "कृष्णा / Krishna",
+   "सुवर्णरेखा / Subarnarekha",
+   "महानदी / Mahanadi"
+  ],
+  "q_en": "The Hirakud Dam is located on which river?",
+  "q_hi": "हीराकुंड बांध किस नदी पर स्थित है?",
+  "subject": "Geography | Class 9"
+ },
+ {
+  "answer": 2,
+  "explanation": "भारत की अधिकांश वर्षा जून से सितंबर के बीच दक्षिण-पश्चिमी मानसून पवनों से होती है।",
+  "n": 1662,
+  "options": [
+   "उत्तर-पूर्वी व्यापारिक पवन / North-east trade winds",
+   "पश्चिमी विक्षोभ / Western disturbances",
+   "दक्षिण-पश्चिमी मानसून / South-west monsoon",
+   "स्थानीय पवन / Local winds"
+  ],
+  "q_en": "Most of the rainfall in India is caused by which winds?",
+  "q_hi": "भारत में अधिकांश वर्षा किस पवन से होती है?",
+  "subject": "Geography | Class 9"
+ },
+ {
+  "answer": 0,
+  "explanation": "मेघालय की खासी पहाड़ियों में स्थित मासिनराम विश्व का सबसे अधिक औसत वर्षा वाला स्थान है।",
+  "n": 1663,
+  "options": [
+   "मासिनराम / Mawsynram",
+   "चेरापूंजी / Cherrapunji",
+   "महाबलेश्वर / Mahabaleshwar",
+   "अगुम्बे / Agumbe"
+  ],
+  "q_en": "Which place receives the highest average rainfall in the world?",
+  "q_hi": "विश्व में सबसे अधिक औसत वर्षा प्राप्त करने वाला स्थान कौन-सा है?",
+  "subject": "Geography | Class 9"
+ },
+ {
+  "answer": 2,
+  "explanation": "भूमध्य सागर से आने वाले पश्चिमी विक्षोभ सर्दियों में पंजाब, हरियाणा आदि में हल्की वर्षा करते हैं, जो रबी की फसल के लिए लाभदायक होती है।",
+  "n": 1664,
+  "options": [
+   "दक्षिण-पश्चिमी मानसून / South-west monsoon",
+   "उष्णकटिबंधीय चक्रवात / Tropical cyclones",
+   "पश्चिमी विक्षोभ / Western disturbances",
+   "लू / Loo"
+  ],
+  "q_en": "The winter rainfall (mahawat) in north-western India is caused by what?",
+  "q_hi": "सर्दियों में उत्तर-पश्चिमी भारत में होने वाली वर्षा (महावट) किसके कारण होती है?",
+  "subject": "Geography | Class 9"
+ },
+ {
+  "answer": 1,
+  "explanation": "काली मृदा (रेगुर) लंबे समय तक नमी धारण कर सकती है, इसलिए यह कपास की खेती के लिए सर्वोत्तम मानी जाती है।",
+  "n": 1665,
+  "options": [
+   "जलोढ़ मृदा / Alluvial soil",
+   "काली मृदा / Black soil",
+   "लेटराइट मृदा / Laterite soil",
+   "मरुस्थलीय मृदा / Arid soil"
+  ],
+  "q_en": "Which soil is most suitable for the cultivation of cotton?",
+  "q_hi": "कपास की खेती के लिए सबसे उपयुक्त मृदा कौन-सी है?",
+  "subject": "Geography | Class 10"
+ },
+ {
+  "answer": 3,
+  "explanation": "जलोढ़ मृदा भारत के लगभग 40 प्रतिशत क्षेत्र में फैली है; यह सबसे व्यापक और उपजाऊ मृदा है।",
+  "n": 1666,
+  "options": [
+   "लगभग 25 प्रतिशत / About 25 percent",
+   "लगभग 60 प्रतिशत / About 60 percent",
+   "लगभग 10 प्रतिशत / About 10 percent",
+   "लगभग 40 प्रतिशत / About 40 percent"
+  ],
+  "q_en": "Alluvial soil is found over approximately what percentage of India's total area?",
+  "q_hi": "भारत के कुल क्षेत्रफल के लगभग कितने प्रतिशत भाग पर जलोढ़ मृदा पाई जाती है?",
+  "subject": "Geography | Class 10"
+ },
+ {
+  "answer": 0,
+  "explanation": "भारत में चावल का सबसे अधिक उत्पादन पश्चिम बंगाल में होता है; इसके बाद उत्तर प्रदेश और पंजाब का स्थान आता है।",
+  "n": 1667,
+  "options": [
+   "पश्चिम बंगाल / West Bengal",
+   "पंजाब / Punjab",
+   "उत्तर प्रदेश / Uttar Pradesh",
+   "छत्तीसगढ़ / Chhattisgarh"
+  ],
+  "q_en": "Which state produces the highest quantity of rice (paddy) in India?",
+  "q_hi": "भारत में सबसे अधिक चावल (धान) का उत्पादन किस राज्य में होता है?",
+  "subject": "Geography | Class 10"
+ },
+ {
+  "answer": 0,
+  "explanation": "झरिया झारखंड का प्रसिद्ध कोयला क्षेत्र है, जो दामोदर नदी घाटी में स्थित है।",
+  "n": 1668,
+  "options": [
+   "झारखंड / Jharkhand",
+   "पश्चिम बंगाल / West Bengal",
+   "ओडिशा / Odisha",
+   "छत्तीसगढ़ / Chhattisgarh"
+  ],
+  "q_en": "The Jharia coalfield is located in which state?",
+  "q_hi": "झरिया कोयला क्षेत्र किस राज्य में स्थित है?",
+  "subject": "Geography | Class 10"
+ },
+ {
+  "answer": 2,
+  "explanation": "बैलाडिला में उच्च कोटि का लौह अयस्क (हेमेटाइट) पाया जाता है, जिसका निर्यात विशाखापत्तनम बंदरगाह से होता है।",
+  "n": 1669,
+  "options": [
+   "कोयला / Coal",
+   "बॉक्साइट / Bauxite",
+   "लौह अयस्क / Iron ore",
+   "ताँबा / Copper"
+  ],
+  "q_en": "The Bailadila region of Chhattisgarh is famous for which mineral?",
+  "q_hi": "छत्तीसगढ़ का बैलाडिला क्षेत्र किस खनिज के लिए प्रसिद्ध है?",
+  "subject": "Geography | Class 10"
+ },
+ {
+  "answer": 1,
+  "explanation": "डिगबोई (असम) में 1901 में स्थापित रिफाइनरी भारत की सबसे पुरानी तेल शोधनशाला है।",
+  "n": 1670,
+  "options": [
+   "मुंबई, महाराष्ट्र / Mumbai, Maharashtra",
+   "डिगबोई, असम / Digboi, Assam",
+   "कोच्चि, केरल / Kochi, Kerala",
+   "जामनगर, गुजरात / Jamnagar, Gujarat"
+  ],
+  "q_en": "Where is India's oldest oil refinery located?",
+  "q_hi": "भारत की सबसे पुरानी तेल शोधनशाला (रिफाइनरी) कहाँ स्थित है?",
+  "subject": "Geography | Class 10"
+ },
+ {
+  "answer": 0,
+  "explanation": "ग्रामीण क्षेत्रों में 2400 कैलोरी और शहरी क्षेत्रों में 2100 कैलोरी प्रतिदिन प्रति व्यक्ति गरीबी रेखा का आधार माना गया है।",
+  "n": 1671,
+  "options": [
+   "2400 कैलोरी / 2400 calories",
+   "2100 कैलोरी / 2100 calories",
+   "1800 कैलोरी / 1800 calories",
+   "2700 कैलोरी / 2700 calories"
+  ],
+  "q_en": "For determining the poverty line, what calorie requirement per person per day has been fixed for rural areas?",
+  "q_hi": "गरीबी रेखा के निर्धारण में ग्रामीण क्षेत्रों के लिए प्रति व्यक्ति प्रतिदिन कितनी कैलोरी की आवश्यकता मानी गई है?",
+  "subject": "Economics | Class 9"
+ },
+ {
+  "answer": 3,
+  "explanation": "NABARD की स्थापना 12 जुलाई 1982 को हुई थी; यह कृषि और ग्रामीण विकास के लिए वित्त उपलब्ध कराने वाली शीर्ष संस्था है।",
+  "n": 1672,
+  "options": [
+   "1975 / 1975",
+   "1980 / 1980",
+   "1991 / 1991",
+   "1982 / 1982"
+  ],
+  "q_en": "In which year was NABARD (National Bank for Agriculture and Rural Development) established?",
+  "q_hi": "NABARD (राष्ट्रीय कृषि और ग्रामीण विकास बैंक) की स्थापना किस वर्ष हुई थी?",
+  "subject": "Economics | Class 10"
+ },
+ {
+  "answer": 3,
+  "explanation": "भारतीय रिज़र्व बैंक केंद्र सरकार की ओर से करेंसी नोट जारी करता है और देश के बैंकों के बैंक के रूप में कार्य करता है।",
+  "n": 1673,
+  "options": [
+   "भारतीय स्टेट बैंक / State Bank of India",
+   "वित्त मंत्रालय / Ministry of Finance",
+   "नीति आयोग / NITI Aayog",
+   "भारतीय रिज़र्व बैंक / Reserve Bank of India"
+  ],
+  "q_en": "Who has the authority to issue currency notes in India?",
+  "q_hi": "भारत में करेंसी नोट जारी करने का अधिकार किसे है?",
+  "subject": "Economics | Class 10"
+ },
+ {
+  "answer": 0,
+  "explanation": "प्रच्छन्न बेरोज़गारी में कुछ लोगों को काम से हटा देने पर भी कुल उत्पादन में कमी नहीं आती; यह कृषि क्षेत्र में अधिक पाई जाती है।",
+  "n": 1674,
+  "options": [
+   "आवश्यकता से अधिक लोगों का एक ही काम में लगे होना / More people engaged in a work than required",
+   "काम की तलाश ही न करना / Not looking for work at all",
+   "केवल मौसम के अनुसार काम मिलना / Getting work only according to the season",
+   "पढ़े-लिखे लोगों को काम न मिलना / Educated people not getting jobs"
+  ],
+  "q_en": "Disguised unemployment means —",
+  "q_hi": "प्रच्छन्न बेरोज़गारी का अर्थ है —",
+  "subject": "Economics | Class 9"
+ },
+ {
+  "answer": 1,
+  "explanation": "प्रधानमंत्री जन धन योजना 28 अगस्त 2014 को शुरू हुई थी; इसका उद्देश्य हर परिवार को बैंक खाते और वित्तीय सेवाओं से जोड़ना था।",
+  "n": 1675,
+  "options": [
+   "2010 / 2010",
+   "2014 / 2014",
+   "2016 / 2016",
+   "2020 / 2020"
+  ],
+  "q_en": "When was the Pradhan Mantri Jan Dhan Yojana launched?",
+  "q_hi": "प्रधानमंत्री जन धन योजना कब शुरू हुई थी?",
+  "subject": "Economics | Class 10"
+ },
+ {
+  "answer": 0,
+  "explanation": "प्रति व्यक्ति आय निकालने के लिए देश की राष्ट्रीय आय को उसकी कुल जनसंख्या से भाग दिया जाता है; विश्व बैंक देशों की तुलना इसी आधार पर करता है।",
+  "n": 1676,
+  "options": [
+   "राष्ट्रीय आय ÷ कुल जनसंख्या / National income ÷ Total population",
+   "राष्ट्रीय आय × कुल जनसंख्या / National income × Total population",
+   "कुल निर्यात ÷ कुल जनसंख्या / Total exports ÷ Total population",
+   "कुल कर ÷ परिवारों की संख्या / Total tax ÷ Number of families"
+  ],
+  "q_en": "How is the per capita income of a country calculated?",
+  "q_hi": "किसी देश की प्रति व्यक्ति आय कैसे निकाली जाती है?",
+  "subject": "Economics | Class 10"
+ },
+ {
+  "answer": 1,
+  "explanation": "मानव विकास रिपोर्ट और HDI संयुक्त राष्ट्र विकास कार्यक्रम (UNDP) द्वारा प्रकाशित किए जाते हैं।",
+  "n": 1677,
+  "options": [
+   "विश्व बैंक / World Bank",
+   "संयुक्त राष्ट्र विकास कार्यक्रम (UNDP) / United Nations Development Programme (UNDP)",
+   "अंतरराष्ट्रीय मुद्रा कोष / International Monetary Fund",
+   "विश्व व्यापार संगठन / World Trade Organisation"
+  ],
+  "q_en": "Which organisation publishes the Human Development Index (HDI)?",
+  "q_hi": "मानव विकास सूचकांक (HDI) कौन-सी संस्था प्रकाशित करती है?",
+  "subject": "Economics | Class 10"
+ },
+ {
+  "answer": 2,
+  "explanation": "HDI में तीन आयाम होते हैं — प्रति व्यक्ति आय, शैक्षणिक स्तर (साक्षरता/स्कूल के वर्ष) और स्वास्थ्य (जन्म के समय जीवन प्रत्याशा)।",
+  "n": 1678,
+  "options": [
+   "आय, जनसंख्या और क्षेत्रफल / Income, population and area",
+   "केवल प्रति व्यक्ति आय / Per capita income only",
+   "आय, शिक्षा और स्वास्थ्य / Income, education and health",
+   "निर्यात, आयात और कर / Exports, imports and tax"
+  ],
+  "q_en": "On the basis of which three dimensions does the UNDP compare the development of countries?",
+  "q_hi": "UNDP देशों के विकास की तुलना किन तीन आयामों के आधार पर करता है?",
+  "subject": "Economics | Class 10"
+ },
+ {
+  "answer": 3,
+  "explanation": "प्राकृतिक संसाधनों का सीधे उपयोग करके वस्तुएँ प्राप्त करना प्राथमिक क्षेत्र कहलाता है — जैसे खेती, मछली पालन, खनन आदि।",
+  "n": 1679,
+  "options": [
+   "कपड़ा बनाना / Making cloth",
+   "बैंक में सेवा देना / Providing bank services",
+   "माल परिवहन करना / Transporting goods",
+   "खेती करना / Farming"
+  ],
+  "q_en": "Which of the following activities belongs to the Primary Sector?",
+  "q_hi": "निम्न में से कौन-सी गतिविधि प्राथमिक क्षेत्र (Primary Sector) से संबंधित है?",
+  "subject": "Economics | Class 10"
+ },
+ {
+  "answer": 0,
+  "explanation": "कच्चे माल को मशीनों या श्रम द्वारा तैयार माल में बदलना विनिर्माण है, जो द्वितीयक क्षेत्र के अंतर्गत आता है।",
+  "n": 1680,
+  "options": [
+   "द्वितीयक क्षेत्र / Secondary Sector",
+   "प्राथमिक क्षेत्र / Primary Sector",
+   "तृतीयक क्षेत्र / Tertiary Sector",
+   "इनमें से कोई नहीं / None of these"
+  ],
+  "q_en": "Manufacturing is an activity of which sector?",
+  "q_hi": "विनिर्माण (Manufacturing) किस क्षेत्र की गतिविधि है?",
+  "subject": "Economics | Class 10"
+ },
+ {
+  "answer": 1,
+  "explanation": "तृतीयक क्षेत्र को सेवा क्षेत्र भी कहते हैं — इसमें शिक्षा, स्वास्थ्य, व्यापार, परिवहन जैसी सेवाएँ शामिल हैं जो वस्तुओं के उत्पादन में सहायता करती हैं।",
+  "n": 1681,
+  "options": [
+   "प्राथमिक क्षेत्र / Primary Sector",
+   "तृतीयक क्षेत्र / Tertiary Sector",
+   "द्वितीयक क्षेत्र / Secondary Sector",
+   "सार्वजनिक क्षेत्र / Public Sector"
+  ],
+  "q_en": "The services of teachers, doctors and shopkeepers come under which sector?",
+  "q_hi": "शिक्षक, डॉक्टर और दुकानदार की सेवाएँ किस क्षेत्र में आती हैं?",
+  "subject": "Economics | Class 10"
+ },
+ {
+  "answer": 2,
+  "explanation": "बहुराष्ट्रीय कंपनी वह होती है जो एक से अधिक देशों में उत्पादन इकाइयाँ या कार्यालय स्थापित करके व्यापार करती है।",
+  "n": 1682,
+  "options": [
+   "केवल एक ही देश में काम करने वाली कंपनी / A company working in only one country",
+   "पूरी तरह सरकार के स्वामित्व वाली कंपनी / A company fully owned by the government",
+   "एक से अधिक देशों में कार्यालय या उत्पादन इकाइयाँ रखने वाली कंपनी / A company having offices or production units in more than one country",
+   "केवल निर्यात करने वाली कंपनी / A company that only exports"
+  ],
+  "q_en": "What is meant by a Multinational Company (MNC)?",
+  "q_hi": "बहुराष्ट्रीय कंपनी (MNC) से क्या अभिप्राय है?",
+  "subject": "Economics | Class 10"
+ },
+ {
+  "answer": 3,
+  "explanation": "वैश्वीकरण वह प्रक्रिया है जिसमें विभिन्न देशों की अर्थव्यवस्थाएँ व्यापार, निवेश और तकनीक के माध्यम से एक-दूसरे से गहराई से जुड़ जाती हैं।",
+  "n": 1683,
+  "options": [
+   "केवल आयात बढ़ाना / Only increasing imports",
+   "सभी वस्तुओं पर कर बढ़ाना / Increasing tax on all goods",
+   "देश की मुद्रा बदलना / Changing the currency of a country",
+   "दुनिया के देशों के बीच तेज़ी से बढ़ता आर्थिक जुड़ाव और एकीकरण / Rapid economic integration and interconnection between countries of the world"
+  ],
+  "q_en": "What is the main meaning of Globalisation?",
+  "q_hi": "वैश्वीकरण (Globalisation) का मुख्य अर्थ क्या है?",
+  "subject": "Economics | Class 10"
+ },
+ {
+  "answer": 0,
+  "explanation": "उपभोक्ता संरक्षण अधिनियम (COPRA) 1986 में बना; बाद में 2019 में इसके स्थान पर नया उपभोक्ता संरक्षण अधिनियम लाया गया।",
+  "n": 1684,
+  "options": [
+   "1986 में / In 1986",
+   "1991 में / In 1991",
+   "2005 में / In 2005",
+   "1972 में / In 1972"
+  ],
+  "q_en": "When was the Consumer Protection Act first enacted in India?",
+  "q_hi": "भारत में उपभोक्ता संरक्षण अधिनियम पहली बार कब बना?",
+  "subject": "Economics | Class 10"
+ },
+ {
+  "answer": 1,
+  "explanation": "उपभोक्ता के अधिकारों में सुरक्षा, सूचना, चयन, सुनवाई और शिकायत-निवारण का अधिकार शामिल हैं; अनुचित व्यवहार पर उपभोक्ता मंच में शिकायत की जा सकती है।",
+  "n": 1685,
+  "options": [
+   "मनचाही कीमत तय करने का अधिकार / Right to fix any price",
+   "शिकायत का निवारण पाने का अधिकार / Right to seek redressal of grievances",
+   "बिना बिल खरीदने का अधिकार / Right to buy without a bill",
+   "कर न देने का अधिकार / Right not to pay tax"
+  ],
+  "q_en": "Which of the following is a right of a consumer?",
+  "q_hi": "निम्न में से कौन-सा उपभोक्ता का एक अधिकार है?",
+  "subject": "Economics | Class 10"
+ },
+ {
+  "answer": 2,
+  "explanation": "समतल दर्पण का प्रतिबिंब हमेशा आभासी, सीधा, वस्तु के बराबर आकार का और दर्पण से उतनी ही दूरी पर बनता है जितनी दूरी पर वस्तु होती है।",
+  "n": 1686,
+  "options": [
+   "वास्तविक और उल्टा / Real and inverted",
+   "आभासी और उल्टा / Virtual and inverted",
+   "आभासी, सीधा और वस्तु के बराबर आकार का / Virtual, erect and of the same size as the object",
+   "वास्तविक और छोटा / Real and smaller"
+  ],
+  "q_en": "What is the nature of the image formed by a plane mirror?",
+  "q_hi": "समतल दर्पण से बनने वाला प्रतिबिंब कैसा होता है?",
+  "subject": "Science | Class 10"
+ },
+ {
+  "answer": 3,
+  "explanation": "परावर्तन के प्रथम नियम के अनुसार आपतन कोण और परावर्तन कोण सदैव बराबर होते हैं, और आपतित किरण, परावर्तित किरण व अभिलंब एक ही तल में होते हैं।",
+  "n": 1687,
+  "options": [
+   "आपतन कोण हमेशा बड़ा होता है / Angle of incidence is always greater",
+   "परावर्तन कोण हमेशा बड़ा होता है / Angle of reflection is always greater",
+   "दोनों का कोई निश्चित संबंध नहीं होता / There is no fixed relation between them",
+   "दोनों हमेशा बराबर होते हैं / Both are always equal"
+  ],
+  "q_en": "According to the laws of reflection, what is the relation between the angle of incidence and the angle of reflection?",
+  "q_hi": "परावर्तन के नियम के अनुसार आपतन कोण और परावर्तन कोण में क्या संबंध होता है?",
+  "subject": "Science | Class 10"
+ },
+ {
+  "answer": 0,
+  "explanation": "उत्तल लेंस अपने पर पड़ने वाली समानांतर किरणों को एक बिंदु (मुख्य फोकस) पर मिला देता है, इसलिए इसे अभिसारी लेंस कहते हैं; अवतल लेंस अपसारी होता है।",
+  "n": 1688,
+  "options": [
+   "अभिसारी लेंस / Converging lens",
+   "अपसारी लेंस / Diverging lens",
+   "बेलनाकार लेंस / Cylindrical lens",
+   "समतल लेंस / Plane lens"
+  ],
+  "q_en": "By what other name is a convex lens known?",
+  "q_hi": "उत्तल लेंस (Convex Lens) को और किस नाम से जाना जाता है?",
+  "subject": "Science | Class 10"
+ },
+ {
+  "answer": 1,
+  "explanation": "ओम के नियम के अनुसार V = IR होता है, जहाँ V विभवांतर (वोल्ट), I विद्युत धारा (एम्पीयर) और R प्रतिरोध (ओम) है।",
+  "n": 1689,
+  "options": [
+   "V = I ÷ R / V = I ÷ R",
+   "V = I × R / V = I × R",
+   "V = R ÷ I / V = R ÷ I",
+   "V = I² × R / V = I² × R"
+  ],
+  "q_en": "What is the correct formula of Ohm's law?",
+  "q_hi": "ओम के नियम का सही सूत्र कौन-सा है?",
+  "subject": "Science | Class 10"
+ },
+ {
+  "answer": 2,
+  "explanation": "प्रतिरोध की इकाई ओम (Ω) है; वोल्ट विभवांतर, एम्पीयर विद्युत धारा और वाट विद्युत शक्ति की इकाई है।",
+  "n": 1690,
+  "options": [
+   "वोल्ट / Volt",
+   "एम्पीयर / Ampere",
+   "ओम / Ohm",
+   "वाट / Watt"
+  ],
+  "q_en": "What is the SI unit of electrical resistance?",
+  "q_hi": "विद्युत प्रतिरोध की SI इकाई क्या है?",
+  "subject": "Science | Class 10"
+ },
+ {
+  "answer": 3,
+  "explanation": "श्रेणी क्रम में प्रत्येक प्रतिरोध से एक ही विद्युत धारा बहती है, जबकि समानांतर क्रम में सभी पर विभवांतर समान रहता है।",
+  "n": 1691,
+  "options": [
+   "विभवांतर / Potential difference",
+   "प्रतिरोध / Resistance",
+   "विद्युत शक्ति / Electric power",
+   "विद्युत धारा / Electric current"
+  ],
+  "q_en": "Which quantity remains the same in all resistors connected in series?",
+  "q_hi": "श्रेणी क्रम (Series) में जुड़े सभी प्रतिरोधों में कौन-सी राशि समान रहती है?",
+  "subject": "Science | Class 10"
+ },
+ {
+  "answer": 0,
+  "explanation": "अम्ल नीले लिटमस को लाल कर देते हैं, जबकि क्षार लाल लिटमस को नीला करते हैं; उदासीन विलयन लिटमस का रंग नहीं बदलता।",
+  "n": 1692,
+  "options": [
+   "अम्लीय / Acidic",
+   "क्षारीय / Basic",
+   "उदासीन / Neutral",
+   "लवणीय / Saline"
+  ],
+  "q_en": "A solution turns blue litmus paper red. What is the nature of the solution?",
+  "q_hi": "कोई विलयन नीले लिटमस पत्र को लाल कर देता है। वह विलयन कैसा है?",
+  "subject": "Science | Class 7"
+ },
+ {
+  "answer": 1,
+  "explanation": "उदासीनीकरण अभिक्रिया में अम्ल और क्षार एक-दूसरे के प्रभाव को समाप्त करके लवण और जल बनाते हैं, साथ में ऊष्मा भी निकलती है।",
+  "n": 1693,
+  "options": [
+   "केवल जल / Only water",
+   "लवण और जल / Salt and water",
+   "केवल कार्बन डाइऑक्साइड / Only carbon dioxide",
+   "अम्ल और क्षार का मिश्रण / A mixture of acid and base"
+  ],
+  "q_en": "What is formed in the reaction between an acid and a base (neutralisation)?",
+  "q_hi": "अम्ल और क्षार की परस्पर अभिक्रिया (उदासीनीकरण) से क्या बनता है?",
+  "subject": "Science | Class 7"
+ },
+ {
+  "answer": 2,
+  "explanation": "लीथियम सबसे हल्की धातु है — इसका घनत्व सबसे कम होता है। आजकल रिचार्जेबल बैटरियों में इसका व्यापक उपयोग होता है।",
+  "n": 1694,
+  "options": [
+   "सोडियम / Sodium",
+   "पोटैशियम / Potassium",
+   "लीथियम / Lithium",
+   "एल्युमिनियम / Aluminium"
+  ],
+  "q_en": "Which of the following is the lightest metal?",
+  "q_hi": "निम्न में से सबसे हल्की धातु कौन-सी है?",
+  "subject": "Science | Class 8"
+ },
+ {
+  "answer": 3,
+  "explanation": "आघातवर्धनीयता के कारण धातुओं को पीटकर चादर बनाया जाता है; सोना सबसे अधिक आघातवर्धनीय धातु है, जबकि तार खींचने के गुण को तन्यता कहते हैं।",
+  "n": 1695,
+  "options": [
+   "तन्यता / Ductility",
+   "विद्युत चालकता / Electrical conductivity",
+   "ध्वन्यता / Sonority",
+   "आघातवर्धनीयता / Malleability"
+  ],
+  "q_en": "The property of metals by which they can be beaten into thin sheets is called what?",
+  "q_hi": "धातुओं का वह गुण जिससे उन्हें पीटकर पतली चादरों में बदला जा सकता है, क्या कहलाता है?",
+  "subject": "Science | Class 10"
+ },
+ {
+  "answer": 0,
+  "explanation": "छोटी आंत में पाचन पूर्ण होता है और इसकी भीतरी सतह पर मौजूद विली (उंगली जैसे उभार) पचे हुए भोजन का अवशोषण रक्त में करते हैं।",
+  "n": 1696,
+  "options": [
+   "छोटी आंत / Small intestine",
+   "आमाशय / Stomach",
+   "मुँह / Mouth",
+   "बड़ी आंत / Large intestine"
+  ],
+  "q_en": "In the human body, where is the digestion of food mainly completed and absorption of nutrients takes place?",
+  "q_hi": "मानव शरीर में भोजन का पाचन मुख्य रूप से कहाँ पूर्ण होता है और पोषक तत्वों का अवशोषण होता है?",
+  "subject": "Science | Class 7"
+ },
+ {
+  "answer": 1,
+  "explanation": "हमारी त्वचा सूर्य के प्रकाश से विटामिन D बनाती है, जो हड्डियों और दाँतों के लिए आवश्यक है; इसकी कमी से बच्चों में रिकेट्स रोग होता है।",
+  "n": 1697,
+  "options": [
+   "विटामिन A / Vitamin A",
+   "विटामिन D / Vitamin D",
+   "विटामिन C / Vitamin C",
+   "विटामिन B / Vitamin B"
+  ],
+  "q_en": "Which vitamin does the human body make with the help of sunlight?",
+  "q_hi": "मानव शरीर सूर्य के प्रकाश की सहायता से कौन-सा विटामिन बनाता है?",
+  "subject": "Science | Class 6"
+ },
+ {
+  "answer": 2,
+  "explanation": "मानव हृदय में चार कक्ष होते हैं — दो अलिंद (ऊपर) और दो निलय (नीचे); इससे ऑक्सीजनयुक्त और ऑक्सीजनरहित रक्त आपस में नहीं मिलता।",
+  "n": 1698,
+  "options": [
+   "दो / Two",
+   "तीन / Three",
+   "चार / Four",
+   "पाँच / Five"
+  ],
+  "q_en": "How many chambers are there in the human heart in total?",
+  "q_hi": "मानव हृदय में कुल कितने कक्ष (Chambers) होते हैं?",
+  "subject": "Science | Class 7"
+ },
+ {
+  "answer": 3,
+  "explanation": "सौर ऊर्जा नवीकरणीय है क्योंकि यह प्रकृति से लगातार मिलती रहती है और समाप्त नहीं होती, जबकि कोयला, पेट्रोलियम आदि जीवाश्म ईंधन सीमित हैं।",
+  "n": 1699,
+  "options": [
+   "कोयला / Coal",
+   "पेट्रोलियम / Petroleum",
+   "प्राकृतिक गैस / Natural gas",
+   "सौर ऊर्जा / Solar energy"
+  ],
+  "q_en": "Which of the following is a renewable source of energy?",
+  "q_hi": "निम्न में से कौन-सा नवीकरणीय ऊर्जा स्रोत है?",
+  "subject": "Science | Class 10"
+ },
+ {
+  "answer": 0,
+  "explanation": "गोबर गैस (बायोगैस) में लगभग 75 प्रतिशत तक मीथेन होती है, इसलिए यह एक अच्छा ईंधन है; यह गोबर के अवायवीय अपघटन से बनती है।",
+  "n": 1700,
+  "options": [
+   "मीथेन / Methane",
+   "ऑक्सीजन / Oxygen",
+   "नाइट्रोजन / Nitrogen",
+   "हाइड्रोजन / Hydrogen"
+  ],
+  "q_en": "Which gas is the main component of biogas?",
+  "q_hi": "बायोगैस का मुख्य घटक कौन-सी गैस होती है?",
+  "subject": "Science | Class 10"
  }
 ]
