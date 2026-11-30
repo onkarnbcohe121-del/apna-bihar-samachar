@@ -2,8 +2,8 @@ name: NCERT Class Lesson
 
 on:
   schedule:
-    - cron: "30 2 * * *"   # roz subah 08:00 IST (Lesson 1)
-    rkflow_dispatch:
+    - cron: "30 2 * * *"
+  workflow_dispatch:
     inputs:
       lesson_file:
         description: "Lesson JSON ka path (khaali = agla lesson)"
