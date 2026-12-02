@@ -26622,5 +26622,1405 @@
     "q_en": "Which planet is nearest to the Sun?",
     "q_hi": "सूर्य के सबसे निकट का ग्रह कौन-सा है?",
     "subject": "Science"
+  },
+  {
+    "answer": 2,
+    "explanation": "कालीबंगा से हल से जोते गए खेत के प्रमाण मिले हैं, जो हड़प्पा कालीन कृषि का साक्ष्य है।",
+    "n": 1901,
+    "options": [
+      "मोहनजोदड़ो / Mohenjo-daro",
+      "हड़प्पा / Harappa",
+      "कालीबंगा / Kalibangan",
+      "लोथल / Lothal"
+    ],
+    "q_en": "From which Harappan site has evidence of a ploughed field been found?",
+    "q_hi": "हड़प्पा सभ्यता के किस स्थल से जुताई वाले खेत के प्रमाण मिले हैं?",
+    "subject": "History"
+  },
+  {
+    "answer": 2,
+    "explanation": "गायत्री मंत्र ऋग्वेद के तीसरे मंडल में है; इसकी रचना ऋषि विश्वामित्र ने की थी।",
+    "n": 1902,
+    "options": [
+      "दूसरा मंडल / Second Mandala",
+      "सातवाँ मंडल / Seventh Mandala",
+      "तीसरा मंडल / Third Mandala",
+      "दसवाँ मंडल / Tenth Mandala"
+    ],
+    "q_en": "In which Mandala of the Rigveda is the Gayatri Mantra found?",
+    "q_hi": "गायत्री मंत्र ऋग्वेद के किस मंडल में मिलता है?",
+    "subject": "History"
+  },
+  {
+    "answer": 3,
+    "explanation": "जैन धर्म में त्रिरत्न — सम्यक् दर्शन, सम्यक् ज्ञान और सम्यक् चरित्र — मोक्ष के तीन मार्ग माने जाते हैं।",
+    "n": 1903,
+    "options": [
+      "कर्म, पुनर्जन्म, मोक्ष / Karma, Rebirth, Liberation",
+      "अहिंसा, सत्य, अस्तेय / Non-violence, Truth, Non-stealing",
+      "बुद्ध, धम्म, संघ / Buddha, Dhamma, Sangha",
+      "सम्यक् दर्शन, सम्यक् ज्ञान, सम्यक् चरित्र / Right Faith, Right Knowledge, Right Conduct"
+    ],
+    "q_en": "What are the three jewels (Triratna) of Jainism?",
+    "q_hi": "जैन धर्म के 'त्रिरत्न' में क्या शामिल हैं?",
+    "subject": "History"
+  },
+  {
+    "answer": 0,
+    "explanation": "अष्टांगिक मार्ग का पहला अंग सम्यक् दृष्टि (सही समझ) है — इसके बाद सम्यक् संकल्प, सम्यक् वाक् आदि आते हैं।",
+    "n": 1904,
+    "options": [
+      "सम्यक् दृष्टि / Right View",
+      "सम्यक् वाक् / Right Speech",
+      "सम्यक् कर्मांत / Right Action",
+      "सम्यक् आजीव / Right Livelihood"
+    ],
+    "q_en": "What is the first step of the Buddha's Eightfold Path?",
+    "q_hi": "बुद्ध के अष्टांगिक मार्ग का पहला अंग कौन-सा है?",
+    "subject": "History"
+  },
+  {
+    "answer": 0,
+    "explanation": "मेगस्थनीज सेल्यूकस निकेटर का राजदूत था और चंद्रगुप्त मौर्य के दरबार में रहा; उसने 'इंडिका' लिखी।",
+    "n": 1905,
+    "options": [
+      "मेगस्थनीज / Megasthenes",
+      "फाह्यान / Fa-Hien",
+      "ह्वेनसांग / Hiuen Tsang",
+      "इत्सिंग / I-Tsing"
+    ],
+    "q_en": "Who was the Greek ambassador in the court of Chandragupta Maurya?",
+    "q_hi": "चंद्रगुप्त मौर्य के दरबार में यूनानी राजदूत कौन था?",
+    "subject": "History"
+  },
+  {
+    "answer": 3,
+    "explanation": "जैन परंपरा के अनुसार चंद्रगुप्त मौर्य ने राजगद्दी छोड़कर श्रवणबेलगोला (कर्नाटक) में जैन मुनि भद्रबाहु के साथ तपस्या की थी।",
+    "n": 1906,
+    "options": [
+      "पाटलिपुत्र / Pataliputra",
+      "उज्जैन / Ujjain",
+      "वैशाली / Vaishali",
+      "श्रवणबेलगोला / Shravanabelagola"
+    ],
+    "q_en": "Where did Chandragupta Maurya go to practise austerities at the end of his life?",
+    "q_hi": "चंद्रगुप्त मौर्य ने अपने जीवन के अंतिम दिनों में कहाँ जाकर तपस्या की थी?",
+    "subject": "History"
+  },
+  {
+    "answer": 1,
+    "explanation": "समुद्रगुप्त की विजयों के कारण इतिहासकार वी. ए. स्मिथ ने उसे 'भारत का नेपोलियन' कहा था।",
+    "n": 1907,
+    "options": [
+      "चंद्रगुप्त प्रथम / Chandragupta I",
+      "समुद्रगुप्त / Samudragupta",
+      "चंद्रगुप्त द्वितीय / Chandragupta II",
+      "स्कंदगुप्त / Skandagupta"
+    ],
+    "q_en": "Who is called the 'Napoleon of India'?",
+    "q_hi": "'भारत का नेपोलियन' किसे कहा जाता है?",
+    "subject": "History"
+  },
+  {
+    "answer": 0,
+    "explanation": "हर्षवर्धन प्रयाग में हर पाँच वर्ष में महामोक्ष परिषद का आयोजन करता था, जिसमें वह अपना सारा धन दान कर देता था।",
+    "n": 1908,
+    "options": [
+      "महामोक्ष परिषद / Mahamoksha Parishad",
+      "धर्मसभा / Dharma Sabha",
+      "राजसभा / Raj Sabha",
+      "बौद्ध संगीति / Buddhist Council"
+    ],
+    "q_en": "Which assembly did Harshavardhana organise every five years at Prayaga?",
+    "q_hi": "हर्षवर्धन प्रयाग में हर पाँच वर्ष में किस सभा का आयोजन करता था?",
+    "subject": "History"
+  },
+  {
+    "answer": 1,
+    "explanation": "बृहदेश्वर मंदिर द्रविड़ स्थापत्य शैली का उत्कृष्ट उदाहरण है।",
+    "n": 1909,
+    "options": [
+      "नागर शैली / Nagara style",
+      "द्रविड़ शैली / Dravida style",
+      "बेसर शैली / Vesara style",
+      "गुप्त शैली / Gupta style"
+    ],
+    "q_en": "In which architectural style is the Brihadeshwara Temple built?",
+    "q_hi": "तंजौर का बृहदेश्वर मंदिर किस स्थापत्य शैली में बना है?",
+    "subject": "History"
+  },
+  {
+    "answer": 2,
+    "explanation": "कुतुब मीनार 73 मीटर ऊँची है और इसमें 5 मंज़िलें हैं।",
+    "n": 1910,
+    "options": [
+      "3 मंज़िलें / 3 storeys",
+      "4 मंज़िलें / 4 storeys",
+      "5 मंज़िलें / 5 storeys",
+      "6 मंज़िलें / 6 storeys"
+    ],
+    "q_en": "How many storeys does the Qutub Minar have?",
+    "q_hi": "कुतुब मीनार में कुल कितनी मंज़िलें हैं?",
+    "subject": "History"
+  },
+  {
+    "answer": 3,
+    "explanation": "अलाउद्दीन खिलजी ने घोड़ों पर 'दाग़' (दागना) और सैनिकों का 'चेहरा' (विवरण) रखने की प्रथा शुरू की थी।",
+    "n": 1911,
+    "options": [
+      "बलबन / Balban",
+      "फ़िरोज़ तुगलक / Firoz Tughlaq",
+      "मुहम्मद तुगलक / Muhammad Tughlaq",
+      "अलाउद्दीन खिलजी / Alauddin Khalji"
+    ],
+    "q_en": "Who introduced the 'Dagh' (branding of horses) and 'Chehra' (descriptive roll) system in the Delhi Sultanate?",
+    "q_hi": "दिल्ली सल्तनत में 'दाग़' और 'चेहरा' प्रथा किसने शुरू की थी?",
+    "subject": "History"
+  },
+  {
+    "answer": 1,
+    "explanation": "कृष्णदेव राय विद्वानों के संरक्षक थे, इसलिए उन्हें 'आंध्र भोज' कहा जाता है।",
+    "n": 1912,
+    "options": [
+      "हरिहर प्रथम / Harihara I",
+      "कृष्णदेव राय / Krishnadeva Raya",
+      "देवराय द्वितीय / Devaraya II",
+      "अच्युतदेव राय / Achyutadeva Raya"
+    ],
+    "q_en": "Which Vijayanagara ruler was given the title 'Andhra Bhoja'?",
+    "q_hi": "विजयनगर के किस शासक को 'आंध्र भोज' की उपाधि दी गई थी?",
+    "subject": "History"
+  },
+  {
+    "answer": 1,
+    "explanation": "'बीजक' संत कबीरदास की वाणियों का संग्रह है।",
+    "n": 1913,
+    "options": [
+      "तुलसीदास / Tulsidas",
+      "कबीर / Kabir",
+      "सूरदास / Surdas",
+      "मीराबाई / Mirabai"
+    ],
+    "q_en": "Whose compositions are collected in the 'Bijak'?",
+    "q_hi": "'बीजक' किस संत की रचना है?",
+    "subject": "History"
+  },
+  {
+    "answer": 0,
+    "explanation": "'सुलह-ए-कुल' का अर्थ है — सभी के साथ शांति; अकबर ने सभी धर्मों के प्रति सहिष्णुता की नीति अपनाई थी।",
+    "n": 1914,
+    "options": [
+      "सभी धर्मों के प्रति सहिष्णुता / Tolerance towards all religions",
+      "सभी करों की समाप्ति / Abolition of all taxes",
+      "सभी राज्यों का विलय / Annexation of all states",
+      "सभी भाषाओं का सम्मान / Respect for all languages"
+    ],
+    "q_en": "What did Akbar's policy of 'Sulh-i-Kul' mean?",
+    "q_hi": "अकबर की 'सुलह-ए-कुल' की नीति का क्या अर्थ था?",
+    "subject": "History"
+  },
+  {
+    "answer": 0,
+    "explanation": "अष्टप्रधान में पेशवा प्रधानमंत्री होता था; अमात्य वित्त मंत्री, सुमंत विदेश मंत्री और सेनापति सेना प्रमुख होता था।",
+    "n": 1915,
+    "options": [
+      "पेशवा / Peshwa",
+      "अमात्य / Amatya",
+      "सुमंत / Sumant",
+      "सेनापति / Senapati"
+    ],
+    "q_en": "In Shivaji's Ashtapradhan, what was the Prime Minister called?",
+    "q_hi": "शिवाजी के 'अष्टप्रधान' में प्रधानमंत्री को क्या कहा जाता था?",
+    "subject": "History"
+  },
+  {
+    "answer": 3,
+    "explanation": "मंगल पांडे 34वीं बंगाल नेटिव इन्फैंट्री के सिपाही थे और उन्होंने 29 मार्च 1857 को बैरकपुर छावनी में विद्रोह किया था।",
+    "n": 1916,
+    "options": [
+      "मेरठ / Meerut",
+      "झाँसी / Jhansi",
+      "कानपुर / Kanpur",
+      "बैरकपुर / Barrackpore"
+    ],
+    "q_en": "Mangal Pandey belonged to which cantonment?",
+    "q_hi": "मंगल पांडे किस छावनी के सिपाही थे?",
+    "subject": "History"
+  },
+  {
+    "answer": 3,
+    "explanation": "बदरुद्दीन तैयबजी 1887 के मद्रास अधिवेशन में कांग्रेस के अध्यक्ष बने थे।",
+    "n": 1917,
+    "options": [
+      "मौलाना अबुल कलाम आज़ाद / Maulana Abul Kalam Azad",
+      "सैयद अहमद खाँ / Syed Ahmad Khan",
+      "मोहम्मद अली जिन्ना / Muhammad Ali Jinnah",
+      "बदरुद्दीन तैयबजी / Badruddin Tyabji"
+    ],
+    "q_en": "Who was the first Muslim President of the Indian National Congress?",
+    "q_hi": "भारतीय राष्ट्रीय कांग्रेस के प्रथम मुस्लिम अध्यक्ष कौन थे?",
+    "subject": "History"
+  },
+  {
+    "answer": 2,
+    "explanation": "'लाल' — लाला लाजपत राय, 'बाल' — बाल गंगाधर तिलक और 'पाल' — बिपिन चंद्र पाल; ये गरम दल के तीन नेता थे।",
+    "n": 1918,
+    "options": [
+      "बाल गंगाधर तिलक / Bal Gangadhar Tilak",
+      "लाला लाजपत राय / Lala Lajpat Rai",
+      "बिपिन चंद्र पाल / Bipin Chandra Pal",
+      "गोपाल कृष्ण गोखले / Gopal Krishna Gokhale"
+    ],
+    "q_en": "Who was 'Pal' in the trio 'Lal-Bal-Pal'?",
+    "q_hi": "'लाल-बाल-पाल' में 'पाल' कौन थे?",
+    "subject": "History"
+  },
+  {
+    "answer": 3,
+    "explanation": "हंटर समिति (1919) ने जलियाँवाला बाग कांड की जाँच की थी।",
+    "n": 1919,
+    "options": [
+      "मांटेग्यू समिति / Montagu Committee",
+      "साइमन कमीशन / Simon Commission",
+      "सैडलर आयोग / Sadler Commission",
+      "हंटर समिति / Hunter Committee"
+    ],
+    "q_en": "Which committee was appointed to inquire into the Jallianwala Bagh massacre?",
+    "q_hi": "जलियाँवाला बाग हत्याकांड की जाँच के लिए ब्रिटिश सरकार ने कौन-सी समिति नियुक्त की थी?",
+    "subject": "History"
+  },
+  {
+    "answer": 1,
+    "explanation": "चौरी-चौरा उत्तर प्रदेश के गोरखपुर जिले का एक कस्बा है।",
+    "n": 1920,
+    "options": [
+      "वाराणसी / Varanasi",
+      "गोरखपुर / Gorakhpur",
+      "कानपुर / Kanpur",
+      "लखनऊ / Lucknow"
+    ],
+    "q_en": "In which district did the Chauri Chaura incident take place?",
+    "q_hi": "चौरी-चौरा कांड किस जिले में हुआ था?",
+    "subject": "History"
+  },
+  {
+    "answer": 0,
+    "explanation": "1928 में साइमन कमीशन के विरोध में लाहौर में हुए लाठीचार्ज में लाला लाजपत राय घायल हुए और बाद में उनकी मृत्यु हो गई।",
+    "n": 1921,
+    "options": [
+      "लाला लाजपत राय / Lala Lajpat Rai",
+      "भगत सिंह / Bhagat Singh",
+      "चंद्रशेखर आज़ाद / Chandrashekhar Azad",
+      "गोपाल कृष्ण गोखले / Gopal Krishna Gokhale"
+    ],
+    "q_en": "Which leader died after being injured in a lathi charge while protesting against the Simon Commission in Lahore?",
+    "q_hi": "साइमन कमीशन के विरोध के दौरान लाहौर में लाठीचार्ज में घायल होकर किस नेता की मृत्यु हुई थी?",
+    "subject": "History"
+  },
+  {
+    "answer": 2,
+    "explanation": "दांडी यात्रा लगभग 385 किलोमीटर लंबी थी, जिसे गांधी जी ने 24 दिनों में पैदल तय किया था।",
+    "n": 1922,
+    "options": [
+      "240 किमी / 240 km",
+      "500 किमी / 500 km",
+      "385 किमी / 385 km",
+      "150 किमी / 150 km"
+    ],
+    "q_en": "What was the approximate distance of the Dandi March from Sabarmati to Dandi?",
+    "q_hi": "साबरमती आश्रम से दांडी तक की यात्रा की दूरी लगभग कितनी थी?",
+    "subject": "History"
+  },
+  {
+    "answer": 0,
+    "explanation": "अखिल भारतीय कांग्रेस कमेटी ने 8 अगस्त 1942 को बंबई में 'भारत छोड़ो' प्रस्ताव पारित किया था।",
+    "n": 1923,
+    "options": [
+      "8 अगस्त 1942 / 8 August 1942",
+      "9 अगस्त 1942 / 9 August 1942",
+      "15 अगस्त 1942 / 15 August 1942",
+      "26 जनवरी 1942 / 26 January 1942"
+    ],
+    "q_en": "On which date was the Quit India resolution passed?",
+    "q_hi": "'भारत छोड़ो' प्रस्ताव किस तारीख को पारित हुआ था?",
+    "subject": "History"
+  },
+  {
+    "answer": 0,
+    "explanation": "'जय हिन्द' का नारा नेताजी सुभाष चंद्र बोस ने दिया था; यह आज़ाद हिन्द फौज का अभिवादन भी बना।",
+    "n": 1924,
+    "options": [
+      "सुभाष चंद्र बोस / Subhas Chandra Bose",
+      "भगत सिंह / Bhagat Singh",
+      "चंद्रशेखर आज़ाद / Chandrashekhar Azad",
+      "रासबिहारी बोस / Rashbehari Bose"
+    ],
+    "q_en": "Who gave the slogan 'Jai Hind'?",
+    "q_hi": "'जय हिन्द' का नारा किसने दिया था?",
+    "subject": "History"
+  },
+  {
+    "answer": 1,
+    "explanation": "संविधान सभा का गठन कैबिनेट मिशन योजना (1946) के तहत हुआ था।",
+    "n": 1925,
+    "options": [
+      "क्रिप्स मिशन / Cripps Mission",
+      "कैबिनेट मिशन योजना / Cabinet Mission Plan",
+      "माउंटबेटन योजना / Mountbatten Plan",
+      "वेवेल योजना / Wavell Plan"
+    ],
+    "q_en": "Under which plan was the Constituent Assembly formed?",
+    "q_hi": "संविधान सभा का गठन किस योजना के तहत हुआ था?",
+    "subject": "History"
+  },
+  {
+    "answer": 1,
+    "explanation": "भारतीय संविधान का भाग 3 (अनुच्छेद 12–35) मौलिक अधिकारों से संबंधित है।",
+    "n": 1926,
+    "options": [
+      "भाग 2 / Part 2",
+      "भाग 3 / Part 3",
+      "भाग 4 / Part 4",
+      "भाग 5 / Part 5"
+    ],
+    "q_en": "Which Part of the Indian Constitution deals with Fundamental Rights?",
+    "q_hi": "भारतीय संविधान का कौन-सा भाग मौलिक अधिकारों से संबंधित है?",
+    "subject": "Polity"
+  },
+  {
+    "answer": 2,
+    "explanation": "अनुच्छेद 32 के तहत 5 प्रकार की रिट जारी होती हैं — बंदी प्रत्यक्षीकरण, परमादेश, प्रतिषेध, उत्प्रेषण और अधिकार-पृच्छा।",
+    "n": 1927,
+    "options": [
+      "3 प्रकार / 3 types",
+      "4 प्रकार / 4 types",
+      "5 प्रकार / 5 types",
+      "6 प्रकार / 6 types"
+    ],
+    "q_en": "How many types of writs can the Supreme Court issue under Article 32?",
+    "q_hi": "अनुच्छेद 32 के तहत सर्वोच्च न्यायालय कितने प्रकार की रिट जारी कर सकता है?",
+    "subject": "Polity"
+  },
+  {
+    "answer": 0,
+    "explanation": "मौलिक कर्तव्यों का उल्लेख संविधान के अनुच्छेद 51क में है।",
+    "n": 1928,
+    "options": [
+      "अनुच्छेद 51क / Article 51A",
+      "अनुच्छेद 32 / Article 32",
+      "अनुच्छेद 21 / Article 21",
+      "अनुच्छेद 19 / Article 19"
+    ],
+    "q_en": "In which Article of the Constitution are the Fundamental Duties mentioned?",
+    "q_hi": "मौलिक कर्तव्यों का उल्लेख संविधान के किस अनुच्छेद में है?",
+    "subject": "Polity"
+  },
+  {
+    "answer": 1,
+    "explanation": "राज्यसभा के सदस्य राज्य विधानसभाओं के निर्वाचित सदस्यों द्वारा एकल संक्रमणीय मत प्रणाली से आनुपातिक प्रतिनिधित्व के आधार पर चुने जाते हैं।",
+    "n": 1929,
+    "options": [
+      "प्रत्यक्ष चुनाव / Direct election",
+      "एकल संक्रमणीय मत प्रणाली / Single Transferable Vote system",
+      "सामान्य बहुमत प्रणाली / First-Past-the-Post system",
+      "मनोनयन / Nomination"
+    ],
+    "q_en": "By which system are members of the Rajya Sabha elected?",
+    "q_hi": "राज्यसभा के सदस्यों का चुनाव किस प्रणाली से होता है?",
+    "subject": "Polity"
+  },
+  {
+    "answer": 3,
+    "explanation": "लोकसभा अध्यक्ष को हटाने का प्रस्ताव लाने से पहले कम से कम 14 दिन की पूर्व सूचना देनी होती है।",
+    "n": 1930,
+    "options": [
+      "7 दिन / 7 days",
+      "30 दिन / 30 days",
+      "21 दिन / 21 days",
+      "14 दिन / 14 days"
+    ],
+    "q_en": "How many days' prior notice is required to move a resolution to remove the Speaker of the Lok Sabha?",
+    "q_hi": "लोकसभा अध्यक्ष को हटाने के प्रस्ताव के लिए कितने दिन की पूर्व सूचना देना आवश्यक है?",
+    "subject": "Polity"
+  },
+  {
+    "answer": 0,
+    "explanation": "राष्ट्रपति के चुनाव में एक विधायक के मत का मूल्य उसके राज्य की जनसंख्या के आधार पर तय होता है।",
+    "n": 1931,
+    "options": [
+      "राज्य की जनसंख्या / Population of the state",
+      "राज्य का क्षेत्रफल / Area of the state",
+      "विधायकों की संख्या / Number of MLAs",
+      "राज्य का राजस्व / Revenue of the state"
+    ],
+    "q_en": "On what does the value of one MLA's vote depend in the Presidential election?",
+    "q_hi": "राष्ट्रपति के चुनाव में एक विधायक के मत का मूल्य किस पर निर्भर करता है?",
+    "subject": "Polity"
+  },
+  {
+    "answer": 2,
+    "explanation": "महाभियोग का प्रस्ताव संसद के किसी भी सदन में लाया जा सकता है।",
+    "n": 1932,
+    "options": [
+      "केवल लोकसभा में / Only in the Lok Sabha",
+      "केवल राज्यसभा में / Only in the Rajya Sabha",
+      "लोकसभा या राज्यसभा — किसी भी सदन में / In either House of Parliament",
+      "किसी भी सदन में नहीं / In neither House"
+    ],
+    "q_en": "In which House of Parliament can an impeachment motion against the President be introduced?",
+    "q_hi": "राष्ट्रपति पर महाभियोग का प्रस्ताव संसद के किस सदन में लाया जा सकता है?",
+    "subject": "Polity"
+  },
+  {
+    "answer": 3,
+    "explanation": "राज्यपाल का सामान्य कार्यकाल 5 वर्ष होता है, हालाँकि वह राष्ट्रपति के प्रसादपर्यंत पद पर रहता है।",
+    "n": 1933,
+    "options": [
+      "4 वर्ष / 4 years",
+      "3 वर्ष / 3 years",
+      "6 वर्ष / 6 years",
+      "5 वर्ष / 5 years"
+    ],
+    "q_en": "What is the term of the Governor of a state?",
+    "q_hi": "राज्यपाल का कार्यकाल कितने वर्ष का होता है?",
+    "subject": "Polity"
+  },
+  {
+    "answer": 1,
+    "explanation": "73वाँ संविधान संशोधन 1992 में पारित हुआ और 24 अप्रैल 1993 से लागू हुआ; इससे पंचायती राज को संवैधानिक दर्जा मिला।",
+    "n": 1934,
+    "options": [
+      "1991 ईस्वी / 1991 CE",
+      "1992 ईस्वी / 1992 CE",
+      "1993 ईस्वी / 1993 CE",
+      "1994 ईस्वी / 1994 CE"
+    ],
+    "q_en": "In which year was the 73rd Constitutional Amendment passed?",
+    "q_hi": "73वाँ संविधान संशोधन किस वर्ष पारित हुआ था?",
+    "subject": "Polity"
+  },
+  {
+    "answer": 3,
+    "explanation": "74वाँ संविधान संशोधन 1992 में पारित हुआ और 1 जून 1993 से लागू हुआ।",
+    "n": 1935,
+    "options": [
+      "1991 ईस्वी / 1991 CE",
+      "1994 ईस्वी / 1994 CE",
+      "1993 ईस्वी / 1993 CE",
+      "1992 ईस्वी / 1992 CE"
+    ],
+    "q_en": "In which year was the 74th Constitutional Amendment passed?",
+    "q_hi": "74वाँ संविधान संशोधन किस वर्ष पारित हुआ था?",
+    "subject": "Polity"
+  },
+  {
+    "answer": 3,
+    "explanation": "मुख्य चुनाव आयुक्त और अन्य चुनाव आयुक्तों की नियुक्ति राष्ट्रपति द्वारा की जाती है।",
+    "n": 1936,
+    "options": [
+      "प्रधानमंत्री / Prime Minister",
+      "सर्वोच्च न्यायालय / Supreme Court",
+      "संसद / Parliament",
+      "राष्ट्रपति / President"
+    ],
+    "q_en": "Who appoints the members of the Election Commission?",
+    "q_hi": "चुनाव आयोग के सदस्यों की नियुक्ति कौन करता है?",
+    "subject": "Polity"
+  },
+  {
+    "answer": 1,
+    "explanation": "भारत में पहली बार वयस्क मताधिकार का प्रयोग 1951–52 के पहले आम चुनाव में हुआ था।",
+    "n": 1937,
+    "options": [
+      "1947 का चुनाव / 1947 election",
+      "1951–52 का आम चुनाव / 1951–52 General Election",
+      "1957 का आम चुनाव / 1957 General Election",
+      "1962 का आम चुनाव / 1962 General Election"
+    ],
+    "q_en": "In which election was adult suffrage exercised for the first time in India?",
+    "q_hi": "भारत में पहली बार वयस्क मताधिकार का प्रयोग किस चुनाव में हुआ था?",
+    "subject": "Polity"
+  },
+  {
+    "answer": 0,
+    "explanation": "भारतीय संविधान की प्रस्तावना संयुक्त राज्य अमेरिका के संविधान की प्रस्तावना से प्रेरित है।",
+    "n": 1938,
+    "options": [
+      "अमेरिका / USA",
+      "ब्रिटेन / Britain",
+      "आयरलैंड / Ireland",
+      "कनाडा / Canada"
+    ],
+    "q_en": "The Preamble of the Indian Constitution is inspired by the Constitution of which country?",
+    "q_hi": "भारतीय संविधान की प्रस्तावना किस देश के संविधान से प्रेरित है?",
+    "subject": "Polity"
+  },
+  {
+    "answer": 2,
+    "explanation": "सर्वोच्च न्यायालय के न्यायाधीश 65 वर्ष की आयु में सेवानिवृत्त होते हैं।",
+    "n": 1939,
+    "options": [
+      "60 वर्ष / 60 years",
+      "62 वर्ष / 62 years",
+      "65 वर्ष / 65 years",
+      "70 वर्ष / 70 years"
+    ],
+    "q_en": "At what age does a judge of the Supreme Court retire?",
+    "q_hi": "सर्वोच्च न्यायालय के न्यायाधीश किस आयु में सेवानिवृत्त होते हैं?",
+    "subject": "Polity"
+  },
+  {
+    "answer": 0,
+    "explanation": "अनुच्छेद 13 न्यायिक पुनरावलोकन का मुख्य आधार है — इसके अनुसार मौलिक अधिकारों का उल्लंघन करने वाली विधियाँ शून्य होंगी।",
+    "n": 1940,
+    "options": [
+      "अनुच्छेद 13 / Article 13",
+      "अनुच्छेद 32 / Article 32",
+      "अनुच्छेद 226 / Article 226",
+      "अनुच्छेद 368 / Article 368"
+    ],
+    "q_en": "Which Article is the main basis of Judicial Review in India?",
+    "q_hi": "न्यायिक पुनरावलोकन का मुख्य आधार कौन-सा अनुच्छेद है?",
+    "subject": "Polity"
+  },
+  {
+    "answer": 2,
+    "explanation": "केशवानंद भारती मामले (1973) की सुनवाई सर्वोच्च न्यायालय के 13 न्यायाधीशों की पीठ ने की थी।",
+    "n": 1941,
+    "options": [
+      "11 न्यायाधीश / 11 judges",
+      "12 न्यायाधीश / 12 judges",
+      "13 न्यायाधीश / 13 judges",
+      "15 न्यायाधीश / 15 judges"
+    ],
+    "q_en": "How many judges heard the Kesavananda Bharati case?",
+    "q_hi": "केशवानंद भारती मामले की सुनवाई कितने न्यायाधीशों की पीठ ने की थी?",
+    "subject": "Polity"
+  },
+  {
+    "answer": 0,
+    "explanation": "नीति निर्देशक तत्वों का मुख्य उद्देश्य कल्याणकारी राज्य की स्थापना करना है।",
+    "n": 1942,
+    "options": [
+      "कल्याणकारी राज्य की स्थापना / Establishment of a welfare state",
+      "साम्यवादी राज्य की स्थापना / Establishment of a communist state",
+      "धर्मनिरपेक्ष राज्य की स्थापना / Establishment of a secular state",
+      "संघीय राज्य की स्थापना / Establishment of a federal state"
+    ],
+    "q_en": "What is the main objective of the Directive Principles of State Policy?",
+    "q_hi": "नीति निर्देशक तत्वों का मुख्य उद्देश्य क्या है?",
+    "subject": "Polity"
+  },
+  {
+    "answer": 0,
+    "explanation": "मूल संविधान में संघ सूची में 97 विषय थे; वर्तमान में इनकी संख्या 100 है।",
+    "n": 1943,
+    "options": [
+      "97 विषय / 97 subjects",
+      "66 विषय / 66 subjects",
+      "47 विषय / 47 subjects",
+      "52 विषय / 52 subjects"
+    ],
+    "q_en": "How many subjects were there originally in the Union List?",
+    "q_hi": "मूल संविधान में संघ सूची में कुल कितने विषय थे?",
+    "subject": "Polity"
+  },
+  {
+    "answer": 2,
+    "explanation": "राष्ट्रपति हर 5 वर्ष में वित्त आयोग की नियुक्ति करते हैं।",
+    "n": 1944,
+    "options": [
+      "3 वर्ष / 3 years",
+      "4 वर्ष / 4 years",
+      "5 वर्ष / 5 years",
+      "6 वर्ष / 6 years"
+    ],
+    "q_en": "After how many years is the Finance Commission appointed?",
+    "q_hi": "वित्त आयोग की नियुक्ति कितने वर्ष के अंतराल पर की जाती है?",
+    "subject": "Polity"
+  },
+  {
+    "answer": 0,
+    "explanation": "अनुच्छेद 148 में नियंत्रक एवं महालेखा परीक्षक (CAG) की नियुक्ति का प्रावधान है।",
+    "n": 1945,
+    "options": [
+      "अनुच्छेद 148 / Article 148",
+      "अनुच्छेद 149 / Article 149",
+      "अनुच्छेद 150 / Article 150",
+      "अनुच्छेद 151 / Article 151"
+    ],
+    "q_en": "Under which Article is the CAG of India appointed?",
+    "q_hi": "CAG की नियुक्ति संविधान के किस अनुच्छेद के तहत होती है?",
+    "subject": "Polity"
+  },
+  {
+    "answer": 3,
+    "explanation": "अनुच्छेद 370 जम्मू-कश्मीर को विशेष दर्जा देता था; इसे 5 अगस्त 2019 को निरस्त कर दिया गया।",
+    "n": 1946,
+    "options": [
+      "नागालैंड / Nagaland",
+      "असम / Assam",
+      "मिज़ोरम / Mizoram",
+      "जम्मू-कश्मीर / Jammu and Kashmir"
+    ],
+    "q_en": "Article 370 was related to which state?",
+    "q_hi": "अनुच्छेद 370 किस राज्य से संबंधित था?",
+    "subject": "Polity"
+  },
+  {
+    "answer": 0,
+    "explanation": "अनुच्छेद 352 में राष्ट्रीय आपातकाल का प्रावधान है; इसे युद्ध, बाह्य आक्रमण या सशस्त्र विद्रोह की स्थिति में लगाया जाता है।",
+    "n": 1947,
+    "options": [
+      "अनुच्छेद 352 / Article 352",
+      "अनुच्छेद 356 / Article 356",
+      "अनुच्छेद 360 / Article 360",
+      "अनुच्छेद 368 / Article 368"
+    ],
+    "q_en": "Which Article provides for the National Emergency?",
+    "q_hi": "राष्ट्रीय आपातकाल का प्रावधान किस अनुच्छेद में है?",
+    "subject": "Polity"
+  },
+  {
+    "answer": 2,
+    "explanation": "अनुच्छेद 356 के तहत राष्ट्रपति शासन प्रारंभ में 6 माह के लिए लगता है और संसद की मंजूरी से अधिकतम 3 वर्ष तक बढ़ाया जा सकता है।",
+    "n": 1948,
+    "options": [
+      "1 वर्ष / 1 year",
+      "2 वर्ष / 2 years",
+      "3 वर्ष / 3 years",
+      "5 वर्ष / 5 years"
+    ],
+    "q_en": "What is the maximum period for which President's Rule can be imposed under Article 356?",
+    "q_hi": "अनुच्छेद 356 के तहत राष्ट्रपति शासन अधिकतम कितने समय तक लगाया जा सकता है?",
+    "subject": "Polity"
+  },
+  {
+    "answer": 1,
+    "explanation": "डॉ. राजेंद्र प्रसाद भारत के पहले राष्ट्रपति थे (1950–1962); वे दो बार राष्ट्रपति बने।",
+    "n": 1949,
+    "options": [
+      "डॉ. राधाकृष्णन / Dr. Radhakrishnan",
+      "डॉ. राजेंद्र प्रसाद / Dr. Rajendra Prasad",
+      "ज्ञानी जैल सिंह / Giani Zail Singh",
+      "वी. वी. गिरि / V. V. Giri"
+    ],
+    "q_en": "Who was the first President of India?",
+    "q_hi": "भारत के प्रथम राष्ट्रपति कौन थे?",
+    "subject": "Polity"
+  },
+  {
+    "answer": 2,
+    "explanation": "संविधान के अनुसार लोकसभा में राज्यों से अधिकतम 530 सदस्य चुने जा सकते हैं।",
+    "n": 1950,
+    "options": [
+      "520 सदस्य / 520 members",
+      "525 सदस्य / 525 members",
+      "530 सदस्य / 530 members",
+      "543 सदस्य / 543 members"
+    ],
+    "q_en": "What is the maximum number of members that can be elected to the Lok Sabha from the states?",
+    "q_hi": "लोकसभा में राज्यों से अधिकतम कितने सदस्य चुने जा सकते हैं?",
+    "subject": "Polity"
+  },
+  {
+    "answer": 2,
+    "explanation": "गोवा भारत का सबसे छोटा राज्य है (लगभग 3,702 वर्ग किमी)।",
+    "n": 1951,
+    "options": [
+      "सिक्किम / Sikkim",
+      "त्रिपुरा / Tripura",
+      "गोवा / Goa",
+      "मणिपुर / Manipur"
+    ],
+    "q_en": "Which is the smallest state of India by area?",
+    "q_hi": "क्षेत्रफल की दृष्टि से भारत का सबसे छोटा राज्य कौन-सा है?",
+    "subject": "Geography"
+  },
+  {
+    "answer": 2,
+    "explanation": "भारत की कुल तटीय रेखा लगभग 7,517 किलोमीटर लंबी है (द्वीपों सहित)।",
+    "n": 1952,
+    "options": [
+      "5,517 किमी / 5,517 km",
+      "6,517 किमी / 6,517 km",
+      "7,517 किमी / 7,517 km",
+      "8,517 किमी / 8,517 km"
+    ],
+    "q_en": "What is the approximate total length of India's coastline?",
+    "q_hi": "भारत की तटीय रेखा की कुल लंबाई लगभग कितनी है?",
+    "subject": "Geography"
+  },
+  {
+    "answer": 2,
+    "explanation": "थार मरुस्थल राजस्थान से पाकिस्तान के सिंध और पंजाब प्रांतों तक फैला है।",
+    "n": 1953,
+    "options": [
+      "नेपाल / Nepal",
+      "बांग्लादेश / Bangladesh",
+      "पाकिस्तान / Pakistan",
+      "अफगानिस्तान / Afghanistan"
+    ],
+    "q_en": "The Thar Desert extends into which country besides India?",
+    "q_hi": "थार मरुस्थल भारत के अलावा किस देश में फैला है?",
+    "subject": "Geography"
+  },
+  {
+    "answer": 0,
+    "explanation": "दोदाबेट्टा की ऊँचाई 2,637 मीटर है; यह नीलगिरि की सबसे ऊँची चोटी है।",
+    "n": 1954,
+    "options": [
+      "2,637 मीटर / 2,637 metres",
+      "2,695 मीटर / 2,695 metres",
+      "2,594 मीटर / 2,594 metres",
+      "2,500 मीटर / 2,500 metres"
+    ],
+    "q_en": "What is the height of Doddabetta peak?",
+    "q_hi": "दोदाबेट्टा की ऊँचाई कितनी है?",
+    "subject": "Geography"
+  },
+  {
+    "answer": 3,
+    "explanation": "नंदा देवी (7,816 मीटर) भारत की दूसरी सबसे ऊँची चोटी है; पहली कंचनजंगा है।",
+    "n": 1955,
+    "options": [
+      "कामेट / Kamet",
+      "बद्रीनाथ / Badrinath",
+      "त्रिशूल / Trishul",
+      "नंदा देवी / Nanda Devi"
+    ],
+    "q_en": "Which is the second highest mountain peak in India?",
+    "q_hi": "भारत की दूसरी सबसे ऊँची पर्वत चोटी कौन-सी है?",
+    "subject": "Geography"
+  },
+  {
+    "answer": 1,
+    "explanation": "गंगा नदी उत्तराखंड के गंगोत्री हिमनद (गोमुख) से निकलती है।",
+    "n": 1956,
+    "options": [
+      "यमुनोत्री / Yamunotri",
+      "गंगोत्री / Gangotri",
+      "बद्रीनाथ / Badrinath",
+      "मानसरोवर / Manasarovar"
+    ],
+    "q_en": "From where does the river Ganga originate?",
+    "q_hi": "गंगा नदी का उद्गम कहाँ से होता है?",
+    "subject": "Geography"
+  },
+  {
+    "answer": 1,
+    "explanation": "चिल्का झील ओडिशा के तट पर स्थित भारत की सबसे बड़ी खारे पानी की लैगून झील है।",
+    "n": 1957,
+    "options": [
+      "पश्चिम बंगाल / West Bengal",
+      "ओडिशा / Odisha",
+      "आंध्र प्रदेश / Andhra Pradesh",
+      "तमिलनाडु / Tamil Nadu"
+    ],
+    "q_en": "In which state is the Chilika Lake located?",
+    "q_hi": "चिल्का झील किस राज्य में स्थित है?",
+    "subject": "Geography"
+  },
+  {
+    "answer": 1,
+    "explanation": "लौटता मानसून (Retreating Monsoon) अक्टूबर में शुरू होता है, जब मानसूनी हवाएँ भारत से वापस लौटने लगती हैं।",
+    "n": 1958,
+    "options": [
+      "सितंबर / September",
+      "अक्टूबर / October",
+      "नवंबर / November",
+      "दिसंबर / December"
+    ],
+    "q_en": "In which month does the Retreating Monsoon begin in India?",
+    "q_hi": "भारत में लौटता मानसून किस महीने में शुरू होता है?",
+    "subject": "Geography"
+  },
+  {
+    "answer": 3,
+    "explanation": "मेघालय का मासिनराम संसार में सबसे अधिक वर्षा वाला स्थान है (औसत लगभग 11,872 मिमी वार्षिक)।",
+    "n": 1959,
+    "options": [
+      "चेरापूंजी / Cherrapunji",
+      "अगुम्बे / Agumbe",
+      "महाबलेश्वर / Mahabaleshwar",
+      "मासिनराम / Mawsynram"
+    ],
+    "q_en": "Which place in India receives the highest rainfall?",
+    "q_hi": "भारत में सबसे अधिक वर्षा कहाँ होती है?",
+    "subject": "Geography"
+  },
+  {
+    "answer": 3,
+    "explanation": "गुजरात भारत का सबसे पश्चिमी राज्य है; यहाँ कच्छ का रण स्थित है।",
+    "n": 1960,
+    "options": [
+      "राजस्थान / Rajasthan",
+      "जम्मू-कश्मीर / Jammu and Kashmir",
+      "पंजाब / Punjab",
+      "गुजरात / Gujarat"
+    ],
+    "q_en": "Which is the westernmost state of India?",
+    "q_hi": "भारत का सबसे पश्चिमी राज्य कौन-सा है?",
+    "subject": "Geography"
+  },
+  {
+    "answer": 0,
+    "explanation": "82.5° पूर्वी देशांतर (IST रेखा) उत्तर प्रदेश के मिर्ज़ापुर से होकर गुजरती है।",
+    "n": 1961,
+    "options": [
+      "मिर्ज़ापुर / Mirzapur",
+      "प्रयागराज / Prayagraj",
+      "कानपुर / Kanpur",
+      "वाराणसी / Varanasi"
+    ],
+    "q_en": "Through which city does the Indian Standard Time meridian pass?",
+    "q_hi": "भारतीय मानक समय की रेखा किस शहर से होकर गुजरती है?",
+    "subject": "Geography"
+  },
+  {
+    "answer": 1,
+    "explanation": "सुंदरबन डेल्टा गंगा और ब्रह्मपुत्र नदियों के संगम से बना है; यह विश्व का सबसे बड़ा डेल्टा है।",
+    "n": 1962,
+    "options": [
+      "गंगा-यमुना / Ganga-Yamuna",
+      "गंगा-ब्रह्मपुत्र / Ganga-Brahmaputra",
+      "महानदी-गोदावरी / Mahanadi-Godavari",
+      "कृष्णा-कावेरी / Krishna-Kaveri"
+    ],
+    "q_en": "The Sundarbans delta is formed by which rivers?",
+    "q_hi": "सुंदरबन डेल्टा किन नदियों से बना है?",
+    "subject": "Geography"
+  },
+  {
+    "answer": 3,
+    "explanation": "मुंबई भारत का सबसे बड़ा प्राकृतिक बंदरगाह है।",
+    "n": 1963,
+    "options": [
+      "चेन्नई / Chennai",
+      "विशाखापत्तनम / Visakhapatnam",
+      "कोच्चि / Kochi",
+      "मुंबई / Mumbai"
+    ],
+    "q_en": "Which is the largest natural harbour of India?",
+    "q_hi": "भारत का सबसे बड़ा प्राकृतिक बंदरगाह कौन-सा है?",
+    "subject": "Geography"
+  },
+  {
+    "answer": 1,
+    "explanation": "काली मिट्टी (रेगुर) मुख्यतः दक्कन के पठार — महाराष्ट्र, मध्य प्रदेश और गुजरात — में पाई जाती है।",
+    "n": 1964,
+    "options": [
+      "गंगा का मैदान / Gangetic Plain",
+      "दक्कन का पठार / Deccan Plateau",
+      "थार मरुस्थल / Thar Desert",
+      "हिमालय / Himalayas"
+    ],
+    "q_en": "Black soil is mainly found in which region of India?",
+    "q_hi": "काली मिट्टी मुख्यतः किस क्षेत्र में पाई जाती है?",
+    "subject": "Geography"
+  },
+  {
+    "answer": 2,
+    "explanation": "प्राकृतिक रबड़ के उत्पादन में केरल भारत का अग्रणी राज्य है।",
+    "n": 1965,
+    "options": [
+      "तमिलनाडु / Tamil Nadu",
+      "कर्नाटक / Karnataka",
+      "केरल / Kerala",
+      "असम / Assam"
+    ],
+    "q_en": "Which state is the leading producer of natural rubber in India?",
+    "q_hi": "भारत में रबड़ का सबसे बड़ा उत्पादक राज्य कौन-सा है?",
+    "subject": "Geography"
+  },
+  {
+    "answer": 2,
+    "explanation": "भारत में सर्वाधिक उत्पादन बिटुमिनस कोयले का होता है; यह गोंडवाना क्षेत्र में मिलता है।",
+    "n": 1966,
+    "options": [
+      "पीट कोयला / Peat",
+      "लिग्नाइट / Lignite",
+      "बिटुमिनस कोयला / Bituminous coal",
+      "एंथ्रेसाइट / Anthracite"
+    ],
+    "q_en": "Which type of coal is produced the most in India?",
+    "q_hi": "भारत में कोयले का सर्वाधिक उत्पादन किस प्रकार के कोयले का होता है?",
+    "subject": "Geography"
+  },
+  {
+    "answer": 3,
+    "explanation": "भाखड़ा बाँध की ऊँचाई लगभग 226 मीटर है; यह भारत के सबसे ऊँचे गुरुत्व बाँधों में से एक है।",
+    "n": 1967,
+    "options": [
+      "180 मीटर / 180 metres",
+      "150 मीटर / 150 metres",
+      "260 मीटर / 260 metres",
+      "226 मीटर / 226 metres"
+    ],
+    "q_en": "What is the approximate height of the Bhakra Dam?",
+    "q_hi": "भाखड़ा बाँध की ऊँचाई लगभग कितनी है?",
+    "subject": "Geography"
+  },
+  {
+    "answer": 0,
+    "explanation": "अंडमान-निकोबार का साउथ बटन आइलैंड राष्ट्रीय उद्यान (लगभग 0.03 वर्ग किमी) भारत का सबसे छोटा राष्ट्रीय उद्यान है।",
+    "n": 1968,
+    "options": [
+      "साउथ बटन आइलैंड / South Button Island",
+      "गिर / Gir",
+      "काजीरंगा / Kaziranga",
+      "हेमिस / Hemis"
+    ],
+    "q_en": "Which is the smallest National Park of India?",
+    "q_hi": "भारत का सबसे छोटा राष्ट्रीय उद्यान कौन-सा है?",
+    "subject": "Geography"
+  },
+  {
+    "answer": 2,
+    "explanation": "चेन्नई को भारत का 'डेट्रॉइट' कहा जाता है, क्योंकि यहाँ वाहन उद्योग का बड़ा केंद्र है।",
+    "n": 1969,
+    "options": [
+      "पुणे / Pune",
+      "गुरुग्राम / Gurugram",
+      "चेन्नई / Chennai",
+      "जमशेदपुर / Jamshedpur"
+    ],
+    "q_en": "Which city is known as the 'Detroit of India'?",
+    "q_hi": "'भारत का डेट्रॉइट' किस शहर को कहा जाता है?",
+    "subject": "Geography"
+  },
+  {
+    "answer": 3,
+    "explanation": "भारत-पाकिस्तान सीमा रेखा को रेडक्लिफ रेखा कहते हैं; यह 1947 में सर सिरिल रेडक्लिफ द्वारा खींची गई थी।",
+    "n": 1970,
+    "options": [
+      "मैकमोहन रेखा / McMahon Line",
+      "नियंत्रण रेखा / Line of Control",
+      "डूरंड रेखा / Durand Line",
+      "रेडक्लिफ रेखा / Radcliffe Line"
+    ],
+    "q_en": "What is the boundary line between India and Pakistan called?",
+    "q_hi": "भारत और पाकिस्तान के बीच की सीमा रेखा को क्या कहते हैं?",
+    "subject": "Geography"
+  },
+  {
+    "answer": 1,
+    "explanation": "भारत में पहली पंचवर्षीय योजना 1951 में शुरू हुई थी; इसका मुख्य उद्देश्य कृषि विकास था।",
+    "n": 1971,
+    "options": [
+      "1947 ईस्वी / 1947 CE",
+      "1951 ईस्वी / 1951 CE",
+      "1956 ईस्वी / 1956 CE",
+      "1961 ईस्वी / 1961 CE"
+    ],
+    "q_en": "In which year did the First Five Year Plan begin in India?",
+    "q_hi": "भारत में पंचवर्षीय योजनाएँ किस वर्ष शुरू हुई थीं?",
+    "subject": "Economics"
+  },
+  {
+    "answer": 3,
+    "explanation": "RBI का मुख्यालय मुंबई में है।",
+    "n": 1972,
+    "options": [
+      "नई दिल्ली / New Delhi",
+      "चेन्नई / Chennai",
+      "कोलकाता / Kolkata",
+      "मुंबई / Mumbai"
+    ],
+    "q_en": "Where is the headquarters of the Reserve Bank of India?",
+    "q_hi": "भारतीय रिज़र्व बैंक (RBI) का मुख्यालय कहाँ स्थित है?",
+    "subject": "Economics"
+  },
+  {
+    "answer": 0,
+    "explanation": "फ्रांस ने 1954 में सबसे पहले GST (मूल्य वर्धित कर) लागू किया था।",
+    "n": 1973,
+    "options": [
+      "फ्रांस / France",
+      "अमेरिका / USA",
+      "ब्रिटेन / Britain",
+      "कनाडा / Canada"
+    ],
+    "q_en": "Which was the first country in the world to implement GST?",
+    "q_hi": "GST लागू करने वाला विश्व का पहला देश कौन-सा था?",
+    "subject": "Economics"
+  },
+  {
+    "answer": 2,
+    "explanation": "हरित क्रांति का सर्वाधिक प्रभाव गेहूँ पर पड़ा था; पंजाब, हरियाणा और पश्चिमी उत्तर प्रदेश में गेहूँ का उत्पादन तेज़ी से बढ़ा।",
+    "n": 1974,
+    "options": [
+      "मक्का / Maize",
+      "चावल / Rice",
+      "गेहूँ / Wheat",
+      "दालें / Pulses"
+    ],
+    "q_en": "On which crop did the Green Revolution have the maximum impact in India?",
+    "q_hi": "हरित क्रांति का सर्वाधिक प्रभाव किस फसल पर पड़ा था?",
+    "subject": "Economics"
+  },
+  {
+    "answer": 3,
+    "explanation": "नीति आयोग का गठन 1 जनवरी 2015 को हुआ था; इसने योजना आयोग का स्थान लिया।",
+    "n": 1975,
+    "options": [
+      "2014 ईस्वी / 2014 CE",
+      "2017 ईस्वी / 2017 CE",
+      "2016 ईस्वी / 2016 CE",
+      "2015 ईस्वी / 2015 CE"
+    ],
+    "q_en": "In which year was NITI Aayog established?",
+    "q_hi": "नीति आयोग (NITI Aayog) का गठन किस वर्ष हुआ था?",
+    "subject": "Economics"
+  },
+  {
+    "answer": 1,
+    "explanation": "एक प्रकाश वर्ष में प्रकाश द्वारा एक वर्ष में तय की गई दूरी होती है — लगभग 9.46×10^12 किलोमीटर।",
+    "n": 1976,
+    "options": [
+      "9.46×10^9 किमी / 9.46×10^9 km",
+      "9.46×10^12 किमी / 9.46×10^12 km",
+      "9.46×10^15 किमी / 9.46×10^15 km",
+      "9.46×10^6 किमी / 9.46×10^6 km"
+    ],
+    "q_en": "One light year is approximately equal to how many kilometres?",
+    "q_hi": "एक प्रकाश वर्ष लगभग कितने किलोमीटर के बराबर होता है?",
+    "subject": "Science"
+  },
+  {
+    "answer": 3,
+    "explanation": "पानी का रासायनिक सूत्र H2O है — इसमें हाइड्रोजन के 2 और ऑक्सीजन का 1 परमाणु होता है।",
+    "n": 1977,
+    "options": [
+      "CO2 / Carbon dioxide",
+      "NaCl / Sodium chloride",
+      "O2 / Oxygen",
+      "H2O / Water"
+    ],
+    "q_en": "What is the chemical formula of water?",
+    "q_hi": "पानी का रासायनिक सूत्र क्या है?",
+    "subject": "Science"
+  },
+  {
+    "answer": 2,
+    "explanation": "जन्म के समय शिशु के शरीर में लगभग 300 हड्डियाँ होती हैं; बड़े होने पर कुछ हड्डियाँ जुड़कर कुल 206 रह जाती हैं।",
+    "n": 1978,
+    "options": [
+      "206 हड्डियाँ / 206 bones",
+      "250 हड्डियाँ / 250 bones",
+      "300 हड्डियाँ / 300 bones",
+      "350 हड्डियाँ / 350 bones"
+    ],
+    "q_en": "Approximately how many bones does a newborn baby have?",
+    "q_hi": "जन्म के समय शिशु के शरीर में लगभग कितनी हड्डियाँ होती हैं?",
+    "subject": "Science"
+  },
+  {
+    "answer": 2,
+    "explanation": "मानव रक्त का pH मान लगभग 7.4 होता है, अर्थात रक्त हल्का क्षारीय होता है।",
+    "n": 1979,
+    "options": [
+      "6.4 / 6.4",
+      "7.0 / 7.0",
+      "7.4 / 7.4",
+      "8.4 / 8.4"
+    ],
+    "q_en": "What is the approximate pH value of human blood?",
+    "q_hi": "मानव रक्त का pH मान लगभग कितना होता है?",
+    "subject": "Science"
+  },
+  {
+    "answer": 2,
+    "explanation": "प्रकाश संश्लेषण में पौधे कार्बन डाइऑक्साइड लेते हैं और ऑक्सीजन छोड़ते हैं।",
+    "n": 1980,
+    "options": [
+      "कार्बन डाइऑक्साइड / Carbon dioxide",
+      "नाइट्रोजन / Nitrogen",
+      "ऑक्सीजन / Oxygen",
+      "हाइड्रोजन / Hydrogen"
+    ],
+    "q_en": "Which gas is released during photosynthesis?",
+    "q_hi": "प्रकाश संश्लेषण की प्रक्रिया में कौन-सी गैस निकलती है?",
+    "subject": "Science"
+  },
+  {
+    "answer": 0,
+    "explanation": "न्यूटन का प्रथम नियम जड़त्व का नियम है — कोई वस्तु अपनी अवस्था तब तक नहीं बदलती जब तक उस पर बाहरी बल न लगे।",
+    "n": 1981,
+    "options": [
+      "जड़त्व / Inertia",
+      "संवेग / Momentum",
+      "त्वरण / Acceleration",
+      "बल / Force"
+    ],
+    "q_en": "Newton's First Law of Motion is related to which concept?",
+    "q_hi": "न्यूटन का गति का प्रथम नियम किससे संबंधित है?",
+    "subject": "Science"
+  },
+  {
+    "answer": 2,
+    "explanation": "विद्युत प्रतिरोध ओममीटर नामक यंत्र से मापा जाता है।",
+    "n": 1982,
+    "options": [
+      "वोल्टमीटर / Voltmeter",
+      "एमीटर / Ammeter",
+      "ओममीटर / Ohmmeter",
+      "गैल्वेनोमीटर / Galvanometer"
+    ],
+    "q_en": "Which instrument is used to measure electrical resistance?",
+    "q_hi": "विद्युत प्रतिरोध किस यंत्र से मापा जाता है?",
+    "subject": "Science"
+  },
+  {
+    "answer": 0,
+    "explanation": "चालक का प्रतिरोध उसकी लंबाई के समानुपाती होता है — लंबाई बढ़ने पर प्रतिरोध बढ़ता है।",
+    "n": 1983,
+    "options": [
+      "बढ़ता है / Increases",
+      "घटता है / Decreases",
+      "समान रहता है / Remains the same",
+      "शून्य हो जाता है / Becomes zero"
+    ],
+    "q_en": "What happens to the resistance of a conductor when its length is increased?",
+    "q_hi": "किसी चालक की लंबाई बढ़ने पर उसका प्रतिरोध क्या होता है?",
+    "subject": "Science"
+  },
+  {
+    "answer": 2,
+    "explanation": "ध्वनि को चलने के लिए माध्यम की आवश्यकता होती है, इसलिए वह निर्वात में नहीं चल सकती।",
+    "n": 1984,
+    "options": [
+      "वायु / Air",
+      "जल / Water",
+      "निर्वात / Vacuum",
+      "लोहा / Iron"
+    ],
+    "q_en": "In which medium can sound NOT travel?",
+    "q_hi": "ध्वनि किस माध्यम में नहीं चल सकती?",
+    "subject": "Science"
+  },
+  {
+    "answer": 1,
+    "explanation": "सामान्य वयस्क की हृदय गति लगभग 72 धड़कन प्रति मिनट होती है।",
+    "n": 1985,
+    "options": [
+      "60 बार / 60 times",
+      "72 बार / 72 times",
+      "90 बार / 90 times",
+      "120 बार / 120 times"
+    ],
+    "q_en": "Approximately how many times does a healthy adult heart beat in one minute?",
+    "q_hi": "स्वस्थ वयस्क व्यक्ति का हृदय एक मिनट में लगभग कितनी बार धड़कता है?",
+    "subject": "Science"
+  },
+  {
+    "answer": 0,
+    "explanation": "विटामिन C का रासायनिक नाम एस्कॉर्बिक अम्ल (Ascorbic Acid) है।",
+    "n": 1986,
+    "options": [
+      "एस्कॉर्बिक अम्ल / Ascorbic Acid",
+      "साइट्रिक अम्ल / Citric Acid",
+      "फोलिक अम्ल / Folic Acid",
+      "टार्टरिक अम्ल / Tartaric Acid"
+    ],
+    "q_en": "What is the chemical name of Vitamin C?",
+    "q_hi": "विटामिन C का रासायनिक नाम क्या है?",
+    "subject": "Science"
+  },
+  {
+    "answer": 3,
+    "explanation": "रिकेट्स (बच्चों में हड्डियों का टेढ़ा होना) विटामिन D की कमी से होता है।",
+    "n": 1987,
+    "options": [
+      "विटामिन A / Vitamin A",
+      "विटामिन B / Vitamin B",
+      "विटामिन C / Vitamin C",
+      "विटामिन D / Vitamin D"
+    ],
+    "q_en": "Rickets is caused by the deficiency of which vitamin?",
+    "q_hi": "रिकेट्स रोग किस विटामिन की कमी से होता है?",
+    "subject": "Science"
+  },
+  {
+    "answer": 3,
+    "explanation": "पृथ्वी का सबसे निकटतम तारा सूर्य है; उसके बाद प्रॉक्सिमा सेंटॉरी आता है।",
+    "n": 1988,
+    "options": [
+      "प्रॉक्सिमा सेंटॉरी / Proxima Centauri",
+      "सीरियस / Sirius",
+      "अल्फा सेंटॉरी / Alpha Centauri",
+      "सूर्य / Sun"
+    ],
+    "q_en": "Which is the nearest star to the Earth?",
+    "q_hi": "पृथ्वी का सबसे निकटतम तारा कौन-सा है?",
+    "subject": "Science"
+  },
+  {
+    "answer": 1,
+    "explanation": "नील आर्मस्ट्रांग ने 20 जुलाई 1969 को चंद्रमा पर पहला कदम रखा था।",
+    "n": 1989,
+    "options": [
+      "बज एल्ड्रिन / Buzz Aldrin",
+      "नील आर्मस्ट्रांग / Neil Armstrong",
+      "यूरी गागरिन / Yuri Gagarin",
+      "राकेश शर्मा / Rakesh Sharma"
+    ],
+    "q_en": "Who was the first person to step on the Moon?",
+    "q_hi": "चंद्रमा पर पहला कदम किसने रखा था?",
+    "subject": "Science"
+  },
+  {
+    "answer": 3,
+    "explanation": "आर्यभट्ट भारत का पहला उपग्रह था; इसे 19 अप्रैल 1975 को प्रक्षेपित किया गया था।",
+    "n": 1990,
+    "options": [
+      "भास्कर / Bhaskara",
+      "इनसैट-1A / INSAT-1A",
+      "रोहिणी / Rohini",
+      "आर्यभट्ट / Aryabhata"
+    ],
+    "q_en": "Which was India's first satellite?",
+    "q_hi": "भारत का पहला उपग्रह कौन-सा था?",
+    "subject": "Science"
+  },
+  {
+    "answer": 1,
+    "explanation": "भारत में आर्थिक उदारीकरण, निजीकरण और वैश्वीकरण की नीति 1991 में शुरू हुई थी।",
+    "n": 1991,
+    "options": [
+      "1985 ईस्वी / 1985 CE",
+      "1991 ईस्वी / 1991 CE",
+      "1995 ईस्वी / 1995 CE",
+      "2000 ईस्वी / 2000 CE"
+    ],
+    "q_en": "In which year did economic liberalisation begin in India?",
+    "q_hi": "भारत में आर्थिक उदारीकरण किस वर्ष शुरू हुआ था?",
+    "subject": "Economics"
+  },
+  {
+    "answer": 0,
+    "explanation": "भारतीय प्रतिभूति और विनिमय बोर्ड (SEBI) का मुख्यालय मुंबई में है।",
+    "n": 1992,
+    "options": [
+      "मुंबई / Mumbai",
+      "पुणे / Pune",
+      "नागपुर / Nagpur",
+      "हैदराबाद / Hyderabad"
+    ],
+    "q_en": "Where is the headquarters of SEBI located?",
+    "q_hi": "SEBI का मुख्यालय कहाँ स्थित है?",
+    "subject": "Economics"
+  },
+  {
+    "answer": 1,
+    "explanation": "भारत की मौद्रिक नीति भारतीय रिज़र्व बैंक (RBI) बनाता है।",
+    "n": 1993,
+    "options": [
+      "वित्त मंत्रालय / Finance Ministry",
+      "RBI / Reserve Bank of India",
+      "SEBI / SEBI",
+      "नीति आयोग / NITI Aayog"
+    ],
+    "q_en": "Who formulates the monetary policy of India?",
+    "q_hi": "भारत की मौद्रिक नीति कौन बनाता है?",
+    "subject": "Economics"
+  },
+  {
+    "answer": 2,
+    "explanation": "डॉ. वर्गीज़ कुरियन को 'श्वेत क्रांति' का जनक और 'भारत का मिल्कमैन' कहा जाता है।",
+    "n": 1994,
+    "options": [
+      "एम. एस. स्वामीनाथन / M. S. Swaminathan",
+      "नॉर्मन बोरलॉग / Norman Borlaug",
+      "वर्गीज़ कुरियन / Verghese Kurien",
+      "हरगोविंद खुराना / Hargobind Khorana"
+    ],
+    "q_en": "Who is known as the father of the White Revolution in India?",
+    "q_hi": "'श्वेत क्रांति' के जनक कौन माने जाते हैं?",
+    "subject": "Economics"
+  },
+  {
+    "answer": 1,
+    "explanation": "राष्ट्रीय आय, साधन लागत पर शुद्ध राष्ट्रीय उत्पाद (NNP at Factor Cost) के बराबर होती है।",
+    "n": 1995,
+    "options": [
+      "GDP / सकल घरेलू उत्पाद",
+      "साधन लागत पर NNP / NNP at Factor Cost",
+      "GNP / सकल राष्ट्रीय उत्पाद",
+      "NDP / शुद्ध घरेलू उत्पाद"
+    ],
+    "q_en": "National Income is equal to which of the following?",
+    "q_hi": "राष्ट्रीय आय किसके बराबर होती है?",
+    "subject": "Economics"
+  },
+  {
+    "answer": 1,
+    "explanation": "मुद्रास्फीति मापने का मुख्य सूचकांक उपभोक्ता मूल्य सूचकांक (CPI) है।",
+    "n": 1996,
+    "options": [
+      "WPI / थोक मूल्य सूचकांक",
+      "CPI / उपभोक्ता मूल्य सूचकांक",
+      "GDP / सकल घरेलू उत्पाद",
+      "IIP / औद्योगिक उत्पादन सूचकांक"
+    ],
+    "q_en": "Which index is the main measure of inflation in India?",
+    "q_hi": "मुद्रास्फीति मापने का मुख्य सूचकांक कौन-सा है?",
+    "subject": "Economics"
+  },
+  {
+    "answer": 1,
+    "explanation": "न्यूनतम समर्थन मूल्य (MSP) की सिफारिश कृषि लागत एवं मूल्य आयोग (CACP) करता है।",
+    "n": 1997,
+    "options": [
+      "FCI / भारतीय खाद्य निगम",
+      "CACP / कृषि लागत एवं मूल्य आयोग",
+      "NABARD / नाबार्ड",
+      "RBI / भारतीय रिज़र्व बैंक"
+    ],
+    "q_en": "Who recommends the Minimum Support Price (MSP) in India?",
+    "q_hi": "न्यूनतम समर्थन मूल्य (MSP) की सिफारिश कौन करता है?",
+    "subject": "Economics"
+  },
+  {
+    "answer": 0,
+    "explanation": "राष्ट्रीय कृषि एवं ग्रामीण विकास बैंक (NABARD) का मुख्यालय मुंबई में है।",
+    "n": 1998,
+    "options": [
+      "मुंबई / Mumbai",
+      "नई दिल्ली / New Delhi",
+      "बेंगलुरु / Bengaluru",
+      "लखनऊ / Lucknow"
+    ],
+    "q_en": "Where is the headquarters of NABARD located?",
+    "q_hi": "NABARD का मुख्यालय कहाँ स्थित है?",
+    "subject": "Economics"
+  },
+  {
+    "answer": 3,
+    "explanation": "भारतीय स्टेट बैंक (SBI) भारत का सबसे बड़ा सार्वजनिक क्षेत्र का बैंक है।",
+    "n": 1999,
+    "options": [
+      "PNB / पंजाब नेशनल बैंक",
+      "Canara Bank / केनरा बैंक",
+      "BOB / बैंक ऑफ बड़ौदा",
+      "SBI / भारतीय स्टेट बैंक"
+    ],
+    "q_en": "Which is the largest public sector bank in India?",
+    "q_hi": "भारत का सबसे बड़ा सार्वजनिक क्षेत्र का बैंक कौन-सा है?",
+    "subject": "Economics"
+  },
+  {
+    "answer": 3,
+    "explanation": "मनरेगा (MGNREGA) 2 फरवरी 2006 को लागू हुआ था; इसका कानून 2005 में बना था।",
+    "n": 2000,
+    "options": [
+      "2005 ईस्वी / 2005 CE",
+      "2010 ईस्वी / 2010 CE",
+      "2008 ईस्वी / 2008 CE",
+      "2006 ईस्वी / 2006 CE"
+    ],
+    "q_en": "In which year was MGNREGA implemented?",
+    "q_hi": "मनरेगा (MGNREGA) किस वर्ष लागू हुआ था?",
+    "subject": "Economics"
   }
 ]
