@@ -1,0 +1,65 @@
+{
+ "genre": "education",
+ "scenes": [
+  {
+   "narration": "नमस्कार दोस्तों। Computer Guruji में आपका स्वागत है। आज का Path है — Liquidity के प्रकार। पहले एक आसान analogy समझिए। कल्पना कीजिए — एक गाँव में एक ही तालाब नहीं है। वहाँ तीन तालाब हैं। पहले तालाब में मछलियाँ ऊपर की तरफ हैं। दूसरे तालाब में मछलियाँ एक ढलान के नीचे हैं। तीसरे तालाब में मछलियाँ किनारों के बाहर हैं। मछली पकड़ने वाला जानता है कि मछली कहाँ मिलेगी। ठीक वैसे ही बड़े खिलाड़ी जानते हैं कि Stop Loss कहाँ जमा है।",
+   "text": "नमस्कार दोस्तों। Computer Guruji में आपका स्वागत है। आज का Path है — Liquidity के प्रकार। पहले एक आसान analogy समझिए। कल्पना कीजिए — एक गाँव में एक ही तालाब नहीं है। वहाँ तीन तालाब हैं। पहले तालाब में मछलियाँ ऊपर की तरफ हैं। दूसरे तालाब में मछलियाँ एक ढलान के नीचे हैं। तीसरे तालाब में मछलियाँ किनारों के बाहर हैं। मछली पकड़ने वाला जानता है कि मछली कहाँ मिलेगी। ठीक वैसे ही बड़े खिलाड़ी जानते हैं कि Stop Loss कहाँ जमा है।",
+   "visual": "Title slide — Liquidity के प्रकार; phir 3 talab wala analogy visual (har talab par uske prakar ka naam)"
+  },
+  {
+   "narration": "अब सीधी परिभाषा समझिए। Liquidity मतलब है — वह जगह, जहाँ बहुत से traders के Stop Loss जमा होते हैं। जहाँ Stop Loss ज़्यादा होते हैं, वहाँ Liquidity ज़्यादा होती है। Liquidity के तीन बड़े प्रकार हैं। पहला — Equal Highs और Equal Lows। दूसरा — Trendline Liquidity। तीसरा — Range के ऊपर-नीचे की Liquidity। अब हम एक-एक करके तीनों को chart पर देखेंगे।",
+   "text": "अब सीधी परिभाषा समझिए। Liquidity मतलब है — वह जगह, जहाँ बहुत से traders के Stop Loss जमा होते हैं। जहाँ Stop Loss ज़्यादा होते हैं, वहाँ Liquidity ज़्यादा होती है। Liquidity के तीन बड़े प्रकार हैं। पहला — Equal Highs और Equal Lows। दूसरा — Trendline Liquidity। तीसरा — Range के ऊपर-नीचे की Liquidity। अब हम एक-एक करके तीनों को chart पर देखेंगे।",
+   "visual": "Text slide — Liquidity ki paribhasha + 3 prakar ki list"
+  },
+  {
+   "narration": "पहला प्रकार — Equal Highs। chart पर देखिए। भाव एक ही ऊँचाई पर कई बार रुका है। यह Equal Highs है। इसके ऊपर बहुत से traders ने Stop Loss लगाया है। यही Buy-side Liquidity है। भाव पहले ऊपर जाकर यह Liquidity लेता है। फिर वह नीचे की तरफ़ मुड़ सकता है।",
+   "text": "पहला प्रकार — Equal Highs। chart पर देखिए। भाव एक ही ऊँचाई पर कई बार रुका है। यह Equal Highs है। इसके ऊपर बहुत से traders ने Stop Loss लगाया है। यही Buy-side Liquidity है। भाव पहले ऊपर जाकर यह Liquidity लेता है। फिर वह नीचे की तरफ़ मुड़ सकता है।",
+   "visual": "Animated chart — Equal Highs level, upar peela pool zone (Buy-side Liquidity), sweep arrow upar"
+  },
+  {
+   "narration": "पहले प्रकार का दूसरा हिस्सा — Equal Lows। chart पर देखिए। भाव एक ही निचले level पर कई बार रुका है। यह Equal Lows है। इसके नीचे बहुत से traders ने Stop Loss लगाया है। यही Sell-side Liquidity है। भाव पहले नीचे जाकर यह Liquidity लेता है। फिर वह ऊपर की तरफ़ मुड़ सकता है।",
+   "text": "पहले प्रकार का दूसरा हिस्सा — Equal Lows। chart पर देखिए। भाव एक ही निचले level पर कई बार रुका है। यह Equal Lows है। इसके नीचे बहुत से traders ने Stop Loss लगाया है। यही Sell-side Liquidity है। भाव पहले नीचे जाकर यह Liquidity लेता है। फिर वह ऊपर की तरफ़ मुड़ सकता है।",
+   "visual": "Animated chart — Equal Lows level, neeche peela pool zone (Sell-side Liquidity), sweep arrow neeche"
+  },
+  {
+   "narration": "दूसरा प्रकार — Trendline Liquidity। chart पर देखिए। भाव एक Trendline के सहारे ऊपर जा रहा है। बहुत से traders ने Trendline के नीचे Stop Loss लगाया है। उन्हें लगता है कि Trendline टूटेगी नहीं। यही Trendline Liquidity है। भाव पहले Trendline तोड़कर नीचे जाता है। वहाँ यह Liquidity लेता है। फिर असली चाल चलती है।",
+   "text": "दूसरा प्रकार — Trendline Liquidity। chart पर देखिए। भाव एक Trendline के सहारे ऊपर जा रहा है। बहुत से traders ने Trendline के नीचे Stop Loss लगाया है। उन्हें लगता है कि Trendline टूटेगी नहीं। यही Trendline Liquidity है। भाव पहले Trendline तोड़कर नीचे जाता है। वहाँ यह Liquidity लेता है। फिर असली चाल चलती है।",
+   "visual": "Animated chart — uptrend Trendline, uske neeche peela pool zone, sweep arrow neeche"
+  },
+  {
+   "narration": "Trendline Liquidity का दूसरा रूप भी देखिए। जब भाव नीचे की तरफ़ जा रहा होता है, तो Trendline ऊपर की तरफ़ बनती है। बहुत से traders ने Trendline के ऊपर Stop Loss लगाया है। यही ऊपर वाली Trendline Liquidity है। भाव पहले ऊपर जाकर यह Liquidity लेता है। फिर वह नीचे की तरफ़ मुड़ सकता है।",
+   "text": "Trendline Liquidity का दूसरा रूप भी देखिए। जब भाव नीचे की तरफ़ जा रहा होता है, तो Trendline ऊपर की तरफ़ बनती है। बहुत से traders ने Trendline के ऊपर Stop Loss लगाया है। यही ऊपर वाली Trendline Liquidity है। भाव पहले ऊपर जाकर यह Liquidity लेता है। फिर वह नीचे की तरफ़ मुड़ सकता है।",
+   "visual": "Animated chart — downtrend Trendline, uske upar peela pool zone, sweep arrow upar"
+  },
+  {
+   "narration": "तीसरा प्रकार — Range के ऊपर की Liquidity। chart पर देखिए। भाव एक Range में ऊपर-नीचे चल रहा है। Range की ऊपरी सीमा पर बहुत से traders ने Stop Loss लगाया है। यही Range High Liquidity है। भाव पहले ऊपर जाकर यह Liquidity लेता है। फिर वह Range के अंदर वापस आ सकता है।",
+   "text": "तीसरा प्रकार — Range के ऊपर की Liquidity। chart पर देखिए। भाव एक Range में ऊपर-नीचे चल रहा है। Range की ऊपरी सीमा पर बहुत से traders ने Stop Loss लगाया है। यही Range High Liquidity है। भाव पहले ऊपर जाकर यह Liquidity लेता है। फिर वह Range के अंदर वापस आ सकता है।",
+   "visual": "Animated chart — sideways Range, upar peela pool zone (Range High Liquidity), sweep arrow upar"
+  },
+  {
+   "narration": "तीसरे प्रकार का दूसरा हिस्सा — Range के नीचे की Liquidity। chart पर देखिए। Range की निचली सीमा पर भी बहुत से traders ने Stop Loss लगाया है। यही Range Low Liquidity है। भाव पहले नीचे जाकर यह Liquidity लेता है। फिर वह Range के अंदर वापस आ सकता है। याद रखिए — Range के दोनों किनारों पर Liquidity होती है।",
+   "text": "तीसरे प्रकार का दूसरा हिस्सा — Range के नीचे की Liquidity। chart पर देखिए। Range की निचली सीमा पर भी बहुत से traders ने Stop Loss लगाया है। यही Range Low Liquidity है। भाव पहले नीचे जाकर यह Liquidity लेता है। फिर वह Range के अंदर वापस आ सकता है। याद रखिए — Range के दोनों किनारों पर Liquidity होती है।",
+   "visual": "Animated chart — sideways Range, neeche peela pool zone (Range Low Liquidity), sweep arrow neeche"
+  },
+  {
+   "narration": "अब एक काल्पनिक उदाहरण देखते हैं। यह है नीलम टेक्सटाइल्स। यह काल्पनिक शेयर है, असली नहीं। पहले इसमें Equal Highs बने। भाव ऊपर जाकर Buy-side Liquidity ले गया। फिर भाव नीचे आया। वहाँ Trendline के नीचे भी Liquidity थी। आखिर में भाव Range के नीचे जाकर Sell-side Liquidity भी ले गया। एक ही chart पर तीनों प्रकार दिख गए। यही Liquidity की पूरी कहानी है।",
+   "text": "अब एक काल्पनिक उदाहरण देखते हैं। यह है नीलम टेक्सटाइल्स। यह काल्पनिक शेयर है, असली नहीं। पहले इसमें Equal Highs बने। भाव ऊपर जाकर Buy-side Liquidity ले गया। फिर भाव नीचे आया। वहाँ Trendline के नीचे भी Liquidity थी। आखिर में भाव Range के नीचे जाकर Sell-side Liquidity भी ले गया। एक ही chart पर तीनों प्रकार दिख गए। यही Liquidity की पूरी कहानी है।",
+   "visual": "Animated chart — Neelam Textiles kalpanik chart, teeno pool zone (Equal Highs upar, Trendline neeche, Range Low neeche)"
+  },
+  {
+   "narration": "आज का सार याद रखिए। Liquidity के तीन प्रकार हैं — Equal Highs और Equal Lows, Trendline Liquidity, और Range के ऊपर-नीचे की Liquidity। एक लाइन में core rule — बाज़ार पहले Liquidity लेता है, फिर असली चाल चलता है।",
+   "text": "आज का सार याद रखिए। Liquidity के तीन प्रकार हैं — Equal Highs और Equal Lows, Trendline Liquidity, और Range के ऊपर-नीचे की Liquidity। एक लाइन में core rule — बाज़ार पहले Liquidity लेता है, फिर असली चाल चलता है।",
+   "visual": "Core Rule slide — bada bold text: बाज़ार पहले Liquidity लेता है, फिर असली चाल चलता है"
+  },
+  {
+   "narration": "अब ज़रूरी चेतावनी सुनिए। यह video सिर्फ़ शिक्षा के लिए है। Trading में नुकसान का जोखिम होता है। कोई तरीका मुनाफ़े की guarantee नहीं देता। Smart Money के नाम पर कोई भी आपको मुनाफ़े का वादा करे, तो उस पर भरोसा मत कीजिए। पहले paper trading से अभ्यास करें। पूरी समझ हो, तभी असली पैसा लगाएँ।",
+   "text": "अब ज़रूरी चेतावनी सुनिए। यह video सिर्फ़ शिक्षा के लिए है। Trading में नुकसान का जोखिम होता है। कोई तरीका मुनाफ़े की guarantee नहीं देता। Smart Money के नाम पर कोई भी आपको मुनाफ़े का वादा करे, तो उस पर भरोसा मत कीजिए। पहले paper trading से अभ्यास करें। पूरी समझ हो, तभी असली पैसा लगाएँ।",
+   "visual": "Text slide — Risk chetaavni, 5 points"
+  },
+  {
+   "narration": "अगले Path में हम सीखेंगे — Stop Hunt और Liquidity Grab। बड़े खिलाड़ी Stop Loss क्यों तोड़ते हैं, और उसके बाद असली चाल कैसे चलती है। मिलते हैं अगले Path में।",
+   "text": "अगले Path में हम सीखेंगे — Stop Hunt और Liquidity Grab। बड़े खिलाड़ी Stop Loss क्यों तोड़ते हैं, और उसके बाद असली चाल कैसे चलती है। मिलते हैं अगले Path में।",
+   "visual": "Next slide — Agla Path 19: Stop Hunt और Liquidity Grab"
+  }
+ ]
+}
