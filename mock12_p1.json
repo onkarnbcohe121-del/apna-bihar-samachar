@@ -1,0 +1,1072 @@
+[
+ {
+  "n": 401,
+  "subject": "Child Development",
+  "q_hi": "एक 8 वर्षीय बच्चा छड़ियों को लंबाई के बढ़ते क्रम में सही-सही लगा लेता है और यह भी समझता है कि मिट्टी की गेंद को चपटा कर देने पर भी मिट्टी की मात्रा उतनी ही रहती है। पियाजे के अनुसार बच्चा विकास की किस अवस्था में है?",
+  "q_en": "An 8-year-old child arranges sticks correctly in increasing order of length and also understands that flattening a ball of clay does not change the amount of clay. According to Piaget, in which stage of development is the child?",
+  "options": [
+   "संवेदी-गामक अवस्था (Sensorimotor stage)",
+   "पूर्व-संक्रियात्मक अवस्था (Pre-operational stage)",
+   "मूर्त-संक्रियात्मक अवस्था (Concrete operational stage)",
+   "औपचारिक संक्रियात्मक अवस्था (Formal operational stage)"
+  ],
+  "options_en": [
+   "Sensorimotor stage",
+   "Pre-operational stage",
+   "Concrete operational stage",
+   "Formal operational stage"
+  ],
+  "answer": 2,
+  "exp_hi": "मूर्त-संक्रियात्मक अवस्था (7–11 वर्ष) में बच्चे में संरक्षण, क्रमबद्धता (seriation) और वर्गीकरण की समझ विकसित हो जाती है।",
+  "source": "Authored — CTET Paper 1 PYQ-pattern (syllabus-based)",
+  "mock_q": 1
+ },
+ {
+  "n": 402,
+  "subject": "Child Development",
+  "q_hi": "एक बच्चा कठिन पहेली सुलझाते समय धीरे-धीरे स्वयं से बातें करता है — 'पहले यह टुकड़ा यहाँ रखूँ, फिर वह वाला...' वाइगोत्स्की के अनुसार यह आत्म-वार्ता (private speech) क्या दर्शाती है?",
+  "q_en": "While solving a difficult puzzle, a child talks softly to himself — 'First I will put this piece here, then that one...' According to Vygotsky, what does this private speech show?",
+  "options": [
+   "अहंकेन्द्रित चिंतन का दोष है (It is a defect of egocentric thinking)",
+   "यह बच्चे के चिंतन के स्व-नियमन का साधन है (It is a tool for self-regulation of the child's thinking)",
+   "यह भाषा विकास में बाधा है (It is an obstacle in language development)",
+   "यह ध्यान भटकने का संकेत है (It is a sign of distraction)"
+  ],
+  "options_en": [
+   "It is a defect of egocentric thinking",
+   "It is a tool for self-regulation of the child's thinking",
+   "It is an obstacle in language development",
+   "It is a sign of distraction"
+  ],
+  "answer": 1,
+  "exp_hi": "वाइगोत्स्की के अनुसार आत्म-वार्ता बच्चे के चिंतन को दिशा देती है और धीरे-धीरे आंतरिक भाषा में बदल जाती है; पियाजे इसे केवल अहंकेन्द्रित भाषा मानते थे।",
+  "source": "Authored — CTET Paper 1 PYQ-pattern (syllabus-based)",
+  "mock_q": 2
+ },
+ {
+  "n": 403,
+  "subject": "Child Development",
+  "q_hi": "एक बच्चा कक्षा में शोर इसलिए नहीं करता, क्योंकि उसे डर है कि शिक्षक उसे सज़ा देंगे। कोहलबर्ग के अनुसार यह नैतिक विकास की कौन-सी अवस्था है?",
+  "q_en": "A child does not make noise in the class because he fears that the teacher will punish him. According to Kohlberg, which stage of moral development is this?",
+  "options": [
+   "पूर्व-पारंपरिक स्तर — सज़ा और आज्ञापालन (Pre-conventional level — punishment and obedience)",
+   "पारंपरिक स्तर — अच्छा बच्चा बनना (Conventional level — being a good child)",
+   "पारंपरिक स्तर — कानून और व्यवस्था (Conventional level — law and order)",
+   "उत्तर-पारंपरिक स्तर — सामाजिक अनुबंध (Post-conventional level — social contract)"
+  ],
+  "options_en": [
+   "Pre-conventional level — punishment and obedience",
+   "Conventional level — being a good child",
+   "Conventional level — law and order",
+   "Post-conventional level — social contract"
+  ],
+  "answer": 0,
+  "exp_hi": "पूर्व-पारंपरिक स्तर की पहली अवस्था में बच्चा सज़ा से बचने और आज्ञा मानने के आधार पर सही-गलत तय करता है।",
+  "source": "Authored — CTET Paper 1 PYQ-pattern (syllabus-based)",
+  "mock_q": 3
+ },
+ {
+  "n": 404,
+  "subject": "Child Development",
+  "q_hi": "एक बच्ची धुनें और गीत बहुत जल्दी सीख लेती है और किसी भी वाद्य की ताल तुरंत पहचान लेती है। गार्डनर के बहु-बुद्धि सिद्धांत के अनुसार उसमें कौन-सी बुद्धि प्रबल है?",
+  "q_en": "A girl learns tunes and songs very quickly and immediately recognises the rhythm of any instrument. According to Gardner's theory of multiple intelligences, which intelligence is strong in her?",
+  "options": [
+   "तार्किक-गणितीय बुद्धि (Logical-mathematical intelligence)",
+   "स्थानिक बुद्धि (Spatial intelligence)",
+   "अंतर्वैयक्तिक बुद्धि (Interpersonal intelligence)",
+   "संगीतिक बुद्धि (Musical intelligence)"
+  ],
+  "options_en": [
+   "Logical-mathematical intelligence",
+   "Spatial intelligence",
+   "Interpersonal intelligence",
+   "Musical intelligence"
+  ],
+  "answer": 3,
+  "exp_hi": "संगीतिक बुद्धि लय, ताल, धुन और स्वर के प्रति संवेदनशीलता से जुड़ी होती है।",
+  "source": "Authored — CTET Paper 1 PYQ-pattern (syllabus-based)",
+  "mock_q": 4
+ },
+ {
+  "n": 405,
+  "subject": "Child Development",
+  "q_hi": "एक विद्यार्थी सीखे गए गणित के सूत्र का उपयोग रोज़मर्रा की एक नई समस्या को हल करने में करता है। ब्लूम के वर्गीकरण के अनुसार यह किस स्तर का व्यवहार है?",
+  "q_en": "A student uses a learnt mathematical formula to solve a new everyday problem. According to Bloom's taxonomy, which level of behaviour is this?",
+  "options": [
+   "स्मरण (Remembering)",
+   "बोध (Understanding)",
+   "अनुप्रयोग (Applying)",
+   "मूल्यांकन (Evaluating)"
+  ],
+  "options_en": [
+   "Remembering",
+   "Understanding",
+   "Applying",
+   "Evaluating"
+  ],
+  "answer": 2,
+  "exp_hi": "सीखे हुए ज्ञान या सूत्र को नई परिस्थिति में प्रयोग करना ब्लूम वर्गीकरण का अनुप्रयोग (applying) स्तर है।",
+  "source": "Authored — CTET Paper 1 PYQ-pattern (syllabus-based)",
+  "mock_q": 5
+ },
+ {
+  "n": 406,
+  "subject": "Child Development",
+  "q_hi": "पढ़ाते समय शिक्षिका बीच-बीच में छोटे प्रश्न पूछकर जाँचती रहती है कि बच्चे समझ रहे हैं या नहीं, और उसी के अनुसार अपना पढ़ाना बदलती है। यह किस प्रकार का आकलन है?",
+  "q_en": "While teaching, a teacher keeps asking small questions to check whether the children are understanding, and changes her teaching accordingly. Which type of assessment is this?",
+  "options": [
+   "योगात्मक आकलन (Summative assessment)",
+   "स्थानन आकलन (Placement assessment)",
+   "केवल अंतिम परीक्षा (Only the final examination)",
+   "रचनात्मक आकलन (Formative assessment)"
+  ],
+  "options_en": [
+   "Summative assessment",
+   "Placement assessment",
+   "Only the final examination",
+   "Formative assessment"
+  ],
+  "answer": 3,
+  "exp_hi": "शिक्षण के दौरान सीखने को सुधारने के लिए किया गया आकलन रचनात्मक (formative) आकलन कहलाता है।",
+  "source": "Authored — CTET Paper 1 PYQ-pattern (syllabus-based)",
+  "mock_q": 6
+ },
+ {
+  "n": 407,
+  "subject": "Child Development",
+  "q_hi": "कक्षा की एक प्रतिभाशाली (gifted) बच्ची पाठ बहुत जल्दी पूरा करके ऊब जाती है। उसके लिए सबसे उपयुक्त उपाय कौन-सा है?",
+  "q_en": "A gifted girl in the class finishes the lesson very quickly and gets bored. What is the most suitable measure for her?",
+  "options": [
+   "उसे आसान प्रश्न बार-बार दोहराने को देना (Make her repeat easy questions again and again)",
+   "उसे समृद्ध और चुनौतीपूर्ण अतिरिक्त गतिविधियाँ व परियोजनाएँ देना (Give her enriched and challenging extra activities and projects)",
+   "उसे कक्षा में खाली बैठने देना (Let her sit idle in the class)",
+   "उसकी ओर बिल्कुल ध्यान न देना (Ignore her completely)"
+  ],
+  "options_en": [
+   "Make her repeat easy questions again and again",
+   "Give her enriched and challenging extra activities and projects",
+   "Let her sit idle in the class",
+   "Ignore her completely"
+  ],
+  "answer": 1,
+  "exp_hi": "प्रतिभाशाली बच्चों को संवर्धन (enrichment) — गहरी, चुनौतीपूर्ण गतिविधियाँ और परियोजनाएँ — देना चाहिए; दोहराव वाला आसान काम उन्हें ऊबाता है।",
+  "source": "Authored — CTET Paper 1 PYQ-pattern (syllabus-based)",
+  "mock_q": 7
+ },
+ {
+  "n": 408,
+  "subject": "Child Development",
+  "q_hi": "शिक्षा का अधिकार अधिनियम (RTE), 2009 के अनुसार निजी विद्यालयों में प्रवेश-स्तर की कक्षा में आर्थिक रूप से कमज़ोर वर्ग (EWS) के बच्चों के लिए कितने प्रतिशत स्थान आरक्षित रखे जाते हैं?",
+  "q_en": "According to the Right to Education (RTE) Act, 2009, what percentage of seats is reserved for children of the economically weaker section (EWS) in the entry-level class of private schools?",
+  "options": [
+   "10 प्रतिशत (10 percent)",
+   "15 प्रतिशत (15 percent)",
+   "25 प्रतिशत (25 percent)",
+   "50 प्रतिशत (50 percent)"
+  ],
+  "options_en": [
+   "10 percent",
+   "15 percent",
+   "25 percent",
+   "50 percent"
+  ],
+  "answer": 2,
+  "exp_hi": "RTE अधिनियम के अंतर्गत निजी विद्यालयों में प्रवेश-स्तर की कक्षा में EWS और वंचित वर्ग के बच्चों के लिए 25 प्रतिशत स्थान आरक्षित हैं।",
+  "source": "Authored — CTET Paper 1 PYQ-pattern (syllabus-based)",
+  "mock_q": 8
+ },
+ {
+  "n": 409,
+  "subject": "Child Development",
+  "q_hi": "निम्नलिखित में से कौन-सा बाह्य (extrinsic) अभिप्रेरणा का उदाहरण है?",
+  "q_en": "Which of the following is an example of extrinsic motivation?",
+  "options": [
+   "बच्चा जिज्ञासा के कारण प्रयोग करता है (The child experiments out of curiosity)",
+   "बच्चा कहानी पढ़ने में आनंद लेता है (The child enjoys reading a story)",
+   "बच्चा इनाम पाने के लिए होमवर्क पूरा करता है (The child completes homework to get a prize)",
+   "बच्चा स्वयं अपने लक्ष्य तय करता है (The child sets his own goals)"
+  ],
+  "options_en": [
+   "The child experiments out of curiosity",
+   "The child enjoys reading a story",
+   "The child completes homework to get a prize",
+   "The child sets his own goals"
+  ],
+  "answer": 2,
+  "exp_hi": "इनाम, प्रशंसा या सज़ा के भय जैसे बाहरी कारणों से किया गया कार्य बाह्य अभिप्रेरणा का उदाहरण है।",
+  "source": "Authored — CTET Paper 1 PYQ-pattern (syllabus-based)",
+  "mock_q": 9
+ },
+ {
+  "n": 410,
+  "subject": "Child Development",
+  "q_hi": "एक बच्चा अपने शिक्षक को दूसरों की मदद करते हुए देखकर स्वयं भी अपने साथियों की मदद करने लगता है। यह अधिगम किस सिद्धांत से संबंधित है?",
+  "q_en": "Seeing his teacher help others, a child himself starts helping his classmates. This learning is related to which theory?",
+  "options": [
+   "शास्त्रीय अनुबंधन (Classical conditioning)",
+   "प्रेक्षणात्मक अधिगम — मॉडलिंग (Observational learning — modelling)",
+   "प्रयास और त्रुटि (Trial and error)",
+   "अंतर्दृष्टि अधिगम (Insight learning)"
+  ],
+  "options_en": [
+   "Classical conditioning",
+   "Observational learning — modelling",
+   "Trial and error",
+   "Insight learning"
+  ],
+  "answer": 1,
+  "exp_hi": "बंडुरा के अनुसार बच्चे दूसरों (मॉडल) के व्यवहार को देखकर और उनका अनुकरण करके सीखते हैं — यही प्रेक्षणात्मक अधिगम है।",
+  "source": "Authored — CTET Paper 1 PYQ-pattern (syllabus-based)",
+  "mock_q": 10
+ },
+ {
+  "n": 411,
+  "subject": "Child Development",
+  "q_hi": "व्हीलचेयर का उपयोग करने वाले बच्चे के लिए विद्यालय में सबसे आवश्यक व्यवस्था कौन-सी है?",
+  "q_en": "What is the most essential arrangement in a school for a child who uses a wheelchair?",
+  "options": [
+   "उसे अलग कक्षा में बैठाना (Seat him in a separate classroom)",
+   "रैंप और बाधा-मुक्त (barrier-free) प्रवेश व्यवस्था (Ramp and barrier-free access)",
+   "उसे सभी खेलों से छूट दे देना (Exempt him from all games)",
+   "उसे केवल घर पर ही पढ़ाना (Teach him only at home)"
+  ],
+  "options_en": [
+   "Seat him in a separate classroom",
+   "Ramp and barrier-free access",
+   "Exempt him from all games",
+   "Teach him only at home"
+  ],
+  "answer": 1,
+  "exp_hi": "समावेशी विद्यालय में दिव्यांग बच्चों के लिए बाधा-मुक्त वातावरण — रैंप, सुगम प्रवेश और शौचालय — आवश्यक है, अलगाव नहीं।",
+  "source": "Authored — CTET Paper 1 PYQ-pattern (syllabus-based)",
+  "mock_q": 11
+ },
+ {
+  "n": 412,
+  "subject": "Child Development",
+  "q_hi": "निम्नलिखित में से कौन-सी कक्षा-प्रथा लैंगिक संवेदनशीलता (gender sensitivity) को बढ़ावा देती है?",
+  "q_en": "Which of the following classroom practices promotes gender sensitivity?",
+  "options": [
+   "सभी बच्चों को उनकी रुचि के अनुसार हर गतिविधि में भाग लेने का समान अवसर देना (Giving all children equal opportunity to take part in every activity according to their interest)",
+   "लड़कियों को केवल नृत्य और लड़कों को केवल खेल में भाग दिलाना (Letting only girls dance and only boys play sports)",
+   "लड़कियों से ही कक्षा की सजावट करवाना (Getting only girls to decorate the class)",
+   "हमेशा लड़कों को ही कक्षा का मॉनिटर बनाना (Always making only boys the class monitor)"
+  ],
+  "options_en": [
+   "Giving all children equal opportunity to take part in every activity according to their interest",
+   "Letting only girls dance and only boys play sports",
+   "Getting only girls to decorate the class",
+   "Always making only boys the class monitor"
+  ],
+  "answer": 0,
+  "exp_hi": "रुचि और क्षमता के आधार पर सभी बच्चों को समान अवसर देना लैंगिक रूढ़ियों को तोड़ता है और संवेदनशीलता बढ़ाता है।",
+  "source": "Authored — CTET Paper 1 PYQ-pattern (syllabus-based)",
+  "mock_q": 12
+ },
+ {
+  "n": 413,
+  "subject": "Child Development",
+  "q_hi": "शिशु पहले सिर पर नियंत्रण पाता है, फिर धड़ पर और अंत में पैरों पर। विकास का यह क्रम किस सिद्धांत को दर्शाता है?",
+  "q_en": "An infant first gains control over the head, then the trunk and finally the legs. Which principle of development does this sequence show?",
+  "options": [
+   "सामान्य से विशिष्ट की ओर विकास (Development from general to specific)",
+   "शीर्ष-पुच्छीय क्रम (Cephalo-caudal sequence)",
+   "निकट-दूर क्रम (Proximo-distal sequence)",
+   "विकास की एकरूपता (Uniformity of development)"
+  ],
+  "options_en": [
+   "Development from general to specific",
+   "Cephalo-caudal sequence",
+   "Proximo-distal sequence",
+   "Uniformity of development"
+  ],
+  "answer": 1,
+  "exp_hi": "विकास सिर से पैरों की ओर होता है — इसे शीर्ष-पुच्छीय (cephalo-caudal) क्रम कहते हैं।",
+  "source": "Authored — CTET Paper 1 PYQ-pattern (syllabus-based)",
+  "mock_q": 13
+ },
+ {
+  "n": 414,
+  "subject": "Child Development",
+  "q_hi": "एक शिक्षिका प्रत्येक बच्चे के चित्र, लेखन-नमूने और कार्य-पत्रक पूरे वर्ष एक फ़ाइल में क्रम से संकलित करती है, ताकि उसकी प्रगति देखी जा सके। यह आकलन-साधन क्या कहलाता है?",
+  "q_en": "A teacher collects each child's drawings, writing samples and worksheets in a file in order throughout the year, so that the child's progress can be seen. What is this assessment tool called?",
+  "options": [
+   "इकाई परीक्षा (Unit test)",
+   "मानकीकृत परीक्षण (Standardised test)",
+   "पोर्टफोलियो (Portfolio)",
+   "मौखिक परीक्षा (Oral test)"
+  ],
+  "options_en": [
+   "Unit test",
+   "Standardised test",
+   "Portfolio",
+   "Oral test"
+  ],
+  "answer": 2,
+  "exp_hi": "पोर्टफोलियो बच्चे के कार्यों का क्रमिक संग्रह होता है, जो समय के साथ हुई उसकी प्रगति को दर्शाता है।",
+  "source": "Authored — CTET Paper 1 PYQ-pattern (syllabus-based)",
+  "mock_q": 14
+ },
+ {
+  "n": 415,
+  "subject": "Maths",
+  "q_hi": "संख्या 8,362 में अंक 3 का अंकित मान (face value) क्या है?",
+  "q_en": "What is the face value of the digit 3 in the number 8,362?",
+  "options": [
+   "300",
+   "30",
+   "3",
+   "3,000"
+  ],
+  "options_en": [
+   "300",
+   "30",
+   "3",
+   "3,000"
+  ],
+  "answer": 2,
+  "exp_hi": "अंकित मान अंक का अपना मान होता है, वह स्थान से नहीं बदलता — 3 का अंकित मान 3 है (इस स्थान पर इसका स्थानीय मान 300 है)।",
+  "source": "Authored — CTET Paper 1 PYQ-pattern (syllabus-based)",
+  "mock_q": 15
+ },
+ {
+  "n": 416,
+  "subject": "Maths",
+  "q_hi": "5/6 − 1/3 का मान क्या है?",
+  "q_en": "What is the value of 5/6 − 1/3?",
+  "options": [
+   "4/3",
+   "1/2",
+   "2/3",
+   "1/6"
+  ],
+  "options_en": [
+   "4/3",
+   "1/2",
+   "2/3",
+   "1/6"
+  ],
+  "answer": 1,
+  "exp_hi": "1/3 = 2/6, इसलिए 5/6 − 2/6 = 3/6 = 1/2।",
+  "source": "Authored — CTET Paper 1 PYQ-pattern (syllabus-based)",
+  "mock_q": 16
+ },
+ {
+  "n": 417,
+  "subject": "Maths",
+  "q_hi": "एक बस में 42 यात्री बैठ सकते हैं। ऐसी ही 15 बसों में कुल कितने यात्री बैठ सकते हैं?",
+  "q_en": "42 passengers can sit in one bus. How many passengers can sit in 15 such buses in all?",
+  "options": [
+   "570",
+   "420",
+   "600",
+   "630"
+  ],
+  "options_en": [
+   "570",
+   "420",
+   "600",
+   "630"
+  ],
+  "answer": 3,
+  "exp_hi": "कुल यात्री = 42 × 15 = 630।",
+  "source": "Authored — CTET Paper 1 PYQ-pattern (syllabus-based)",
+  "mock_q": 17
+ },
+ {
+  "n": 418,
+  "subject": "Maths",
+  "q_hi": "चार बच्चों की आयु क्रमशः 8 वर्ष, 10 वर्ष, 12 वर्ष और 10 वर्ष है। उनकी औसत आयु कितनी है?",
+  "q_en": "The ages of four children are 8 years, 10 years, 12 years and 10 years respectively. What is their average age?",
+  "options": [
+   "10 वर्ष (10 years)",
+   "9 वर्ष (9 years)",
+   "11 वर्ष (11 years)",
+   "12 वर्ष (12 years)"
+  ],
+  "options_en": [
+   "10 years",
+   "9 years",
+   "11 years",
+   "12 years"
+  ],
+  "answer": 0,
+  "exp_hi": "औसत आयु = (8 + 10 + 12 + 10) ÷ 4 = 40 ÷ 4 = 10 वर्ष।",
+  "source": "Authored — CTET Paper 1 PYQ-pattern (syllabus-based)",
+  "mock_q": 18
+ },
+ {
+  "n": 419,
+  "subject": "Maths",
+  "q_hi": "4 किलोग्राम 250 ग्राम को केवल ग्राम में लिखने पर कितना होगा?",
+  "q_en": "How much is 4 kilograms 250 grams written in grams only?",
+  "options": [
+   "425 ग्राम (425 grams)",
+   "4,250 ग्राम (4,250 grams)",
+   "42,500 ग्राम (42,500 grams)",
+   "625 ग्राम (625 grams)"
+  ],
+  "options_en": [
+   "425 grams",
+   "4,250 grams",
+   "42,500 grams",
+   "625 grams"
+  ],
+  "answer": 1,
+  "exp_hi": "1 किलोग्राम = 1,000 ग्राम, इसलिए 4 किग्रा 250 ग्राम = 4,000 + 250 = 4,250 ग्राम।",
+  "source": "Authored — CTET Paper 1 PYQ-pattern (syllabus-based)",
+  "mock_q": 19
+ },
+ {
+  "n": 420,
+  "subject": "Maths",
+  "q_hi": "एक रेलगाड़ी प्रातः 7:20 पर चलती है और उसकी यात्रा में 2 घंटे 40 मिनट लगते हैं। रेलगाड़ी गंतव्य पर कितने बजे पहुँचेगी?",
+  "q_en": "A train starts at 7:20 in the morning and its journey takes 2 hours 40 minutes. At what time will the train reach its destination?",
+  "options": [
+   "9:40",
+   "9:00",
+   "10:20",
+   "10:00"
+  ],
+  "options_en": [
+   "9:40",
+   "9:00",
+   "10:20",
+   "10:00"
+  ],
+  "answer": 3,
+  "exp_hi": "7:20 + 2 घंटे = 9:20, और 9:20 + 40 मिनट = 10:00।",
+  "source": "Authored — CTET Paper 1 PYQ-pattern (syllabus-based)",
+  "mock_q": 20
+ },
+ {
+  "n": 421,
+  "subject": "Maths",
+  "q_hi": "यदि एक दर्जन (12) अंडों का मूल्य ₹72 है, तो एक अंडे का मूल्य कितना होगा?",
+  "q_en": "If the cost of one dozen (12) eggs is ₹72, what is the cost of one egg?",
+  "options": [
+   "₹6",
+   "₹5",
+   "₹8",
+   "₹12"
+  ],
+  "options_en": [
+   "₹6",
+   "₹5",
+   "₹8",
+   "₹12"
+  ],
+  "answer": 0,
+  "exp_hi": "एक अंडे का मूल्य = 72 ÷ 12 = ₹6।",
+  "source": "Authored — CTET Paper 1 PYQ-pattern (syllabus-based)",
+  "mock_q": 21
+ },
+ {
+  "n": 422,
+  "subject": "Maths",
+  "q_hi": "प्रतिरूप (pattern) देखिए: 5, 10, 20, 40, … अगली संख्या कौन-सी होगी?",
+  "q_en": "Look at the pattern: 5, 10, 20, 40, … What will be the next number?",
+  "options": [
+   "60",
+   "70",
+   "80",
+   "45"
+  ],
+  "options_en": [
+   "60",
+   "70",
+   "80",
+   "45"
+  ],
+  "answer": 2,
+  "exp_hi": "प्रत्येक संख्या पिछली संख्या की दोगुनी है, इसलिए अगली संख्या = 40 × 2 = 80।",
+  "source": "Authored — CTET Paper 1 PYQ-pattern (syllabus-based)",
+  "mock_q": 22
+ },
+ {
+  "n": 423,
+  "subject": "Maths",
+  "q_hi": "समकोण (90°) से छोटे कोण को क्या कहते हैं?",
+  "q_en": "What is an angle smaller than a right angle (90°) called?",
+  "options": [
+   "अधिककोण (Obtuse angle)",
+   "न्यूनकोण (Acute angle)",
+   "सरल कोण (Straight angle)",
+   "प्रतिवर्ती कोण (Reflex angle)"
+  ],
+  "options_en": [
+   "Obtuse angle",
+   "Acute angle",
+   "Straight angle",
+   "Reflex angle"
+  ],
+  "answer": 1,
+  "exp_hi": "90° से छोटा कोण न्यूनकोण और 90° से बड़ा (180° से छोटा) कोण अधिककोण कहलाता है।",
+  "source": "Authored — CTET Paper 1 PYQ-pattern (syllabus-based)",
+  "mock_q": 23
+ },
+ {
+  "n": 424,
+  "subject": "Maths",
+  "q_hi": "एक बेलन (cylinder) में समतल (चपटे) पृष्ठों की संख्या कितनी होती है?",
+  "q_en": "How many flat (plane) faces does a cylinder have?",
+  "options": [
+   "0",
+   "1",
+   "3",
+   "2"
+  ],
+  "options_en": [
+   "0",
+   "1",
+   "3",
+   "2"
+  ],
+  "answer": 3,
+  "exp_hi": "बेलन के ऊपर और नीचे दो समतल वृत्तीय पृष्ठ होते हैं; बीच का पृष्ठ वक्र (curved) होता है।",
+  "source": "Authored — CTET Paper 1 PYQ-pattern (syllabus-based)",
+  "mock_q": 24
+ },
+ {
+  "n": 425,
+  "subject": "Maths",
+  "q_hi": "निम्नलिखित में से कौन-सी संख्या अभाज्य (prime) संख्या है?",
+  "q_en": "Which of the following numbers is a prime number?",
+  "options": [
+   "29",
+   "21",
+   "27",
+   "33"
+  ],
+  "options_en": [
+   "29",
+   "21",
+   "27",
+   "33"
+  ],
+  "answer": 0,
+  "exp_hi": "29 केवल 1 और स्वयं से विभाजित होता है, इसलिए अभाज्य है; 21, 27 और 33 — तीनों 3 से विभाज्य हैं।",
+  "source": "Authored — CTET Paper 1 PYQ-pattern (syllabus-based)",
+  "mock_q": 25
+ },
+ {
+  "n": 426,
+  "subject": "Maths",
+  "q_hi": "4 और 6 का लघुत्तम समापवर्त्य (LCM) क्या है?",
+  "q_en": "What is the LCM of 4 and 6?",
+  "options": [
+   "24",
+   "6",
+   "12",
+   "2"
+  ],
+  "options_en": [
+   "24",
+   "6",
+   "12",
+   "2"
+  ],
+  "answer": 2,
+  "exp_hi": "4 के गुणज — 4, 8, 12… और 6 के गुणज — 6, 12…; दोनों का सबसे छोटा समान गुणज 12 है।",
+  "source": "Authored — CTET Paper 1 PYQ-pattern (syllabus-based)",
+  "mock_q": 26
+ },
+ {
+  "n": 427,
+  "subject": "Maths",
+  "q_hi": "एक वर्ग की एक भुजा 9 सेमी है। उसका परिमाप कितना होगा?",
+  "q_en": "One side of a square is 9 cm. What will be its perimeter?",
+  "options": [
+   "81 सेमी (81 cm)",
+   "36 सेमी (36 cm)",
+   "18 सेमी (18 cm)",
+   "27 सेमी (27 cm)"
+  ],
+  "options_en": [
+   "81 cm",
+   "36 cm",
+   "18 cm",
+   "27 cm"
+  ],
+  "answer": 1,
+  "exp_hi": "वर्ग का परिमाप = 4 × भुजा = 4 × 9 = 36 सेमी। (81 वर्ग सेमी इसका क्षेत्रफल होगा।)",
+  "source": "Authored — CTET Paper 1 PYQ-pattern (syllabus-based)",
+  "mock_q": 27
+ },
+ {
+  "n": 428,
+  "subject": "Maths",
+  "q_hi": "एक बच्चा 402 − 138 का उत्तर 336 लिखता है — वह हर स्तंभ में छोटी संख्या को बड़ी संख्या से घटा देता है (2 में से 8 की जगह 8 में से 2)। इस त्रुटि का मुख्य कारण क्या है?",
+  "q_en": "A child writes the answer of 402 − 138 as 336 — in every column he subtracts the smaller digit from the bigger one (8 minus 2 instead of 2 minus 8). What is the main cause of this error?",
+  "options": [
+   "बच्चा लापरवाह है (The child is careless)",
+   "बच्चे को घटाना बिल्कुल आता ही नहीं (The child does not know subtraction at all)",
+   "बच्चा जानबूझकर गलती करता है (The child makes the mistake deliberately)",
+   "बच्चे को उधार लेने (पुनर्समूहीकरण) की अवधारणा स्पष्ट नहीं है (The child is not clear about the concept of borrowing/regrouping)"
+  ],
+  "options_en": [
+   "The child is careless",
+   "The child does not know subtraction at all",
+   "The child makes the mistake deliberately",
+   "The child is not clear about the concept of borrowing/regrouping"
+  ],
+  "answer": 3,
+  "exp_hi": "इकाई के स्थान पर 2 में से 8 नहीं घट सकता, इसलिए दहाई से उधार लेना पड़ता है। बच्चे ने उधार लिए बिना छोटी संख्या को बड़ी से घटा दिया — यह पुनर्समूहीकरण की समझ की कमी है।",
+  "source": "Authored — CTET Paper 1 PYQ-pattern (syllabus-based)",
+  "mock_q": 28
+ },
+ {
+  "n": 429,
+  "subject": "Maths",
+  "q_hi": "वैन हीले (Van Hiele) के स्तरों के अनुसार, जब बच्चा आकृतियों के गुण बताने लगता है — जैसे 'वर्ग की चारों भुजाएँ बराबर होती हैं और चारों कोण समकोण होते हैं' — तो वह ज्यामितीय चिंतन के किस स्तर पर है?",
+  "q_en": "According to Van Hiele's levels, when a child starts telling the properties of shapes — such as 'all four sides of a square are equal and all four angles are right angles' — at which level of geometric thinking is he?",
+  "options": [
+   "स्तर 1 — विश्लेषण (Level 1 — Analysis)",
+   "स्तर 0 — दृश्यकरण (Level 0 — Visualisation)",
+   "स्तर 3 — निगमन (Level 3 — Deduction)",
+   "स्तर 4 — दृढ़ता (Level 4 — Rigor)"
+  ],
+  "options_en": [
+   "Level 1 — Analysis",
+   "Level 0 — Visualisation",
+   "Level 3 — Deduction",
+   "Level 4 — Rigor"
+  ],
+  "answer": 0,
+  "exp_hi": "स्तर 0 पर बच्चा आकृति को केवल देखकर पहचानता है; आकृति के गुणों का विश्लेषण करना स्तर 1 (विश्लेषण) की विशेषता है।",
+  "source": "Authored — CTET Paper 1 PYQ-pattern (syllabus-based)",
+  "mock_q": 29
+ },
+ {
+  "n": 430,
+  "subject": "EVS",
+  "q_hi": "एक बच्चे के मसूड़ों से खून आता है और उसके घाव देर से भरते हैं। डॉक्टर उसे आँवला, नींबू और संतरा खाने की सलाह देते हैं। इन फलों से मुख्यतः कौन-सा विटामिन मिलता है?",
+  "q_en": "A child's gums bleed and his wounds heal slowly. The doctor advises him to eat amla, lemon and orange. Which vitamin is mainly obtained from these fruits?",
+  "options": [
+   "विटामिन A (Vitamin A)",
+   "विटामिन D (Vitamin D)",
+   "विटामिन B (Vitamin B)",
+   "विटामिन C (Vitamin C)"
+  ],
+  "options_en": [
+   "Vitamin A",
+   "Vitamin D",
+   "Vitamin B",
+   "Vitamin C"
+  ],
+  "answer": 3,
+  "exp_hi": "विटामिन C की कमी से स्कर्वी रोग होता है, जिसमें मसूड़ों से खून आता है; आँवला, नींबू, संतरा जैसे खट्टे फल इसके अच्छे स्रोत हैं।",
+  "source": "Authored — CTET Paper 1 PYQ-pattern (syllabus-based)",
+  "mock_q": 30
+ },
+ {
+  "n": 431,
+  "subject": "EVS",
+  "q_hi": "धूप में रखा तालाब का पानी धीरे-धीरे कम हो जाता है, क्योंकि सूर्य की गर्मी से पानी भाप बनकर उड़ जाता है। यह प्रक्रिया क्या कहलाती है?",
+  "q_en": "The water of a pond kept in sunlight slowly decreases because the sun's heat turns the water into vapour. What is this process called?",
+  "options": [
+   "वाष्पीकरण (Evaporation)",
+   "संघनन (Condensation)",
+   "वर्षण (Precipitation)",
+   "निस्तारण (Filtration)"
+  ],
+  "options_en": [
+   "Evaporation",
+   "Condensation",
+   "Precipitation",
+   "Filtration"
+  ],
+  "answer": 0,
+  "exp_hi": "द्रव का गर्म होकर भाप में बदलना वाष्पीकरण कहलाता है; भाप का ठंडा होकर पुनः पानी बनना संघनन है।",
+  "source": "Authored — CTET Paper 1 PYQ-pattern (syllabus-based)",
+  "mock_q": 31
+ },
+ {
+  "n": 432,
+  "subject": "EVS",
+  "q_hi": "असम जैसे अधिक बाढ़ आने वाले क्षेत्रों में घर अक्सर बाँस के ऊँचे खंभों पर बनाए जाते हैं, ताकि —",
+  "q_en": "In flood-prone regions like Assam, houses are often built on tall bamboo stilts, so that —",
+  "options": [
+   "घर देखने में सुंदर लगे (The house looks beautiful)",
+   "बाढ़ का पानी घर के नीचे से बह जाए और घर सुरक्षित रहे (Flood water flows below the house and the house stays safe)",
+   "घर बनाने में खर्च कम आए (The cost of building is less)",
+   "घर के अंदर ठंडक बनी रहे (The house stays cool inside)"
+  ],
+  "options_en": [
+   "The house looks beautiful",
+   "Flood water flows below the house and the house stays safe",
+   "The cost of building is less",
+   "The house stays cool inside"
+  ],
+  "answer": 1,
+  "exp_hi": "खंभों पर बने घर (मचान घर) बाढ़ के पानी के स्तर से ऊपर रहते हैं, इसलिए पानी घर के नीचे से बह जाता है और घर सुरक्षित रहता है।",
+  "source": "Authored — CTET Paper 1 PYQ-pattern (syllabus-based)",
+  "mock_q": 32
+ },
+ {
+  "n": 433,
+  "subject": "EVS",
+  "q_hi": "सार्वजनिक परिवहन (बस, मेट्रो आदि) के उपयोग का सबसे बड़ा पर्यावरणीय लाभ क्या है?",
+  "q_en": "What is the biggest environmental benefit of using public transport (bus, metro, etc.)?",
+  "options": [
+   "यात्रा तेज़ हो जाती है (Travel becomes faster)",
+   "किराया सस्ता होता है (The fare is cheaper)",
+   "सड़क पर वाहनों की भीड़ बढ़ती है (Traffic on roads increases)",
+   "प्रति व्यक्ति ईंधन की खपत और वायु प्रदूषण कम होता है (Per-person fuel consumption and air pollution decrease)"
+  ],
+  "options_en": [
+   "Travel becomes faster",
+   "The fare is cheaper",
+   "Traffic on roads increases",
+   "Per-person fuel consumption and air pollution decrease"
+  ],
+  "answer": 3,
+  "exp_hi": "एक बस कई कारों के यात्रियों को एक साथ ले जाती है, जिससे कुल ईंधन की खपत और वायु प्रदूषण दोनों कम होते हैं।",
+  "source": "Authored — CTET Paper 1 PYQ-pattern (syllabus-based)",
+  "mock_q": 33
+ },
+ {
+  "n": 434,
+  "subject": "EVS",
+  "q_hi": "बीज के अंकुरण के लिए निम्नलिखित में से कौन-सा आवश्यक नहीं है?",
+  "q_en": "Which of the following is NOT necessary for the germination of a seed?",
+  "options": [
+   "पानी (Water)",
+   "हवा (Air)",
+   "खाद (Fertiliser)",
+   "उपयुक्त तापमान (Suitable temperature)"
+  ],
+  "options_en": [
+   "Water",
+   "Air",
+   "Fertiliser",
+   "Suitable temperature"
+  ],
+  "answer": 2,
+  "exp_hi": "अंकुरण के लिए पानी, हवा और उपयुक्त तापमान आवश्यक हैं; खाद की आवश्यकता पौधे की बाद की वृद्धि के लिए होती है।",
+  "source": "Authored — CTET Paper 1 PYQ-pattern (syllabus-based)",
+  "mock_q": 34
+ },
+ {
+  "n": 435,
+  "subject": "EVS",
+  "q_hi": "रेशम प्राप्त किया जाता है —",
+  "q_en": "Silk is obtained from —",
+  "options": [
+   "रेशम के कीड़े से, जो शहतूत के पत्ते खाता है (The silkworm, which eats mulberry leaves)",
+   "मधुमक्खी से (The honeybee)",
+   "रेशम के पौधे से (The silk plant)",
+   "भेड़ के बालों से (The wool of sheep)"
+  ],
+  "options_en": [
+   "The silkworm, which eats mulberry leaves",
+   "The honeybee",
+   "The silk plant",
+   "The wool of sheep"
+  ],
+  "answer": 0,
+  "exp_hi": "रेशम का कीड़ा शहतूत के पत्ते खाकर अपने चारों ओर कोया (cocoon) बनाता है; उसी कोये से रेशम का धागा मिलता है।",
+  "source": "Authored — CTET Paper 1 PYQ-pattern (syllabus-based)",
+  "mock_q": 35
+ },
+ {
+  "n": 436,
+  "subject": "EVS",
+  "q_hi": "प्लास्टिक पर्यावरण के लिए हानिकारक क्यों है?",
+  "q_en": "Why is plastic harmful for the environment?",
+  "options": [
+   "यह बहुत महँगा होता है (It is very costly)",
+   "यह बहुत जल्दी टूट जाता है (It breaks very quickly)",
+   "यह रंग-बिरंगा होता है (It is colourful)",
+   "यह मिट्टी में गलता-सड़ता नहीं है, अर्थात अविघटनीय है (It does not decompose in the soil, i.e. it is non-biodegradable)"
+  ],
+  "options_en": [
+   "It is very costly",
+   "It breaks very quickly",
+   "It is colourful",
+   "It does not decompose in the soil, i.e. it is non-biodegradable"
+  ],
+  "answer": 3,
+  "exp_hi": "प्लास्टिक अविघटनीय (non-biodegradable) है — यह वर्षों तक मिट्टी और जल में पड़ा रहकर प्रदूषण फैलाता है।",
+  "source": "Authored — CTET Paper 1 PYQ-pattern (syllabus-based)",
+  "mock_q": 36
+ },
+ {
+  "n": 437,
+  "subject": "EVS",
+  "q_hi": "दूध से दही जमने की प्रक्रिया मुख्यतः किसकी क्रिया से होती है?",
+  "q_en": "The setting of curd from milk mainly takes place due to the action of what?",
+  "options": [
+   "वायरस (Virus)",
+   "जीवाणु / बैक्टीरिया (Bacteria)",
+   "कीड़े-मकोड़े (Insects)",
+   "धूप (Sunlight)"
+  ],
+  "options_en": [
+   "Virus",
+   "Bacteria",
+   "Insects",
+   "Sunlight"
+  ],
+  "answer": 1,
+  "exp_hi": "लैक्टोबैसिलस नामक जीवाणु दूध की शर्करा को लैक्टिक अम्ल में बदल देते हैं, जिससे दूध जमकर दही बन जाता है।",
+  "source": "Authored — CTET Paper 1 PYQ-pattern (syllabus-based)",
+  "mock_q": 37
+ },
+ {
+  "n": 438,
+  "subject": "EVS",
+  "q_hi": "EVS की शिक्षिका बच्चों को विद्यालय-परिसर के पेड़ों की सूची बनाने और उनके पत्तों के आकार नोट करने का कार्य देती है। इससे बच्चों में मुख्यतः कौन-सा कौशल विकसित होता है?",
+  "q_en": "An EVS teacher asks children to make a list of the trees in the school campus and note the shapes of their leaves. Which skill does this mainly develop in children?",
+  "options": [
+   "स्मरण कौशल (Memorisation skill)",
+   "लेखन कौशल (Writing skill)",
+   "अवलोकन कौशल (Observation skill)",
+   "गणना कौशल (Calculation skill)"
+  ],
+  "options_en": [
+   "Memorisation skill",
+   "Writing skill",
+   "Observation skill",
+   "Calculation skill"
+  ],
+  "answer": 2,
+  "exp_hi": "आस-पास की चीज़ों को ध्यान से देखकर जानकारी दर्ज करना अवलोकन कौशल है, जो पर्यावरण अध्ययन का आधार है।",
+  "source": "Authored — CTET Paper 1 PYQ-pattern (syllabus-based)",
+  "mock_q": 38
+ },
+ {
+  "n": 439,
+  "subject": "EVS",
+  "q_hi": "निम्नलिखित में से कौन-सा संयुक्त परिवार का उदाहरण है?",
+  "q_en": "Which of the following is an example of a joint family?",
+  "options": [
+   "केवल पति-पत्नी रहते हों (Only husband and wife live together)",
+   "माता-पिता और उनके दो बच्चे रहते हों (Parents live with their two children)",
+   "एक युवक अकेला रहता हो (A young man lives alone)",
+   "दादा-दादी, माता-पिता, चाचा-चाची और बच्चे एक ही घर में साथ रहते हों (Grandparents, parents, uncles-aunts and children live together in one house)"
+  ],
+  "options_en": [
+   "Only husband and wife live together",
+   "Parents live with their two children",
+   "A young man lives alone",
+   "Grandparents, parents, uncles-aunts and children live together in one house"
+  ],
+  "answer": 3,
+  "exp_hi": "जिस परिवार में कई पीढ़ियाँ और रिश्तेदार एक साथ एक ही घर में रहते हैं, वह संयुक्त परिवार कहलाता है।",
+  "source": "Authored — CTET Paper 1 PYQ-pattern (syllabus-based)",
+  "mock_q": 39
+ },
+ {
+  "n": 440,
+  "subject": "EVS",
+  "q_hi": "ऊँट को 'मरुस्थल का जहाज़' कहा जाता है, क्योंकि —",
+  "q_en": "The camel is called the 'ship of the desert' because —",
+  "options": [
+   "उसके गद्दीदार चौड़े पैर रेत में नहीं धँसते और वह लंबे समय तक बिना पानी के रह सकता है (Its padded wide feet do not sink in the sand and it can live for a long time without water)",
+   "वह बहुत तेज़ दौड़ता है (It runs very fast)",
+   "वह रात में भी देख सकता है (It can see even at night)",
+   "वह बहुत ऊँची आवाज़ करता है (It makes a very loud sound)"
+  ],
+  "options_en": [
+   "Its padded wide feet do not sink in the sand and it can live for a long time without water",
+   "It runs very fast",
+   "It can see even at night",
+   "It makes a very loud sound"
+  ],
+  "answer": 0,
+  "exp_hi": "ऊँट के गद्दीदार चौड़े पैर, कूबड़ में संचित वसा और कम पानी की आवश्यकता जैसे लक्षण उसे मरुस्थल के अनुकूल बनाते हैं।",
+  "source": "Authored — CTET Paper 1 PYQ-pattern (syllabus-based)",
+  "mock_q": 40
+ },
+ {
+  "n": 441,
+  "subject": "EVS",
+  "q_hi": "बच्चों की वृद्धि और शरीर-निर्माण के लिए सबसे आवश्यक पोषक तत्व कौन-सा है, जो दालों, दूध और अंडे में भरपूर पाया जाता है?",
+  "q_en": "Which nutrient is most essential for children's growth and body-building, and is found abundantly in pulses, milk and eggs?",
+  "options": [
+   "कार्बोहाइड्रेट (Carbohydrate)",
+   "प्रोटीन (Protein)",
+   "वसा (Fat)",
+   "विटामिन (Vitamin)"
+  ],
+  "options_en": [
+   "Carbohydrate",
+   "Protein",
+   "Fat",
+   "Vitamin"
+  ],
+  "answer": 1,
+  "exp_hi": "प्रोटीन शरीर की वृद्धि और मरम्मत के लिए आवश्यक है; दालें, दूध, अंडा और सोयाबीन इसके अच्छे स्रोत हैं।",
+  "source": "Authored — CTET Paper 1 PYQ-pattern (syllabus-based)",
+  "mock_q": 41
+ },
+ {
+  "n": 442,
+  "subject": "EVS",
+  "q_hi": "डेंगू बुखार किसके काटने से फैलता है?",
+  "q_en": "Dengue fever is spread by the bite of which of the following?",
+  "options": [
+   "मादा एनोफ़िलीज़ मच्छर (Female Anopheles mosquito)",
+   "घरेलू मक्खी (Housefly)",
+   "तिलचट्टा (Cockroach)",
+   "मादा एडीज़ मच्छर (Female Aedes mosquito)"
+  ],
+  "options_en": [
+   "Female Anopheles mosquito",
+   "Housefly",
+   "Cockroach",
+   "Female Aedes mosquito"
+  ],
+  "answer": 3,
+  "exp_hi": "डेंगू मादा एडीज़ मच्छर के काटने से फैलता है, जो साफ़ ठहरे हुए पानी में पनपता है और दिन में काटता है; मलेरिया एनोफ़िलीज़ मच्छर से होता है।",
+  "source": "Authored — CTET Paper 1 PYQ-pattern (syllabus-based)",
+  "mock_q": 42
+ },
+ {
+  "n": 443,
+  "subject": "EVS",
+  "q_hi": "पहाड़ी और अधिक वर्षा वाले क्षेत्रों में घरों की छतें ढलानदार (तिरछी) क्यों बनाई जाती हैं?",
+  "q_en": "Why are the roofs of houses made sloping in hilly and heavy-rainfall regions?",
+  "options": [
+   "घर सुंदर दिखने के लिए (To make the house look beautiful)",
+   "पक्षियों के बैठने के लिए (For birds to sit on)",
+   "वर्षा का पानी और बर्फ़ छत पर न ठहरे, आसानी से बह जाए (Rainwater and snow do not stay on the roof and flow off easily)",
+   "घर ऊँचा दिखने के लिए (To make the house look taller)"
+  ],
+  "options_en": [
+   "To make the house look beautiful",
+   "For birds to sit on",
+   "Rainwater and snow do not stay on the roof and flow off easily",
+   "To make the house look taller"
+  ],
+  "answer": 2,
+  "exp_hi": "ढलानदार छत पर वर्षा का पानी या बर्फ़ ठहरता नहीं है — वह नीचे बह जाता है, जिससे छत और दीवारें सुरक्षित रहती हैं।",
+  "source": "Authored — CTET Paper 1 PYQ-pattern (syllabus-based)",
+  "mock_q": 43
+ },
+ {
+  "n": 444,
+  "subject": "EVS",
+  "q_hi": "मधुमक्खियाँ और तितलियाँ फूलों पर बैठकर पौधों की किस प्रक्रिया में मदद करती हैं?",
+  "q_en": "By sitting on flowers, honeybees and butterflies help plants in which process?",
+  "options": [
+   "परागण (Pollination)",
+   "अंकुरण (Germination)",
+   "वाष्पीकरण (Evaporation)",
+   "प्रकाश-संश्लेषण (Photosynthesis)"
+  ],
+  "options_en": [
+   "Pollination",
+   "Germination",
+   "Evaporation",
+   "Photosynthesis"
+  ],
+  "answer": 0,
+  "exp_hi": "कीट एक फूल से दूसरे फूल तक परागकण पहुँचाते हैं — यही परागण है, जिससे पौधों में फल और बीज बनते हैं।",
+  "source": "Authored — CTET Paper 1 PYQ-pattern (syllabus-based)",
+  "mock_q": 44
+ },
+ {
+  "n": 445,
+  "subject": "Hindi",
+  "q_hi": "'आँखों का तारा' मुहावरे का सही अर्थ क्या है?",
+  "q_en": "",
+  "options": [
+   "आँख में दर्द होना",
+   "बहुत प्यारा होना",
+   "तारे गिनना",
+   "नींद आना"
+  ],
+  "options_en": [],
+  "answer": 1,
+  "exp_hi": "'आँखों का तारा' मुहावरे का अर्थ है — अत्यंत प्रिय व्यक्ति या वस्तु।",
+  "source": "Authored — CTET Paper 1 PYQ-pattern (syllabus-based)",
+  "mock_q": 45
+ },
+ {
+  "n": 446,
+  "subject": "Hindi",
+  "q_hi": "'कमल' शब्द का पर्यायवाची शब्द कौन-सा है?",
+  "q_en": "",
+  "options": [
+   "चंद्रमा",
+   "सूरज",
+   "तारा",
+   "पंकज"
+  ],
+  "options_en": [],
+  "answer": 3,
+  "exp_hi": "कमल के पर्यायवाची शब्द हैं — पंकज, सरोज, नीरज, जलज, अरविंद आदि।",
+  "source": "Authored — CTET Paper 1 PYQ-pattern (syllabus-based)",
+  "mock_q": 46
+ },
+ {
+  "n": 447,
+  "subject": "Hindi",
+  "q_hi": "'प्रकाश' शब्द का सही विलोम शब्द कौन-सा है?",
+  "q_en": "",
+  "options": [
+   "अंधकार",
+   "उजाला",
+   "रोशनी",
+   "चमक"
+  ],
+  "options_en": [],
+  "answer": 0,
+  "exp_hi": "प्रकाश का विलोम शब्द अंधकार है; उजाला और रोशनी प्रकाश के पर्यायवाची हैं।",
+  "source": "Authored — CTET Paper 1 PYQ-pattern (syllabus-based)",
+  "mock_q": 47
+ },
+ {
+  "n": 448,
+  "subject": "Hindi",
+  "q_hi": "'सदैव' शब्द में कौन-सी संधि है?",
+  "q_en": "",
+  "options": [
+   "दीर्घ संधि",
+   "गुण संधि",
+   "वृद्धि संधि",
+   "यण संधि"
+  ],
+  "options_en": [],
+  "answer": 2,
+  "exp_hi": "सदैव = सदा + एव। यहाँ 'आ + ए = ऐ' हुआ है, जो वृद्धि संधि का नियम है।",
+  "source": "Authored — CTET Paper 1 PYQ-pattern (syllabus-based)",
+  "mock_q": 48
+ },
+ {
+  "n": 449,
+  "subject": "Hindi",
+  "q_hi": "'चौराहा' शब्द में कौन-सा समास है?",
+  "q_en": "",
+  "options": [
+   "तत्पुरुष समास",
+   "कर्मधारय समास",
+   "द्वंद्व समास",
+   "द्विगु समास"
+  ],
+  "options_en": [],
+  "answer": 3,
+  "exp_hi": "चौराहा = चार राहों का समाहार। जिसमें पहला पद संख्यावाचक हो और समूह का बोध हो, वह द्विगु समास कहलाता है।",
+  "source": "Authored — CTET Paper 1 PYQ-pattern (syllabus-based)",
+  "mock_q": 49
+ },
+ {
+  "n": 450,
+  "subject": "Hindi",
+  "q_hi": "भाषा सीखने का स्वाभाविक क्रम कौन-सा है?",
+  "q_en": "",
+  "options": [
+   "पढ़ना → लिखना → सुनना → बोलना",
+   "सुनना → बोलना → पढ़ना → लिखना",
+   "लिखना → पढ़ना → बोलना → सुनना",
+   "बोलना → सुनना → लिखना → पढ़ना"
+  ],
+  "options_en": [],
+  "answer": 1,
+  "exp_hi": "बच्चा पहले सुनता है, फिर बोलता है; पढ़ना और लिखना बाद में सीखता है — भाषा कौशलों का यही स्वाभाविक क्रम (सुनना, बोलना, पढ़ना, लिखना) है।",
+  "source": "Authored — CTET Paper 1 PYQ-pattern (syllabus-based)",
+  "mock_q": 50
+ }
+]

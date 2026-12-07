@@ -1,0 +1,1052 @@
+[
+ {
+  "n": 636,
+  "subject": "Child Development",
+  "q_hi": "किशोरावस्था को 'तनाव और तूफ़ान' (storm and stress) की अवस्था किस मनोवैज्ञानिक ने कहा है?",
+  "q_en": "Which psychologist called adolescence a period of 'storm and stress'?",
+  "options": [
+   "जी. स्टेनली हॉल (G. Stanley Hall)",
+   "एरिक एरिक्सन (Erik Erikson)",
+   "जीन पियाजे (Jean Piaget)",
+   "लॉरेंस कोहलबर्ग (Lawrence Kohlberg)"
+  ],
+  "options_en": [
+   "G. Stanley Hall",
+   "Erik Erikson",
+   "Jean Piaget",
+   "Lawrence Kohlberg"
+  ],
+  "answer": 0,
+  "exp_hi": "जी. स्टेनली हॉल ने किशोरावस्था को तनाव, तूफ़ान और भावनात्मक उतार-चढ़ाव की अवस्था बताया है; इस अवस्था में शारीरिक, मानसिक और सामाजिक परिवर्तन तीव्र गति से होते हैं।",
+  "source": "Syllabus-based (Juno)",
+  "mock_q": 1
+ },
+ {
+  "n": 637,
+  "subject": "Child Development",
+  "q_hi": "पियाजे की औपचारिक संक्रियात्मक अवस्था (formal operational stage) की मुख्य विशेषता क्या है?",
+  "q_en": "What is the main characteristic of Piaget's formal operational stage?",
+  "options": [
+   "अहंकेन्द्रित चिंतन (Egocentric thinking)",
+   "संरक्षण की समझ का अभाव (Lack of understanding of conservation)",
+   "वस्तुओं को छूकर ही समझना (Learning only by touching objects)",
+   "अमूर्त और परिकल्पनात्मक चिंतन की क्षमता (Ability for abstract and hypothetical thinking)"
+  ],
+  "options_en": [
+   "Egocentric thinking",
+   "Lack of understanding of conservation",
+   "Learning only by touching objects",
+   "Ability for abstract and hypothetical thinking"
+  ],
+  "answer": 3,
+  "exp_hi": "लगभग 11–12 वर्ष के बाद की औपचारिक संक्रियात्मक अवस्था में बच्चा अमूर्त अवधारणाओं, तर्क और परिकल्पनाओं (hypotheses) पर चिंतन करने लगता है; यह पियाजे की अंतिम अवस्था है।",
+  "source": "Syllabus-based (Juno)",
+  "mock_q": 2
+ },
+ {
+  "n": 638,
+  "subject": "Child Development",
+  "q_hi": "वाइगोत्स्की के 'समीपस्थ विकास क्षेत्र' (Zone of Proximal Development — ZPD) से क्या तात्पर्य है?",
+  "q_en": "What does Vygotsky's 'Zone of Proximal Development' (ZPD) mean?",
+  "options": [
+   "वह कार्य जो बच्चा बिल्कुल नहीं कर सकता (Tasks the child cannot do at all)",
+   "वह कार्य जो बच्चा स्वतंत्र रूप से कर सकता है (Tasks the child can do independently)",
+   "स्वतंत्र रूप से किए जा सकने वाले कार्य और सहायता से किए जा सकने वाले कार्य के बीच का अंतर (The gap between what a child can do independently and what he can do with help)",
+   "बच्चे की केवल शारीरिक वृद्धि का क्षेत्र (Only the area of the child's physical growth)"
+  ],
+  "options_en": [
+   "Tasks the child cannot do at all",
+   "Tasks the child can do independently",
+   "The gap between what a child can do independently and what he can do with help",
+   "Only the area of the child's physical growth"
+  ],
+  "answer": 2,
+  "exp_hi": "ZPD वह अंतर है जो बच्चे के वास्तविक विकास स्तर (बिना सहायता के कार्य) और संभाव्य विकास स्तर (वयस्क या सक्षम साथी की सहायता से कार्य) के बीच होता है; शिक्षण इसी क्षेत्र को लक्ष्य करके होना चाहिए।",
+  "source": "Syllabus-based (Juno)",
+  "mock_q": 3
+ },
+ {
+  "n": 639,
+  "subject": "Child Development",
+  "q_hi": "अधिगम में 'स्कैफोल्डिंग' (scaffolding) का सही अर्थ क्या है?",
+  "q_en": "What is the correct meaning of 'scaffolding' in learning?",
+  "options": [
+   "विद्यार्थी को अस्थायी सहायता देना और उसकी क्षमता बढ़ने पर सहायता धीरे-धीरे हटा लेना (Giving temporary support to the learner and gradually withdrawing it as competence grows)",
+   "विद्यार्थी को दंड देकर कार्य करवाना (Making the student work through punishment)",
+   "विद्यार्थी का कार्य स्वयं पूरा कर देना (Completing the student's work oneself)",
+   "विद्यार्थी को बिना सहायता के छोड़ देना (Leaving the student without any help)"
+  ],
+  "options_en": [
+   "Giving temporary support to the learner and gradually withdrawing it as competence grows",
+   "Making the student work through punishment",
+   "Completing the student's work oneself",
+   "Leaving the student without any help"
+  ],
+  "answer": 0,
+  "exp_hi": "स्कैफोल्डिंग में शिक्षक या सक्षम साथी शुरुआत में संरचित सहायता देता है और जैसे-जैसे विद्यार्थी कार्य में निपुण होता जाता है, सहायता क्रमशः घटा दी जाती है।",
+  "source": "Syllabus-based (Juno)",
+  "mock_q": 4
+ },
+ {
+  "n": 640,
+  "subject": "Child Development",
+  "q_hi": "वाइगोत्स्की के सिद्धांत में 'अधिक ज्ञानी अन्य' (More Knowledgeable Other — MKO) कौन हो सकता है?",
+  "q_en": "In Vygotsky's theory, who can be a 'More Knowledgeable Other' (MKO)?",
+  "options": [
+   "केवल विद्यालय का शिक्षक (Only the school teacher)",
+   "केवल माता-पिता (Only the parents)",
+   "कोई भी व्यक्ति — शिक्षक, माता-पिता या सक्षम साथी — जिसे उस कार्य का अधिक ज्ञान या कौशल हो (Any person — teacher, parent or a capable peer — who has more knowledge or skill in that task)",
+   "केवल पुस्तकें और कंप्यूटर (Only books and computers)"
+  ],
+  "options_en": [
+   "Only the school teacher",
+   "Only the parents",
+   "Any person — teacher, parent or a capable peer — who has more knowledge or skill in that task",
+   "Only books and computers"
+  ],
+  "answer": 2,
+  "exp_hi": "MKO वह कोई भी व्यक्ति होता है जिसके पास संबंधित कार्य का बच्चे की तुलना में अधिक ज्ञान या कौशल हो — यह शिक्षक, अभिभावक, बड़ा भाई-बहन या कक्षा का सक्षम साथी भी हो सकता है।",
+  "source": "Syllabus-based (Juno)",
+  "mock_q": 5
+ },
+ {
+  "n": 641,
+  "subject": "Child Development",
+  "q_hi": "एक बच्चा केवल इसलिए नियमों का पालन करता है ताकि उसे दंड न मिले। कोहलबर्ग के अनुसार यह नैतिक विकास के किस स्तर को दर्शाता है?",
+  "q_en": "A child follows rules only to avoid punishment. According to Kohlberg, which level of moral development does this show?",
+  "options": [
+   "पूर्व-परंपरागत स्तर (Pre-conventional level)",
+   "परंपरागत स्तर (Conventional level)",
+   "पश्च-परंपरागत स्तर (Post-conventional level)",
+   "सार्वभौमिक नैतिक स्तर (Universal ethical level)"
+  ],
+  "options_en": [
+   "Pre-conventional level",
+   "Conventional level",
+   "Post-conventional level",
+   "Universal ethical level"
+  ],
+  "answer": 0,
+  "exp_hi": "पूर्व-परंपरागत स्तर पर बच्चा कार्य के परिणामों — दंड से बचने और पुरस्कार पाने — के आधार पर सही-गलत का निर्णय करता है; यह कोहलबर्ग का प्रथम स्तर है।",
+  "source": "Syllabus-based (Juno)",
+  "mock_q": 6
+ },
+ {
+  "n": 642,
+  "subject": "Child Development",
+  "q_hi": "एक विद्यार्थी नृत्य और खेल में उत्कृष्ट है और अपने शरीर की गतियों पर उसका बहुत अच्छा नियंत्रण है। गार्डनर के अनुसार उसमें कौन-सी बुद्धि प्रबल है?",
+  "q_en": "A student excels in dance and sports and has very good control over his body movements. According to Gardner, which intelligence is strong in him?",
+  "options": [
+   "भाषिक बुद्धि (Linguistic intelligence)",
+   "तार्किक-गणितीय बुद्धि (Logical-mathematical intelligence)",
+   "शारीरिक-गतिज बुद्धि (Bodily-kinesthetic intelligence)",
+   "संगीतात्मक बुद्धि (Musical intelligence)"
+  ],
+  "options_en": [
+   "Linguistic intelligence",
+   "Logical-mathematical intelligence",
+   "Bodily-kinesthetic intelligence",
+   "Musical intelligence"
+  ],
+  "answer": 2,
+  "exp_hi": "गार्डनर के बहु-बुद्धि सिद्धांत में शारीरिक-गतिज बुद्धि शरीर की गतियों को नियंत्रित करके समस्याएँ सुलझाने या कार्य करने की क्षमता है — यह नर्तकों, खिलाड़ियों और शल्य-चिकित्सकों में प्रबल होती है।",
+  "source": "Syllabus-based (Juno)",
+  "mock_q": 7
+ },
+ {
+  "n": 643,
+  "subject": "Child Development",
+  "q_hi": "समावेशी शिक्षा (inclusive education) का मूल सिद्धांत क्या है?",
+  "q_en": "What is the basic principle of inclusive education?",
+  "options": [
+   "दिव्यांग बच्चों को अलग विशेष विद्यालयों में पढ़ाना (Teaching children with disabilities in separate special schools)",
+   "केवल प्रतिभाशाली बच्चों को शिक्षा देना (Educating only gifted children)",
+   "धीमी गति से सीखने वालों को कक्षा से बाहर रखना (Keeping slow learners out of the classroom)",
+   "सभी बच्चों — दिव्यांग बच्चों सहित — को सामान्य कक्षा में एक साथ शिक्षा देना (Educating all children, including children with disabilities, together in the regular classroom)"
+  ],
+  "options_en": [
+   "Teaching children with disabilities in separate special schools",
+   "Educating only gifted children",
+   "Keeping slow learners out of the classroom",
+   "Educating all children, including children with disabilities, together in the regular classroom"
+  ],
+  "answer": 3,
+  "exp_hi": "समावेशी शिक्षा में प्रत्येक बच्चा — चाहे उसकी क्षमता, पृष्ठभूमि या दिव्यांगता कुछ भी हो — सामान्य विद्यालय की सामान्य कक्षा में अपने साथियों के साथ सीखता है; विद्यालय बच्चे की आवश्यकताओं के अनुसार स्वयं को ढालता है।",
+  "source": "Syllabus-based (Juno)",
+  "mock_q": 8
+ },
+ {
+  "n": 644,
+  "subject": "Child Development",
+  "q_hi": "एक बच्चा बुद्धिमान है, परंतु पढ़ते समय अक्षरों को उल्टा-पुल्टा देखता है (जैसे 'ब' को 'द' पढ़ना) और शब्दों को पहचानने में कठिनाई अनुभव करता है। यह किस अधिगम अक्षमता के लक्षण हैं?",
+  "q_en": "A child is intelligent but while reading he reverses letters (reads 'ब' as 'द') and has difficulty recognising words. These are symptoms of which learning disability?",
+  "options": [
+   "डिस्कैलकुलिया (Dyscalculia)",
+   "डिस्ग्राफिया (Dysgraphia)",
+   "अफेज़िया (Aphasia)",
+   "डिस्लेक्सिया (Dyslexia)"
+  ],
+  "options_en": [
+   "Dyscalculia",
+   "Dysgraphia",
+   "Aphasia",
+   "Dyslexia"
+  ],
+  "answer": 3,
+  "exp_hi": "डिस्लेक्सिया पठन-संबंधी अधिगम अक्षमता है — इसमें बच्चे को अक्षरों और शब्दों को पहचानने, सही क्रम में पढ़ने और वर्तनी में कठिनाई होती है, जबकि उसकी सामान्य बुद्धि ठीक होती है।",
+  "source": "Syllabus-based (Juno)",
+  "mock_q": 9
+ },
+ {
+  "n": 645,
+  "subject": "Child Development",
+  "q_hi": "एक विद्यार्थी को संख्याओं को समझने, गिनती और सरल गणितीय गणनाओं (जोड़-घटाव) में लगातार कठिनाई होती है। यह किस अक्षमता को दर्शाता है?",
+  "q_en": "A student has persistent difficulty in understanding numbers, counting and simple mathematical calculations (addition-subtraction). Which disability does this indicate?",
+  "options": [
+   "डिस्लेक्सिया (Dyslexia)",
+   "डिस्कैलकुलिया (Dyscalculia)",
+   "डिस्ग्राफिया (Dysgraphia)",
+   "डिस्प्रैक्सिया (Dyspraxia)"
+  ],
+  "options_en": [
+   "Dyslexia",
+   "Dyscalculia",
+   "Dysgraphia",
+   "Dyspraxia"
+  ],
+  "answer": 1,
+  "exp_hi": "डिस्कैलकुलिया गणित-संबंधी अधिगम अक्षमता है — इसमें बच्चे को संख्या-बोध, गणना और गणितीय तथ्यों को याद रखने में कठिनाई होती है।",
+  "source": "Syllabus-based (Juno)",
+  "mock_q": 10
+ },
+ {
+  "n": 646,
+  "subject": "Child Development",
+  "q_hi": "'सीखने के लिए आकलन' (Assessment for Learning) की मुख्य विशेषता क्या है?",
+  "q_en": "What is the main feature of 'Assessment for Learning'?",
+  "options": [
+   "यह केवल बोर्ड परीक्षा में होता है (It takes place only in board examinations)",
+   "यह सत्र के अंत में केवल ग्रेड देने के लिए होता है (It is done only at the end of the term to give grades)",
+   "यह शिक्षण के दौरान होता है और प्रतिपुष्टि (feedback) द्वारा सीखने को बेहतर बनाता है (It takes place during teaching and improves learning through feedback)",
+   "इसमें विद्यार्थी स्वयं का आकलन करता है (The student assesses himself in it)"
+  ],
+  "options_en": [
+   "It takes place only in board examinations",
+   "It is done only at the end of the term to give grades",
+   "It takes place during teaching and improves learning through feedback",
+   "The student assesses himself in it"
+  ],
+  "answer": 2,
+  "exp_hi": "'सीखने के लिए आकलन' रचनात्मक (formative) होता है — शिक्षण-प्रक्रिया के दौरान विद्यार्थी की समझ जाँचकर तुरंत प्रतिपुष्टि दी जाती है, ताकि कमियों को उसी समय दूर किया जा सके।",
+  "source": "Syllabus-based (Juno)",
+  "mock_q": 11
+ },
+ {
+  "n": 647,
+  "subject": "Child Development",
+  "q_hi": "'सीखने के रूप में आकलन' (Assessment as Learning) में मुख्य भूमिका किसकी होती है?",
+  "q_en": "In 'Assessment as Learning', who plays the main role?",
+  "options": [
+   "केवल शिक्षक की (Only the teacher's)",
+   "स्वयं विद्यार्थी की — वह अपने सीखने का स्व-आकलन और चिंतन करता है (The student's own — he self-assesses and reflects on his learning)",
+   "केवल अभिभावक की (Only the parents')",
+   "परीक्षा बोर्ड की (The examination board's)"
+  ],
+  "options_en": [
+   "Only the teacher's",
+   "The student's own — he self-assesses and reflects on his learning",
+   "Only the parents'",
+   "The examination board's"
+  ],
+  "answer": 1,
+  "exp_hi": "'सीखने के रूप में आकलन' में विद्यार्थी स्वयं अपने कार्य की समीक्षा करता है, अपनी मज़बूतियों और कमज़ोरियों को पहचानता है और लक्ष्य तय करता है — इससे स्व-नियमित अधिगम विकसित होता है।",
+  "source": "Syllabus-based (Juno)",
+  "mock_q": 12
+ },
+ {
+  "n": 648,
+  "subject": "Child Development",
+  "q_hi": "राष्ट्रीय पाठ्यचर्या की रूपरेखा (NCF) 2005 का एक प्रमुख मार्गदर्शक सिद्धांत कौन-सा है?",
+  "q_en": "Which is one of the main guiding principles of the National Curriculum Framework (NCF) 2005?",
+  "options": [
+   "रटने पर अधिक बल देना (Giving more emphasis to rote learning)",
+   "ज्ञान को विद्यालय के बाहर के जीवन से जोड़ना (Connecting knowledge to life outside the school)",
+   "पाठ्यपुस्तक को ही एकमात्र ज्ञान-स्रोत मानना (Treating the textbook as the only source of knowledge)",
+   "परीक्षा को अधिक कठिन बनाना (Making examinations more difficult)"
+  ],
+  "options_en": [
+   "Giving more emphasis to rote learning",
+   "Connecting knowledge to life outside the school",
+   "Treating the textbook as the only source of knowledge",
+   "Making examinations more difficult"
+  ],
+  "answer": 1,
+  "exp_hi": "NCF 2005 के पाँच मार्गदर्शक सिद्धांतों में पहला है — ज्ञान को विद्यालय के बाहर के जीवन से जोड़ना; साथ ही रटने की प्रणाली से मुक्ति और बच्चे का सर्वांगीण विकास भी इसके सिद्धांत हैं।",
+  "source": "Syllabus-based (Juno)",
+  "mock_q": 13
+ },
+ {
+  "n": 649,
+  "subject": "Child Development",
+  "q_hi": "शिक्षा का अधिकार अधिनियम (RTE) 2009 के अनुसार, निजी विद्यालयों में प्रवेश स्तर की कक्षा में आर्थिक रूप से कमज़ोर वर्ग और वंचित समूह के बच्चों के लिए कितने प्रतिशत स्थान आरक्षित हैं?",
+  "q_en": "According to the Right to Education (RTE) Act 2009, what percentage of seats at the entry level class in private schools is reserved for children of economically weaker sections and disadvantaged groups?",
+  "options": [
+   "10 प्रतिशत (10 percent)",
+   "15 प्रतिशत (15 percent)",
+   "20 प्रतिशत (20 percent)",
+   "25 प्रतिशत (25 percent)"
+  ],
+  "options_en": [
+   "10 percent",
+   "15 percent",
+   "20 percent",
+   "25 percent"
+  ],
+  "answer": 3,
+  "exp_hi": "RTE 2009 की धारा 12 के अनुसार निजी (गैर-सहायता प्राप्त) विद्यालयों को प्रवेश स्तर की कक्षा में कमज़ोर वर्ग और वंचित समूह के बच्चों के लिए कम से कम 25% स्थान आरक्षित रखने होते हैं और उन्हें निःशुल्क शिक्षा देनी होती है।",
+  "source": "Syllabus-based (Juno)",
+  "mock_q": 14
+ },
+ {
+  "n": 650,
+  "subject": "Child Development",
+  "q_hi": "एक विद्यार्थी बिना किसी पुरस्कार के केवल आनंद और जिज्ञासा के लिए पुस्तकें पढ़ता है। यह किस प्रकार की अभिप्रेरणा का उदाहरण है?",
+  "q_en": "A student reads books only for pleasure and curiosity, without any reward. This is an example of which type of motivation?",
+  "options": [
+   "आंतरिक अभिप्रेरणा (Intrinsic motivation)",
+   "बाह्य अभिप्रेरणा (Extrinsic motivation)",
+   "नकारात्मक अभिप्रेरणा (Negative motivation)",
+   "उपलब्धि अभिप्रेरणा (Achievement motivation)"
+  ],
+  "options_en": [
+   "Intrinsic motivation",
+   "Extrinsic motivation",
+   "Negative motivation",
+   "Achievement motivation"
+  ],
+  "answer": 0,
+  "exp_hi": "जब कार्य स्वयं में संतोष और आनंद देता है तो वह आंतरिक अभिप्रेरणा है; पुरस्कार, अंक या प्रशंसा के लिए किया गया कार्य बाह्य अभिप्रेरणा का उदाहरण होता है। आंतरिक अभिप्रेरणा से सीखना अधिक स्थायी होता है।",
+  "source": "Syllabus-based (Juno)",
+  "mock_q": 15
+ },
+ {
+  "n": 651,
+  "subject": "Child Development",
+  "q_hi": "मैस्लो के आवश्यकता-पदानुक्रम (hierarchy of needs) में सर्वोच्च स्तर पर कौन-सी आवश्यकता है?",
+  "q_en": "In Maslow's hierarchy of needs, which need is at the highest level?",
+  "options": [
+   "सुरक्षा की आवश्यकता (Safety needs)",
+   "आत्म-सिद्धि की आवश्यकता (Self-actualization needs)",
+   "सम्मान की आवश्यकता (Esteem needs)",
+   "शारीरिक आवश्यकता (Physiological needs)"
+  ],
+  "options_en": [
+   "Safety needs",
+   "Self-actualization needs",
+   "Esteem needs",
+   "Physiological needs"
+  ],
+  "answer": 1,
+  "exp_hi": "मैस्लो के पदानुक्रम में क्रम है — शारीरिक, सुरक्षा, प्रेम/संबंध, सम्मान और सबसे ऊपर आत्म-सिद्धि, अर्थात् अपनी क्षमताओं की पूर्ण अभिव्यक्ति।",
+  "source": "Syllabus-based (Juno)",
+  "mock_q": 16
+ },
+ {
+  "n": 652,
+  "subject": "Child Development",
+  "q_hi": "थर्स्टन के समूह-कारक सिद्धांत (Group Factor Theory) के अनुसार बुद्धि किससे बनी होती है?",
+  "q_en": "According to Thurstone's Group Factor Theory, intelligence is made up of what?",
+  "options": [
+   "केवल एक सामान्य कारक से (Only one general factor)",
+   "कई प्राथमिक मानसिक योग्यताओं के समूहों से (Groups of several primary mental abilities)",
+   "केवल दो कारकों — g और s से (Only two factors — g and s)",
+   "तरल और स्फटिक बुद्धि से (Fluid and crystallized intelligence)"
+  ],
+  "options_en": [
+   "Only one general factor",
+   "Groups of several primary mental abilities",
+   "Only two factors — g and s",
+   "Fluid and crystallized intelligence"
+  ],
+  "answer": 1,
+  "exp_hi": "थर्स्टन ने बुद्धि को सात प्राथमिक मानसिक योग्यताओं (जैसे शाब्दिक बोध, संख्या योग्यता, स्थानिक योग्यता, स्मृति आदि) का समूह माना; उनके अनुसार कोई एकल सामान्य कारक पर्याप्त व्याख्या नहीं करता।",
+  "source": "Syllabus-based (Juno)",
+  "mock_q": 17
+ },
+ {
+  "n": 653,
+  "subject": "Child Development",
+  "q_hi": "निम्नलिखित में से कौन-सा कथन लैंगिक रूढ़िबद्धता (gender stereotyping) का उदाहरण है?",
+  "q_en": "Which of the following statements is an example of gender stereotyping?",
+  "options": [
+   "सभी बच्चों को समान अवसर देना (Giving equal opportunities to all children)",
+   "लड़कियों को खेल में भाग लेने के लिए प्रोत्साहित करना (Encouraging girls to participate in sports)",
+   "कक्षा के कार्यों में लड़के-लड़कियों को बारी-बारी से अवसर देना (Giving turns to boys and girls alternately in class tasks)",
+   "'लड़कियाँ गणित में कमज़ोर होती हैं, इसलिए उन्हें सरल प्रश्न दो' ('Girls are weak in mathematics, so give them easier questions')"
+  ],
+  "options_en": [
+   "Giving equal opportunities to all children",
+   "Encouraging girls to participate in sports",
+   "Giving turns to boys and girls alternately in class tasks",
+   "Girls are weak in mathematics, so give them easier questions"
+  ],
+  "answer": 3,
+  "exp_hi": "लैंगिक रूढ़िबद्धता में लिंग के आधार पर किसी समूह के बारे में पहले से बनी धारणाएँ थोपी जाती हैं; शिक्षक को ऐसी धारणाओं से बचकर प्रत्येक बच्चे को उसकी योग्यता के अनुसार समान अवसर देना चाहिए।",
+  "source": "Syllabus-based (Juno)",
+  "mock_q": 18
+ },
+ {
+  "n": 654,
+  "subject": "Child Development",
+  "q_hi": "रचनावादी (constructivist) कक्षा की मुख्य पहचान क्या है?",
+  "q_en": "What is the main feature of a constructivist classroom?",
+  "options": [
+   "शिक्षक व्याख्यान देता है और बच्चे निष्क्रिय होकर सुनते हैं (The teacher lectures and children listen passively)",
+   "बच्चे पाठ्यपुस्तक को रटकर याद करते हैं (Children memorise the textbook by rote)",
+   "बच्चे गतिविधियों और अनुभवों द्वारा स्वयं ज्ञान का निर्माण करते हैं, शिक्षक सुगमकर्ता होता है (Children construct knowledge themselves through activities and experiences; the teacher is a facilitator)",
+   "कक्षा में केवल परीक्षा की तैयारी होती है (Only examination preparation takes place in the class)"
+  ],
+  "options_en": [
+   "The teacher lectures and children listen passively",
+   "Children memorise the textbook by rote",
+   "Children construct knowledge themselves through activities and experiences; the teacher is a facilitator",
+   "Only examination preparation takes place in the class"
+  ],
+  "answer": 2,
+  "exp_hi": "रचनावाद के अनुसार बच्चा अपने पूर्व अनुभवों पर नए अनुभवों को जोड़कर स्वयं ज्ञान बनाता है; शिक्षक की भूमिका ज्ञान देने वाले की नहीं, बल्कि सीखने की प्रक्रिया को सुगम बनाने वाले की होती है।",
+  "source": "Syllabus-based (Juno)",
+  "mock_q": 19
+ },
+ {
+  "n": 655,
+  "subject": "Child Development",
+  "q_hi": "रचनावादी दृष्टिकोण से बच्चों की गलतियों (errors) को शिक्षक को कैसे देखना चाहिए?",
+  "q_en": "From a constructivist viewpoint, how should a teacher view children's errors?",
+  "options": [
+   "गलतियाँ बच्चों की चिंतन-प्रक्रिया को समझने का महत्वपूर्ण माध्यम हैं (Errors are an important means of understanding children's thinking process)",
+   "गलतियाँ असफलता का प्रमाण हैं, उन पर दंड देना चाहिए (Errors are proof of failure and should be punished)",
+   "गलतियों को पूरी तरह अनदेखा कर देना चाहिए (Errors should be completely ignored)",
+   "गलतियाँ केवल लापरवाही से होती हैं (Errors happen only due to carelessness)"
+  ],
+  "options_en": [
+   "Errors are an important means of understanding children's thinking process",
+   "Errors are proof of failure and should be punished",
+   "Errors should be completely ignored",
+   "Errors happen only due to carelessness"
+  ],
+  "answer": 0,
+  "exp_hi": "गलतियाँ सीखने की प्रक्रिया का स्वाभाविक भाग हैं — वे बताती हैं कि बच्चा किस प्रकार सोच रहा है और उसकी भ्रांत धारणा कहाँ है, जिससे शिक्षक अपनी रणनीति सुधार सकता है।",
+  "source": "Syllabus-based (Juno)",
+  "mock_q": 20
+ },
+ {
+  "n": 656,
+  "subject": "Child Development",
+  "q_hi": "ब्लूम के संशोधित वर्गीकरण (revised taxonomy) में संज्ञानात्मक क्षेत्र का उच्चतम स्तर कौन-सा है?",
+  "q_en": "In Bloom's revised taxonomy, which is the highest level of the cognitive domain?",
+  "options": [
+   "अनुप्रयोग (Applying)",
+   "विश्लेषण (Analysing)",
+   "मूल्यांकन (Evaluating)",
+   "सृजन (Creating)"
+  ],
+  "options_en": [
+   "Applying",
+   "Analysing",
+   "Evaluating",
+   "Creating"
+  ],
+  "answer": 3,
+  "exp_hi": "संशोधित ब्लूम वर्गीकरण का क्रम है — स्मरण, बोध, अनुप्रयोग, विश्लेषण, मूल्यांकन और सबसे ऊपर सृजन, जिसमें विद्यार्थी तत्वों को जोड़कर कोई नया और मौलिक उत्पाद बनाता है।",
+  "source": "Syllabus-based (Juno)",
+  "mock_q": 21
+ },
+ {
+  "n": 657,
+  "subject": "Child Development",
+  "q_hi": "बाल-केन्द्रित शिक्षा (child-centred education) का केंद्रीय बिंदु क्या है?",
+  "q_en": "What is the central focus of child-centred education?",
+  "options": [
+   "पाठ्यक्रम और पाठ्यपुस्तक (The curriculum and the textbook)",
+   "बच्चे की रुचियाँ, आवश्यकताएँ और अनुभव (The child's interests, needs and experiences)",
+   "शिक्षक की सुविधा (The teacher's convenience)",
+   "परीक्षा के परिणाम (Examination results)"
+  ],
+  "options_en": [
+   "The curriculum and the textbook",
+   "The child's interests, needs and experiences",
+   "The teacher's convenience",
+   "Examination results"
+  ],
+  "answer": 1,
+  "exp_hi": "बाल-केन्द्रित शिक्षा में शिक्षण की योजना बच्चे की रुचि, आवश्यकता, अनुभव और गति को केंद्र में रखकर बनाई जाती है; बच्चा सीखने की प्रक्रिया का सक्रिय भागीदार होता है।",
+  "source": "Syllabus-based (Juno)",
+  "mock_q": 22
+ },
+ {
+  "n": 658,
+  "subject": "Child Development",
+  "q_hi": "'करके सीखना' (Learning by Doing) का सिद्धांत किस शिक्षा-शास्त्री से जुड़ा है?",
+  "q_en": "The principle of 'Learning by Doing' is associated with which educationist?",
+  "options": [
+   "जॉन डीवी (John Dewey)",
+   "बी. एफ. स्किनर (B. F. Skinner)",
+   "इवान पावलव (Ivan Pavlov)",
+   "अल्फ्रेड बिने (Alfred Binet)"
+  ],
+  "options_en": [
+   "John Dewey",
+   "B. F. Skinner",
+   "Ivan Pavlov",
+   "Alfred Binet"
+  ],
+  "answer": 0,
+  "exp_hi": "जॉन डीवी के प्रयोजनवादी (pragmatist) शिक्षा-दर्शन में बच्चा स्वयं क्रिया और अनुभव द्वारा सबसे अच्छा सीखता है; इसलिए उन्होंने 'करके सीखने' पर बल दिया।",
+  "source": "Syllabus-based (Juno)",
+  "mock_q": 23
+ },
+ {
+  "n": 659,
+  "subject": "Child Development",
+  "q_hi": "एक बच्चा कक्षा में एक जगह टिककर नहीं बैठ पाता, बार-बार उठता-फिरता है और किसी कार्य पर ध्यान केंद्रित नहीं कर पाता। ये लक्षण किसकी ओर संकेत करते हैं?",
+  "q_en": "A child cannot sit still in class, keeps getting up and moving around, and cannot concentrate on any task. These symptoms point to what?",
+  "options": [
+   "डिस्लेक्सिया (Dyslexia)",
+   "स्वलीनता (Autism)",
+   "ADHD — ध्यान-न्यूनता अतिसक्रियता विकार (ADHD — Attention Deficit Hyperactivity Disorder)",
+   "डिस्कैलकुलिया (Dyscalculia)"
+  ],
+  "options_en": [
+   "Dyslexia",
+   "Autism",
+   "ADHD — Attention Deficit Hyperactivity Disorder",
+   "Dyscalculia"
+  ],
+  "answer": 2,
+  "exp_hi": "ADHD में बच्चे में ध्यान की कमी, अतिसक्रियता और आवेगशीलता के लक्षण दिखते हैं; ऐसे बच्चों के लिए कार्य को छोटे-छोटे भागों में बाँटना और नियमित दिनचर्या सहायक होती है।",
+  "source": "Syllabus-based (Juno)",
+  "mock_q": 24
+ },
+ {
+  "n": 660,
+  "subject": "Child Development",
+  "q_hi": "किशोरावस्था में बच्चे के व्यवहार और अभिवृत्तियों पर सबसे अधिक प्रभाव किसका पड़ता है?",
+  "q_en": "In adolescence, what has the greatest influence on a child's behaviour and attitudes?",
+  "options": [
+   "साथी समूह (मित्र मंडली) का (The peer group)",
+   "पड़ोसियों का (The neighbours')",
+   "दूरदर्शन के विज्ञापनों का (Television advertisements')",
+   "पुस्तकालय का (The library's)"
+  ],
+  "options_en": [
+   "The peer group",
+   "The neighbours'",
+   "Television advertisements'",
+   "The library's"
+  ],
+  "answer": 0,
+  "exp_hi": "किशोरावस्था में साथी समूह (peer group) की स्वीकृति अत्यंत महत्वपूर्ण हो जाती है; किशोर अपने मित्रों के मूल्यों, व्यवहार और रुचियों से गहराई से प्रभावित होता है।",
+  "source": "Syllabus-based (Juno)",
+  "mock_q": 25
+ },
+ {
+  "n": 661,
+  "subject": "Child Development",
+  "q_hi": "साइकिल चलाना सीखा हुआ बच्चा स्कूटर अपेक्षाकृत आसानी से सीख लेता है। यह किसका उदाहरण है?",
+  "q_en": "A child who has learnt to ride a bicycle learns to ride a scooter relatively easily. This is an example of what?",
+  "options": [
+   "ऋणात्मक स्थानांतरण (Negative transfer)",
+   "शून्य स्थानांतरण (Zero transfer)",
+   "विस्मरण (Forgetting)",
+   "धनात्मक स्थानांतरण (Positive transfer)"
+  ],
+  "options_en": [
+   "Negative transfer",
+   "Zero transfer",
+   "Forgetting",
+   "Positive transfer"
+  ],
+  "answer": 3,
+  "exp_hi": "जब पूर्व में सीखा हुआ कौशल या ज्ञान नए सीखने में सहायता करता है तो वह धनात्मक स्थानांतरण कहलाता है; साइकिल का संतुलन और नियंत्रण स्कूटर सीखने में सहायक होता है।",
+  "source": "Syllabus-based (Juno)",
+  "mock_q": 26
+ },
+ {
+  "n": 662,
+  "subject": "Child Development",
+  "q_hi": "सहयोगात्मक अधिगम (cooperative learning) की मुख्य विशेषता क्या है?",
+  "q_en": "What is the main feature of cooperative learning?",
+  "options": [
+   "विद्यार्थी अकेले प्रतिस्पर्धा करते हुए सीखते हैं (Students learn by competing alone)",
+   "शिक्षक पूरे समय व्याख्यान देता है (The teacher lectures the whole time)",
+   "विद्यार्थी केवल गृहकार्य से सीखते हैं (Students learn only from homework)",
+   "विद्यार्थी छोटे समूहों में मिलकर, एक-दूसरे की सहायता करते हुए साझा लक्ष्य के लिए कार्य करते हैं (Students work in small groups, helping each other towards a shared goal)"
+  ],
+  "options_en": [
+   "Students learn by competing alone",
+   "The teacher lectures the whole time",
+   "Students learn only from homework",
+   "Students work in small groups, helping each other towards a shared goal"
+  ],
+  "answer": 3,
+  "exp_hi": "सहयोगात्मक अधिगम में विद्यार्थी छोटे विषम समूहों में परस्पर सहायता, चर्चा और साझा उत्तरदायित्व के साथ सीखते हैं; इससे शैक्षणिक उपलब्धि के साथ सामाजिक कौशल भी विकसित होते हैं।",
+  "source": "Syllabus-based (Juno)",
+  "mock_q": 27
+ },
+ {
+  "n": 663,
+  "subject": "Child Development",
+  "q_hi": "पोर्टफोलियो आकलन (portfolio assessment) से क्या तात्पर्य है?",
+  "q_en": "What is meant by portfolio assessment?",
+  "options": [
+   "केवल अंतिम परीक्षा के अंकों का रिकॉर्ड (Record of only the final examination marks)",
+   "विद्यार्थी की उपस्थिति का रजिस्टर (The student's attendance register)",
+   "शिक्षक की दैनिक डायरी (The teacher's daily diary)",
+   "विद्यार्थी के कार्यों और उपलब्धियों का समय के साथ किया गया व्यवस्थित संग्रह (A systematic collection of the student's work and achievements over a period of time)"
+  ],
+  "options_en": [
+   "Record of only the final examination marks",
+   "The student's attendance register",
+   "The teacher's daily diary",
+   "A systematic collection of the student's work and achievements over a period of time"
+  ],
+  "answer": 3,
+  "exp_hi": "पोर्टफोलियो में विद्यार्थी के सर्वोत्तम कार्य, परियोजनाएँ और प्रगति के प्रमाण समय के साथ संग्रहित किए जाते हैं, जिससे उसकी वास्तविक प्रगति का समग्र आकलन संभव होता है।",
+  "source": "Syllabus-based (Juno)",
+  "mock_q": 28
+ },
+ {
+  "n": 664,
+  "subject": "Child Development",
+  "q_hi": "थॉर्नडाइक के 'तत्परता के नियम' (Law of Readiness) के अनुसार बच्चा सबसे अच्छा कब सीखता है?",
+  "q_en": "According to Thorndike's 'Law of Readiness', when does a child learn best?",
+  "options": [
+   "जब उसे सीखने के लिए दंड का भय हो (When he fears punishment for learning)",
+   "जब उसे बार-बार रटाया जाए (When he is made to memorise repeatedly)",
+   "जब वह मानसिक और शारीरिक रूप से सीखने के लिए तैयार (तत्पर) हो (When he is mentally and physically ready to learn)",
+   "जब कक्षा में पूर्ण शांति हो (When there is complete silence in the class)"
+  ],
+  "options_en": [
+   "When he fears punishment for learning",
+   "When he is made to memorise repeatedly",
+   "When he is mentally and physically ready to learn",
+   "When there is complete silence in the class"
+  ],
+  "answer": 2,
+  "exp_hi": "तत्परता के नियम के अनुसार जब विद्यार्थी सीखने के लिए तैयार होता है तो सीखना संतोषजनक और प्रभावी होता है; बिना तत्परता के बलपूर्वक सिखाने से असंतोष और विरोध उत्पन्न होता है।",
+  "source": "Syllabus-based (Juno)",
+  "mock_q": 29
+ },
+ {
+  "n": 665,
+  "subject": "Child Development",
+  "q_hi": "एबिंगहॉस के विस्मरण वक्र (forgetting curve) के अनुसार, सीखने के बाद विस्मरण की गति कैसी होती है?",
+  "q_en": "According to Ebbinghaus's forgetting curve, what is the rate of forgetting after learning?",
+  "options": [
+   "शुरू में तेज़, बाद में धीमी (Fast in the beginning, slower later)",
+   "शुरू में धीमी, बाद में तेज़ (Slow in the beginning, faster later)",
+   "हर समय एक समान (Uniform at all times)",
+   "विस्मरण कभी नहीं होता (Forgetting never takes place)"
+  ],
+  "options_en": [
+   "Fast in the beginning, slower later",
+   "Slow in the beginning, faster later",
+   "Uniform at all times",
+   "Forgetting never takes place"
+  ],
+  "answer": 0,
+  "exp_hi": "एबिंगहॉस के अनुसार सीखने के तुरंत बाद विस्मरण सबसे तेज़ होता है और समय के साथ उसकी गति धीमी हो जाती है; नियमित पुनरावृत्ति से विस्मरण कम किया जा सकता है।",
+  "source": "Syllabus-based (Juno)",
+  "mock_q": 30
+ },
+ {
+  "n": 666,
+  "subject": "Language-I",
+  "q_hi": "'सूर्योदय' शब्द में कौन-सी संधि है?",
+  "q_en": "",
+  "options": [
+   "दीर्घ संधि",
+   "यण संधि",
+   "गुण संधि",
+   "वृद्धि संधि"
+  ],
+  "options_en": [],
+  "answer": 2,
+  "exp_hi": "सूर्य + उदय में 'अ + उ' मिलकर 'ओ' बनता है, अतः 'सूर्योदय' में गुण संधि है।",
+  "source": "Syllabus-based (Juno)",
+  "mock_q": 31
+ },
+ {
+  "n": 667,
+  "subject": "Language-I",
+  "q_hi": "'माता-पिता' शब्द में कौन-सा समास है?",
+  "q_en": "",
+  "options": [
+   "द्वंद्व समास",
+   "तत्पुरुष समास",
+   "कर्मधारय समास",
+   "बहुव्रीहि समास"
+  ],
+  "options_en": [],
+  "answer": 0,
+  "exp_hi": "'माता-पिता' में दोनों पद प्रधान हैं और बीच में 'और' का लोप है, अतः यह द्वंद्व समास है।",
+  "source": "Syllabus-based (Juno)",
+  "mock_q": 32
+ },
+ {
+  "n": 668,
+  "subject": "Language-I",
+  "q_hi": "'बेईमान' शब्द में प्रयुक्त उपसर्ग कौन-सा है?",
+  "q_en": "",
+  "options": [
+   "मान",
+   "बे",
+   "ईमान",
+   "बेई"
+  ],
+  "options_en": [],
+  "answer": 1,
+  "exp_hi": "'बेईमान' शब्द 'बे' उपसर्ग और 'ईमान' शब्द से बना है; 'बे' उपसर्ग अभाव या रहित होने का अर्थ देता है।",
+  "source": "Syllabus-based (Juno)",
+  "mock_q": 33
+ },
+ {
+  "n": 669,
+  "subject": "Language-I",
+  "q_hi": "'बचपन' शब्द में प्रयुक्त प्रत्यय कौन-सा है?",
+  "q_en": "",
+  "options": [
+   "प",
+   "न",
+   "बच",
+   "पन"
+  ],
+  "options_en": [],
+  "answer": 3,
+  "exp_hi": "बच + पन = बचपन; इसमें 'पन' प्रत्यय जुड़कर भाववाचक संज्ञा बनी है।",
+  "source": "Syllabus-based (Juno)",
+  "mock_q": 34
+ },
+ {
+  "n": 670,
+  "subject": "Language-I",
+  "q_hi": "'नौ दो ग्यारह होना' मुहावरे का सही अर्थ क्या है?",
+  "q_en": "",
+  "options": [
+   "गिनती करना",
+   "बहुत खुश होना",
+   "चुपके से भाग जाना",
+   "नौकर बन जाना"
+  ],
+  "options_en": [],
+  "answer": 2,
+  "exp_hi": "'नौ दो ग्यारह होना' मुहावरे का अर्थ है — मौका पाकर चुपके से भाग जाना या खिसक जाना।",
+  "source": "Syllabus-based (Juno)",
+  "mock_q": 35
+ },
+ {
+  "n": 671,
+  "subject": "Language-I",
+  "q_hi": "'चंद्रमा' शब्द का पर्यायवाची शब्द कौन-सा है?",
+  "q_en": "",
+  "options": [
+   "शशि",
+   "दिनकर",
+   "भास्कर",
+   "प्रभाकर"
+  ],
+  "options_en": [],
+  "answer": 0,
+  "exp_hi": "चंद्रमा के पर्यायवाची हैं — शशि, इंदु, विधु, सुधाकर; जबकि दिनकर, भास्कर और प्रभाकर सूर्य के पर्यायवाची हैं।",
+  "source": "Syllabus-based (Juno)",
+  "mock_q": 36
+ },
+ {
+  "n": 672,
+  "subject": "Language-I",
+  "q_hi": "'उत्थान' शब्द का विलोम शब्द कौन-सा है?",
+  "q_en": "",
+  "options": [
+   "उन्नति",
+   "प्रगति",
+   "विकास",
+   "पतन"
+  ],
+  "options_en": [],
+  "answer": 3,
+  "exp_hi": "'उत्थान' का अर्थ है ऊपर उठना; इसका विलोम 'पतन' है, जिसका अर्थ है नीचे गिरना।",
+  "source": "Syllabus-based (Juno)",
+  "mock_q": 37
+ },
+ {
+  "n": 673,
+  "subject": "Language-I",
+  "q_hi": "प्राथमिक स्तर पर बच्चों के श्रवण कौशल (सुनने की क्षमता) के विकास के लिए सबसे उपयुक्त गतिविधि कौन-सी है?",
+  "q_en": "",
+  "options": [
+   "पाठ्यपुस्तक से निबंध लिखवाना",
+   "कहानी सुनाकर उस पर प्रश्न पूछना",
+   "शब्दों की वर्तनी याद करवाना",
+   "सुलेख का अभ्यास करवाना"
+  ],
+  "options_en": [],
+  "answer": 1,
+  "exp_hi": "श्रवण कौशल सुनकर समझने की क्षमता है; कहानी या कविता सुनाकर उससे जुड़े प्रश्न पूछने से यह कौशल सबसे अच्छी तरह विकसित होता है।",
+  "source": "Syllabus-based (Juno)",
+  "mock_q": 38
+ },
+ {
+  "n": 674,
+  "subject": "Language-I",
+  "q_hi": "व्याकरण-शिक्षण की आगमन विधि (inductive method) में शिक्षक क्या करता है?",
+  "q_en": "",
+  "options": [
+   "पहले नियम बताकर रटवाता है",
+   "केवल पाठ्यपुस्तक पढ़वाता है",
+   "पहले उदाहरण देकर विद्यार्थियों से नियम निकलवाता है",
+   "व्याकरण बिल्कुल नहीं पढ़ाता है"
+  ],
+  "options_en": [],
+  "answer": 2,
+  "exp_hi": "आगमन विधि में विद्यार्थी उदाहरणों का विश्लेषण करके स्वयं नियम तक पहुँचते हैं; यह विधि व्याकरण-शिक्षण को रोचक और स्थायी बनाती है।",
+  "source": "Syllabus-based (Juno)",
+  "mock_q": 39
+ },
+ {
+  "n": 675,
+  "subject": "Language-I",
+  "q_hi": "बच्चा भाषा के चारों कौशल किस स्वाभाविक क्रम में सीखता है?",
+  "q_en": "",
+  "options": [
+   "सुनना, बोलना, पढ़ना, लिखना",
+   "लिखना, पढ़ना, बोलना, सुनना",
+   "पढ़ना, लिखना, सुनना, बोलना",
+   "बोलना, लिखना, पढ़ना, सुनना"
+  ],
+  "options_en": [],
+  "answer": 0,
+  "exp_hi": "बच्चा भाषा स्वाभाविक क्रम में सीखता है — पहले सुनना, फिर बोलना, उसके बाद पढ़ना और अंत में लिखना; इसे LSRW क्रम कहते हैं।",
+  "source": "Syllabus-based (Juno)",
+  "mock_q": 40
+ },
+ {
+  "n": 676,
+  "subject": "Language-II",
+  "q_hi": "Choose the sentence in the Past Continuous tense.",
+  "q_en": "Choose the sentence in the Past Continuous tense.",
+  "options": [
+   "She reads a book.",
+   "She has read a book.",
+   "She was reading a book.",
+   "She will read a book."
+  ],
+  "options_en": [
+   "She reads a book.",
+   "She has read a book.",
+   "She was reading a book.",
+   "She will read a book."
+  ],
+  "answer": 2,
+  "exp_hi": "Past Continuous tense में 'was/were + verb-ing' का प्रयोग होता है; 'She was reading a book' इसी tense में है।",
+  "source": "Syllabus-based (Juno)",
+  "mock_q": 41
+ },
+ {
+  "n": 677,
+  "subject": "Language-II",
+  "q_hi": "Choose the correct passive voice of: 'She wrote a letter.'",
+  "q_en": "Choose the correct passive voice of: 'She wrote a letter.'",
+  "options": [
+   "A letter was written by her.",
+   "A letter is written by her.",
+   "A letter has been written by her.",
+   "A letter is being written by her."
+  ],
+  "options_en": [
+   "A letter was written by her.",
+   "A letter is written by her.",
+   "A letter has been written by her.",
+   "A letter is being written by her."
+  ],
+  "answer": 0,
+  "exp_hi": "मूल वाक्य Past Indefinite में है, इसलिए passive voice में 'was + V3' आएगा — 'A letter was written by her.'",
+  "source": "Syllabus-based (Juno)",
+  "mock_q": 42
+ },
+ {
+  "n": 678,
+  "subject": "Language-II",
+  "q_hi": "Choose the correct indirect speech of: He said, 'I have finished my work.'",
+  "q_en": "Choose the correct indirect speech of: He said, 'I have finished my work.'",
+  "options": [
+   "He said that he has finished his work.",
+   "He said that he had finished his work.",
+   "He said that he finishes his work.",
+   "He said that he will finish his work."
+  ],
+  "options_en": [
+   "He said that he has finished his work.",
+   "He said that he had finished his work.",
+   "He said that he finishes his work.",
+   "He said that he will finish his work."
+  ],
+  "answer": 1,
+  "exp_hi": "Reporting verb past tense में होने पर Present Perfect बदलकर Past Perfect हो जाता है — 'He said that he had finished his work.'",
+  "source": "Syllabus-based (Juno)",
+  "mock_q": 43
+ },
+ {
+  "n": 679,
+  "subject": "Language-II",
+  "q_hi": "Fill in the blank with the correct article: 'He is ___ university student.'",
+  "q_en": "Fill in the blank with the correct article: 'He is ___ university student.'",
+  "options": [
+   "an",
+   "the",
+   "a",
+   "no article"
+  ],
+  "options_en": [
+   "an",
+   "the",
+   "a",
+   "no article"
+  ],
+  "answer": 2,
+  "exp_hi": "'University' का उच्चारण व्यंजन ध्वनि 'yu' से शुरू होता है, इसलिए यहाँ 'an' नहीं, 'a' आएगा।",
+  "source": "Syllabus-based (Juno)",
+  "mock_q": 44
+ },
+ {
+  "n": 680,
+  "subject": "Language-II",
+  "q_hi": "Fill in the blank with the correct preposition: 'She is afraid ___ dogs.'",
+  "q_en": "Fill in the blank with the correct preposition: 'She is afraid ___ dogs.'",
+  "options": [
+   "from",
+   "of",
+   "with",
+   "by"
+  ],
+  "options_en": [
+   "from",
+   "of",
+   "with",
+   "by"
+  ],
+  "answer": 1,
+  "exp_hi": "'Afraid' के साथ 'of' preposition का प्रयोग होता है — afraid of something/someone.",
+  "source": "Syllabus-based (Juno)",
+  "mock_q": 45
+ },
+ {
+  "n": 681,
+  "subject": "Language-II",
+  "q_hi": "Choose the correct synonym of 'Rapid'.",
+  "q_en": "Choose the correct synonym of 'Rapid'.",
+  "options": [
+   "Slow",
+   "Weak",
+   "Dull",
+   "Swift"
+  ],
+  "options_en": [
+   "Slow",
+   "Weak",
+   "Dull",
+   "Swift"
+  ],
+  "answer": 3,
+  "exp_hi": "'Rapid' का अर्थ है तेज़ या शीघ्र; इसका synonym 'Swift' है।",
+  "source": "Syllabus-based (Juno)",
+  "mock_q": 46
+ },
+ {
+  "n": 682,
+  "subject": "Language-II",
+  "q_hi": "Choose the correct antonym of 'Victory'.",
+  "q_en": "Choose the correct antonym of 'Victory'.",
+  "options": [
+   "Defeat",
+   "Success",
+   "Win",
+   "Triumph"
+  ],
+  "options_en": [
+   "Defeat",
+   "Success",
+   "Win",
+   "Triumph"
+  ],
+  "answer": 0,
+  "exp_hi": "'Victory' (जीत) का antonym 'Defeat' (हार) है; Success, Win और Triumph इसके समानार्थी शब्द हैं।",
+  "source": "Syllabus-based (Juno)",
+  "mock_q": 47
+ },
+ {
+  "n": 683,
+  "subject": "Language-II",
+  "q_hi": "Choose the one-word substitution for: 'A person who speaks two languages.'",
+  "q_en": "Choose the one-word substitution for: 'A person who speaks two languages.'",
+  "options": [
+   "Monolingual",
+   "Linguist",
+   "Bilingual",
+   "Polyglot"
+  ],
+  "options_en": [
+   "Monolingual",
+   "Linguist",
+   "Bilingual",
+   "Polyglot"
+  ],
+  "answer": 2,
+  "exp_hi": "दो भाषाएँ बोलने वाले व्यक्ति को 'Bilingual' कहते हैं; कई भाषाएँ बोलने वाला 'Polyglot' कहलाता है।",
+  "source": "Syllabus-based (Juno)",
+  "mock_q": 48
+ },
+ {
+  "n": 684,
+  "subject": "Language-II",
+  "q_hi": "According to Krashen, language is acquired best when learners receive input that is —",
+  "q_en": "According to Krashen, language is acquired best when learners receive input that is —",
+  "options": [
+   "only through memorised grammar rules",
+   "far beyond their current level",
+   "exactly at their current level only",
+   "slightly above their current level (i+1)"
+  ],
+  "options_en": [
+   "only through memorised grammar rules",
+   "far beyond their current level",
+   "exactly at their current level only",
+   "slightly above their current level (i+1)"
+  ],
+  "answer": 3,
+  "exp_hi": "Krashen के Input Hypothesis के अनुसार भाषा-अर्जन तब सबसे अच्छा होता है जब विद्यार्थी को उसके वर्तमान स्तर से थोड़ा ऊपर (i+1) का comprehensible input मिले।",
+  "source": "Syllabus-based (Juno)",
+  "mock_q": 49
+ },
+ {
+  "n": 685,
+  "subject": "Language-II",
+  "q_hi": "During a fluency-based speaking activity, a learner makes a minor error. What should the teacher do?",
+  "q_en": "During a fluency-based speaking activity, a learner makes a minor error. What should the teacher do?",
+  "options": [
+   "Interrupt immediately and correct every error",
+   "Note the errors and give feedback after the activity, without breaking the flow",
+   "Ignore all errors and never give feedback",
+   "Punish the learner for making errors"
+  ],
+  "options_en": [
+   "Interrupt immediately and correct every error",
+   "Note the errors and give feedback after the activity, without breaking the flow",
+   "Ignore all errors and never give feedback",
+   "Punish the learner for making errors"
+  ],
+  "answer": 1,
+  "exp_hi": "Fluency activity में बीच में टोकने से विद्यार्थी का प्रवाह और आत्मविश्वास टूटता है; शिक्षक को गलतियाँ नोट करके गतिविधि के बाद feedback देना चाहिए।",
+  "source": "Syllabus-based (Juno)",
+  "mock_q": 50
+ }
+]
