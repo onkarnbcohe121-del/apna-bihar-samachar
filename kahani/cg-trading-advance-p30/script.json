@@ -1,0 +1,66 @@
+{
+ "genre": "education",
+ "scenes": [
+  {
+   "narration": "नमस्कार दोस्तों। Computer Guruji में आपका स्वागत है। आज का Path है — पूरा Trade Plan। यह Advance Course का आख़िरी Path है। पहले एक आसान समझ लीजिए। लंबे सफ़र पर निकलने से पहले नक्शा बनता है। रास्ता तय होता है। रुकने की जगह तय होती है। मंज़िल तय होती है। Trading में Trade Plan भी ऐसा ही नक्शा है। बिना नक्शे के सफ़र भटक जाता है। बिना plan के trade भी भटक जाता है।",
+   "text": "नमस्कार दोस्तों। Computer Guruji में आपका स्वागत है। आज का Path है — पूरा Trade Plan। यह Advance Course का आख़िरी Path है। पहले एक आसान समझ लीजिए। लंबे सफ़र पर निकलने से पहले नक्शा बनता है। रास्ता तय होता है। रुकने की जगह तय होती है। मंज़िल तय होती है। Trading में Trade Plan भी ऐसा ही नक्शा है। बिना नक्शे के सफ़र भटक जाता है। बिना plan के trade भी भटक जाता है।",
+   "visual": "Title slide — पूरा Trade Plan, Advance Course का आख़िरी Path; then analogy: journey map with route, halt and destination = trade plan is the map of a trade"
+  },
+  {
+   "narration": "अब सीधी परिभाषा समझिए। Trade Plan मतलब trade से पहले लिखा हुआ पूरा नक्शा। इसके छह हिस्से होते हैं। पहला — structure और trend। दूसरा — liquidity और grab। तीसरा — zone, यानी Order Block या FVG, और Premium-Discount की जाँच। चौथा — entry की confirmation। पाँचवाँ — Stop Loss और position size, जोखिम सिर्फ़ एक प्रतिशत। छठा — target और journal। छहों हिस्से पहले लिखिए। फिर ही entry सोचिए।",
+   "text": "अब सीधी परिभाषा समझिए। Trade Plan मतलब trade से पहले लिखा हुआ पूरा नक्शा। इसके छह हिस्से होते हैं। पहला — structure और trend। दूसरा — liquidity और grab। तीसरा — zone, यानी Order Block या FVG, और Premium-Discount की जाँच। चौथा — entry की confirmation। पाँचवाँ — Stop Loss और position size, जोखिम सिर्फ़ एक प्रतिशत। छठा — target और journal। छहों हिस्से पहले लिखिए। फिर ही entry सोचिए।",
+   "visual": "Text slide — definition: trade plan is the written map before a trade; six parts: structure/trend, liquidity/grab, zone Order Block/FVG + Premium-Discount, entry confirmation, Stop Loss + position size 1 percent, target + journal"
+  },
+  {
+   "narration": "पहला scenario — plan के साथ trade। Chart पर देखिए। यह काल्पनिक chart है। Trend ऊपर था। Grab हो चुका था। Zone 334 से 342 के बीच था। Entry 340 पर मिली। Stop Loss 330 रखा। Target 360 तय था। हर शर्त पर tick लगा। तब entry हुई। भाव target की ओर बढ़ा। योजना पहले थी, सौदा बाद में हुआ।",
+   "text": "पहला scenario — plan के साथ trade। Chart पर देखिए। यह काल्पनिक chart है। Trend ऊपर था। Grab हो चुका था। Zone 334 से 342 के बीच था। Entry 340 पर मिली। Stop Loss 330 रखा। Target 360 तय था। हर शर्त पर tick लगा। तब entry हुई। भाव target की ओर बढ़ा। योजना पहले थी, सौदा बाद में हुआ।",
+   "visual": "Animated chart — hypothetical: plan ke saath trade, checklist tick hote hue; zone 334-342, entry 340, stop loss 330, target 360, hisaab 1:2"
+  },
+  {
+   "narration": "दूसरा scenario — बिना plan के trade। Chart पर देखिए। यह काल्पनिक chart है। भाव तेज़ी से ऊपर भागा। डर था कि मौका निकल जाएगा। Entry 610 पर ले ली। यह Premium हिस्सा था। Stop Loss रखा ही नहीं। Target भी तय नहीं था। फिर भाव 552 तक गिर गया। योजना नहीं थी, इसलिए निकलने का नियम भी नहीं था। घाटा बढ़ता गया।",
+   "text": "दूसरा scenario — बिना plan के trade। Chart पर देखिए। यह काल्पनिक chart है। भाव तेज़ी से ऊपर भागा। डर था कि मौका निकल जाएगा। Entry 610 पर ले ली। यह Premium हिस्सा था। Stop Loss रखा ही नहीं। Target भी तय नहीं था। फिर भाव 552 तक गिर गया। योजना नहीं थी, इसलिए निकलने का नियम भी नहीं था। घाटा बढ़ता गया।",
+   "visual": "Animated chart — hypothetical: bina plan ke trade, jaldbazi me Premium 600-620 me entry 610, no stop loss, price falls to 552"
+  },
+  {
+   "narration": "तीसरा scenario — plan है, पर शर्त पूरी नहीं। Chart पर देखिए। यह काल्पनिक chart है। Zone 460 से 470 के बीच तय था। भाव 478 के पास रुका रहा। Zone तक आया ही नहीं। Confirmation भी नहीं मिली। तो कोई trade नहीं हुआ। यह भी plan का हिस्सा है। शर्त पूरी न हो, तो trade छोड़ दीजिए। इंतज़ार भी एक फैसला है।",
+   "text": "तीसरा scenario — plan है, पर शर्त पूरी नहीं। Chart पर देखिए। यह काल्पनिक chart है। Zone 460 से 470 के बीच तय था। भाव 478 के पास रुका रहा। Zone तक आया ही नहीं। Confirmation भी नहीं मिली। तो कोई trade नहीं हुआ। यह भी plan का हिस्सा है। शर्त पूरी न हो, तो trade छोड़ दीजिए। इंतज़ार भी एक फैसला है।",
+   "visual": "Animated chart — hypothetical: plan hai par shart poori nahi, zone 460-470 tak price aaya hi nahi, no confirmation, no trade — intezaar bhi plan hai"
+  },
+  {
+   "narration": "अब trade से पहले की checklist याद रखिए। पहला सवाल — trend साफ़ है? दूसरा — grab हो चुका है? तीसरा — भाव सही zone में है, Premium में तो नहीं? चौथा — entry की confirmation मिली है? पाँचवाँ — Stop Loss और share की संख्या तय है? छठा — target और journal तैयार है? छहों सवाल का जवाब हाँ हो, तभी entry की सोचिए।",
+   "text": "अब trade से पहले की checklist याद रखिए। पहला सवाल — trend साफ़ है? दूसरा — grab हो चुका है? तीसरा — भाव सही zone में है, Premium में तो नहीं? चौथा — entry की confirmation मिली है? पाँचवाँ — Stop Loss और share की संख्या तय है? छठा — target और journal तैयार है? छहों सवाल का जवाब हाँ हो, तभी entry की सोचिए।",
+   "visual": "Text slide — trade se pehle ki checklist, 6 sawaal: trend, grab, zone/Premium check, confirmation, stop loss + share count, target + journal"
+  },
+  {
+   "narration": "अब तीन आम गलती समझिए। पहली गलती — plan बनाना, पर follow न करना। दूसरी गलती — बीच trade में Stop Loss या target बदल देना। तीसरी गलती — journal न लिखना। Journal न हो, तो गलती दोहराती है। Plan कागज़ पर हो, तभी मन शांत रहता है।",
+   "text": "अब तीन आम गलती समझिए। पहली गलती — plan बनाना, पर follow न करना। दूसरी गलती — बीच trade में Stop Loss या target बदल देना। तीसरी गलती — journal न लिखना। Journal न हो, तो गलती दोहराती है। Plan कागज़ पर हो, तभी मन शांत रहता है।",
+   "visual": "Text slide — three common mistakes: plan banana par follow na karna, beech trade me stop loss/target badalna, journal na likhna"
+  },
+  {
+   "narration": "अब एक काल्पनिक उदाहरण देखते हैं। यह Sarju Foods का काल्पनिक chart है। असली भाव नहीं है। पूंजी एक लाख रुपये है। एक प्रतिशत मतलब एक हज़ार रुपये। Trend ऊपर था। Grab में भाव 503 तक गया। तालाब 500 से 512 के बीच था। Zone 512 से 524 के बीच था। भाव Premium में नहीं था। Confirmation के बाद entry 520 मिली। Stop Loss 495 रखा, तालाब के पार। अंतर 25 अंक है। एक हज़ार बटा 25, बराबर 40 share। Target 570 तय था। लक्ष्य 50 अंक, जोखिम का दोगुना। Journal में entry, Stop Loss, target और share लिख लिए। इस काल्पनिक chart में भाव target तक गया। लाभ 40 गुणा 50, बराबर दो हज़ार रुपये। हर बार ऐसा नहीं होता।",
+   "text": "अब एक काल्पनिक उदाहरण देखते हैं। यह Sarju Foods का काल्पनिक chart है। असली भाव नहीं है। पूंजी एक लाख रुपये है। एक प्रतिशत मतलब एक हज़ार रुपये। Trend ऊपर था। Grab में भाव 503 तक गया। तालाब 500 से 512 के बीच था। Zone 512 से 524 के बीच था। भाव Premium में नहीं था। Confirmation के बाद entry 520 मिली। Stop Loss 495 रखा, तालाब के पार। अंतर 25 अंक है। एक हज़ार बटा 25, बराबर 40 share। Target 570 तय था। लक्ष्य 50 अंक, जोखिम का दोगुना। Journal में entry, Stop Loss, target और share लिख लिए। इस काल्पनिक chart में भाव target तक गया। लाभ 40 गुणा 50, बराबर दो हज़ार रुपये। हर बार ऐसा नहीं होता।",
+   "visual": "Animated chart — hypothetical Sarju Foods poora example shuru-se-ant: grab 503, pool 500-512, zone 512-524, entry 520, stop loss 495, antar 25, share 40, target 570, labh 2000 (1:2), journal entry shown"
+  },
+  {
+   "narration": "आज का सार याद रखिए। एक लाइन में core rule — योजना पहले, सौदा बाद में। Plan follow करना ही असली skill है।",
+   "text": "आज का सार याद रखिए। एक लाइन में core rule — योजना पहले, सौदा बाद में। Plan follow करना ही असली skill है।",
+   "visual": "Core Rule slide — large bold text: योजना पहले, सौदा बाद में — plan follow करना ही असली skill है"
+  },
+  {
+   "narration": "अब ज़रूरी चेतावनी सुनिए। यह video सिर्फ़ शिक्षा के लिए है। Trading में नुकसान का जोखिम होता है। कोई plan मुनाफ़े की guarantee नहीं देता। Plan सिर्फ़ फैसला साफ़ रखता है। और घाटा सीमा में रखता है। मुनाफ़े का वादा करने वालों पर भरोसा मत कीजिए। पहले paper trading से अभ्यास करें। पूरी समझ हो, तभी असली पैसा लगाएँ।",
+   "text": "अब ज़रूरी चेतावनी सुनिए। यह video सिर्फ़ शिक्षा के लिए है। Trading में नुकसान का जोखिम होता है। कोई plan मुनाफ़े की guarantee नहीं देता। Plan सिर्फ़ फैसला साफ़ रखता है। और घाटा सीमा में रखता है। मुनाफ़े का वादा करने वालों पर भरोसा मत कीजिए। पहले paper trading से अभ्यास करें। पूरी समझ हो, तभी असली पैसा लगाएँ।",
+   "visual": "Text slide — risk warning, five points"
+  },
+  {
+   "narration": "यह Advance Course का आख़िरी Path है। Foundation में हमने 12 lesson सीखे। Advance में Path 13 से 30 तक, कुल 18 Path सीखे। अब अभ्यास का समय है। पहले 100 paper trade कीजिए। हर trade का plan पहले लिखिए। हर trade journal में लिखिए। सौ trade पूरे हों, तभी अपनी विधि परखिए। जल्दबाज़ी मत कीजिए।",
+   "text": "यह Advance Course का आख़िरी Path है। Foundation में हमने 12 lesson सीखे। Advance में Path 13 से 30 तक, कुल 18 Path सीखे। अब अभ्यास का समय है। पहले 100 paper trade कीजिए। हर trade का plan पहले लिखिए। हर trade journal में लिखिए। सौ trade पूरे हों, तभी अपनी विधि परखिए। जल्दबाज़ी मत कीजिए।",
+   "visual": "Course samapan slide — Foundation 12 lesson + Advance Path 13-30 recap, ab 100 paper trade + journal ka abhyaas plan"
+  },
+  {
+   "narration": "आज हमने पूरा Trade Plan समझा। अगला Path नहीं है — course यहीं पूरा होता है। सारे Path playlist में क्रम से मिलेंगे। वीडियो अच्छा लगा हो, तो channel को subscribe कीजिए। साथ सीखने के लिए धन्यवाद। मिलते हैं किसी नए course में।",
+   "text": "आज हमने पूरा Trade Plan समझा। अगला Path नहीं है — course यहीं पूरा होता है। सारे Path playlist में क्रम से मिलेंगे। वीडियो अच्छा लगा हो, तो channel को subscribe कीजिए। साथ सीखने के लिए धन्यवाद। मिलते हैं किसी नए course में।",
+   "visual": "Closing slide — course samapan, agla Path nahi hai, playlist me saare Path kram se, subscribe aur dhanyavaad"
+  }
+ ],
+ "title": "Trading Advance Path 30 — पूरा Trade Plan"
+}
