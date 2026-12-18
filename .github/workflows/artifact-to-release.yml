@@ -1,0 +1,29 @@
+name: Artifact to Release
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        required: true
+        type: string
+      tag:
+        required: true
+        type: string
+permissions:
+  contents: write
+  actions: read
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: info-video
+          run-id: ${{ inputs.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: art
+      - run: |
+          find art -name final.mp4 -exec cp {} ./final.mp4 \;
+          ls -l final.mp4
+          gh release create "${{ inputs.tag }}" final.mp4 --repo "$GITHUB_REPOSITORY" --title "${{ inputs.tag }}" --notes "Current Affairs video" || gh release upload "${{ inputs.tag }}" final.mp4 --repo "$GITHUB_REPOSITORY" --clobber
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
