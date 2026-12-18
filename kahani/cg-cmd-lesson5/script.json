@@ -1,0 +1,85 @@
+{
+ "genre": "computer-course",
+ "scenes": [
+  {
+   "image": "Command Prompt window, Lesson 5 title",
+   "narration": "Namaskar doston. Computer Guruji ke CMD Full Course ke paanchve lesson me aapka swagat hai. Pichhle lesson me hum copy, ex copy aur robo copy seekhe the. Aaj hum file ke andar ka kaam seekhenge. File padhna, usme shabd khojna, line ginna aur line ko kram me lagana. Saare command screen par chalakar dekhenge."
+  },
+  {
+   "image": "Terminal type Notice.txt",
+   "narration": "Sabse pehle type command. Maan lijiye ek Notice dot txt file hai. Likhein, type, space, Notice dot txt. Enter dabayein. File ke andar ki saari line screen par aa gayin. Bina Notepad khole file padh lene ka ye sabse tez tareeka hai. Chhoti file ke liye type bilkul sahi hai."
+  },
+  {
+   "image": "Terminal type big file scroll problem",
+   "narration": "Lekin file badi ho to dikkat hai. Type chalate hi saari line ek saath nikal jayengi, aur upar wali line screen se gayab ho jayegi. Hazaar line wali file me aap kuch padh hi nahi payenge. Isi dikkat ka ilaaj hai agla command, more."
+  },
+  {
+   "image": "Terminal more Staff.txt page pause",
+   "narration": "Likhein, more, space, Staff dot txt. Enter dabayein. Screen ek page par ruk gayi, aur neeche likha hai, more, matlab aur hai. Space dabane se agla page aayega. Enter dabane se ek line aage badhegi. Aur beech me rukna ho to Q dabayein. Badi file aaram se padhne ka yahi tareeka hai."
+  },
+  {
+   "image": "Terminal find Patna Staff.txt",
+   "narration": "Ab file ke andar shabd khojna seekhte hain. Command hai find. Likhein, find, phir double quote me Patna, phir Staff dot txt. Enter dabayein. Sirf wahi line dikhengi jinme Patna shabd hai. Baaki line chhup jayengi. Badi list me ek shabd dhundhna ab second ka kaam hai."
+  },
+  {
+   "image": "Terminal find slash I patna",
+   "narration": "Ek savdhani dekhiye. Find bade aur chhote akshar ko alag samajhta hai. Patna bade P se likha ho aur file me chhota patna ho, to line nahi milegi. Iske liye slash I jod dein. Slash I ka matlab hai, bade chhote akshar ka farak mat karo. Ab dono tarah ki line mil jayengi."
+  },
+  {
+   "image": "Terminal find slash C Patna count",
+   "narration": "Sirf ginti chahiye, line nahi, to slash C jod dein. Likhein, find, slash C, quote me Patna, Staff dot txt. Screen par sirf ek number aayega, kitni line me Patna mila. Daftar me report ginne me ye bahut kaam aata hai, jaise kitne karmchari Patna se hain."
+  },
+  {
+   "image": "Terminal find slash N Patna line numbers",
+   "narration": "Line ka number bhi chahiye to slash N jod dein. Ab har mili hui line ke aage uska number dikhega. Isse pata chal jata hai ki shabd file me kahan kahan hai. Galti dhundhne aur jaanch karne me line number bahut madad karta hai."
+  },
+  {
+   "image": "Terminal findstr Patna Gaya Staff.txt",
+   "narration": "Find se aage ka command hai findstr. Isme ek saath kai shabd khoj sakte hain. Likhein, findstr, quote me Patna Gaya, Staff dot txt. Ab Patna wali line bhi aayegi aur Gaya wali bhi. Do shaharon ki list ek hi command me nikal gayi."
+  },
+  {
+   "image": "Terminal findstr slash I slash N",
+   "narration": "Findstr me bhi wahi option chalte hain. Slash I bade chhote akshar ka farak khatm karta hai. Slash N line number deta hai. Dono ek saath bhi laga sakte hain. Option jodne se command aur taakatwar ho jata hai, ye baat yaad rakhein."
+  },
+  {
+   "image": "Terminal sort Names.txt",
+   "narration": "Ab line ko kram me lagana seekhte hain. Command hai sort. Maan lijiye Names dot txt me naam ulte seedhe kram me hain. Likhein, sort, Names dot txt. Enter dabate hi saare naam A B C ke kram me aa gaye. Asli file waisi ki waisi hai, sirf screen par kram badla hai."
+  },
+  {
+   "image": "Terminal sort slash R reverse",
+   "narration": "Ulta kram chahiye, Z se A tak, to slash R jod dein. Likhein, sort, slash R, Names dot txt. Ab naam ulte kram me dikhenge. Slash R ka matlab hai reverse, matlab ulta. Chhota sa option, lekin kaam bada."
+  },
+  {
+   "image": "Terminal sort greater-than Sorted.txt",
+   "narration": "Kram me lagi list ko file me save karna ho to bada wala nishaan lagayein. Likhein, sort, Names dot txt, phir bada nishaan, phir Sorted dot txt. Screen par kuch nahi aayega, kyunki jawab seedha nayi file me chala gaya. Type karke jaanch lein, Sorted file me naam kram me hain."
+  },
+  {
+   "image": "Terminal echo append double greater",
+   "narration": "Ek nishaan aur do nishaan ka farak pakka yaad karein. Ek bada nishaan purani file mita kar nayi banata hai. Do bada nishaan purani file ke neeche jodta hai. Galti se ek nishaan lag gaya to purana saaman ud sakta hai. Isliye save karne se pehle hamesha soch kar nishaan chunein."
+  },
+  {
+   "image": "Terminal pipe dir pipe sort",
+   "narration": "Ab pipe ka kamaal dekhiye. Pipe woh khadi line wala nishaan hai. Ye ek command ka jawab dusre command ko de deta hai. Likhein, dir, phir pipe, phir sort. Folder ki list kram me lag kar dikhegi. Do command jud gaye, beech me koi file nahi bani."
+  },
+  {
+   "image": "Terminal type Staff pipe find Patna pipe sort",
+   "narration": "Pipe se lambe kaam bhi ek line me ho jate hain. Likhein, type Staff dot txt, pipe, find Patna, pipe, sort. Pehle file padhi gayi, phir Patna wali line chhanti gayin, phir woh kram me lag gayin. Teen kaam, ek hi command. Yahi CMD ki asal taakat hai."
+  },
+  {
+   "image": "Terminal fc Old.txt New.txt compare",
+   "narration": "Do file me farak dekhna ho to command hai F C. Likhein, F C, Old dot txt, New dot txt. Screen par woh line dikhengi jo dono me alag hain. Agar koi farak na ho to likha aayega, no differences. Notice ka purana aur naya roop milane me ye bahut kaam aata hai."
+  },
+  {
+   "image": "Terminal summary type more find findstr sort",
+   "narration": "Aaj ka saar yaad kar lein. Chhoti file padhne ke liye type. Badi file page page padhne ke liye more. Shabd khojne ke liye find, aur kai shabd ke liye findstr. Kram lagane ke liye sort. Jawab file me save karne ke liye bada nishaan, aur command jodne ke liye pipe."
+  },
+  {
+   "image": "Terminal practice Staff find sort",
+   "narration": "Ab aapka abhyaas. Ek Staff dot txt file banaiye, usme paanch chhah naam aur shahar likhiye. Pehle type se padhiye. Phir find se apna shahar khojiye. Aakhir me sort karke Sorted file me save kijiye. Khud chalakar dekhne se hi command pakka yaad hota hai."
+  },
+  {
+   "image": "Terminal next lesson attrib hide file",
+   "narration": "Agli baar hum file chhipana seekhenge. Attrib command se file gayab karna, wapas lana, aur pen drive virus se chhipi file nikalna. CMD Full Course ke saath jude rahiye, aur channel ko subscribe karna na bhoolein. Dhanyavaad."
+  }
+ ]
+}
