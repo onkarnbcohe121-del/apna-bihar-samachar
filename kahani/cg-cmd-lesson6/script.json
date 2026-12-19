@@ -1,0 +1,69 @@
+{
+ "genre": "computer-course",
+ "scenes": [
+  {
+   "image": "Pen drive files gayab hook, Lesson 6 title",
+   "narration": "Pen drive lagayi, aur saari file gayab. Sirf ek shortcut dikh raha hai. Kya file delete ho gayi? Nahi doston, file wahi hai, bas chhipa di gayi hai. Namaskar, Computer Guruji ke CMD Full Course ke chhathe lesson me swagat hai. Aaj hum attrib command seekhenge. File chhipana, wapas lana, aur pen drive virus se chhipi file nikalna."
+  },
+  {
+   "image": "attrib kya hai H R S A",
+   "narration": "Pehle samjhein attrib kya hai. Har file ke kuch nishaan hote hain, jinhe attribute kehte hain. H matlab Hidden, file chhipi hui. R matlab Read Only, file sirf padh sakte hain, badal nahi sakte. S matlab System, Windows ki khaas file. Aur A matlab Archive, backup ke liye taiyaar. Attrib command inhi nishaanon ko lagata aur hatata hai."
+  },
+  {
+   "image": "attrib Salary.xlsx dekhna",
+   "narration": "Pehle file ke nishaan dekhna seekhein. Likhein, attrib, space, Salary dot xlsx. Enter dabayein. Screen par A likha aaya, aur saath me file ka poora rasta. Matlab is file par sirf Archive nishaan hai. Na ye chhipi hai, na read only hai. Kisi bhi file ki haalat jaanchne ka ye pehla kadam hai."
+  },
+  {
+   "image": "attrib +h chhipana",
+   "narration": "Ab file chhipate hain. Likhein, attrib, space, plus H, space, Salary dot xlsx. Enter dabayein. Screen par kuch nahi aaya, matlab kaam ho gaya. Plus ka matlab hai nishaan lagao. Ab ye file aam taur par dikhegi nahi. Apni niji file ko aam nazar se door rakhne ka ye aasan tareeka hai."
+  },
+  {
+   "image": "dir gayab, dir /a",
+   "narration": "Jaanch karke dekhein. Likhein, dir. Enter dabayein. Salary wali file list me nahi hai, gayab ho gayi. Ab likhein, dir, space, slash A. Enter dabayein. File wapas dikhne lagi. Slash A ka matlab hai saari file dikhao, chhipi hui bhi. Yaad rakhein, chhipana matlab mitana nahi, file andar surakshit hai."
+  },
+  {
+   "image": "attrib -h wapas",
+   "narration": "Chhipi file ko hamesha ke liye wapas lane ke liye minus H lagayein. Likhein, attrib, space, minus H, space, Salary dot xlsx. Enter dabayein. Ab aam dir chalane par bhi file dikhegi. Plus se nishaan lagta hai, minus se hatta hai. Ye ek niyam yaad kar lein, poora attrib aasan ho jayega."
+  },
+  {
+   "image": "folder chhipana",
+   "narration": "File ki tarah poora folder bhi chhip sakta hai. Likhein, attrib, space, plus H, space, Personal. Enter dabayein. Personal folder gayab ho gaya. Dhyaan dein, folder ke andar ki file bhi saath me chhip jayengi. Wapas lane ke liye wahi command minus H ke saath chalani hogi. Apne niji folder ke liye ye bahut kaam ka hai."
+  },
+  {
+   "image": "super hidden +h +s",
+   "narration": "Ek kadam aur aage badhein. Kuch file itni chhipi hoti hain ki hidden file dikhane wali setting se bhi nahi dikhti. Uske liye H ke saath S bhi lagta hai. Likhein, attrib, plus H, plus S, Personal. Ab ye system file jaisi ban gayi. Aam aadmi ise dhundh hi nahi payega."
+  },
+  {
+   "image": "-s -h hatana",
+   "narration": "Super chhipi file wapas lane me kram ka dhyaan rakhein. Pehle S hatayein, phir H. Likhein, attrib, minus S, minus H, Personal. Enter dabayein. Folder wapas aa gaya. Agar sirf minus H chalaya, to system nishaan ki wajah se kaam ruk sakta hai. Isliye dono nishaan ek saath hatana hi sahi tareeka hai."
+  },
+  {
+   "image": "read only +r, del fail",
+   "narration": "Ab dusra nishaan, R matlab Read Only. Likhein, attrib, plus R, Notice dot docx. Ab ye file sirf padhi ja sakti hai, badli nahi ja sakti. Galti se delete karne ki koshish karein to computer rok dega, aur Access Denied likha aayega. Daftar ki pakki file ko galti se bigadne se bachane ka ye behtareen tareeka hai."
+  },
+  {
+   "image": "-r hatana",
+   "narration": "Jab file me badlav karna ho, to read only hatana padega. Likhein, attrib, minus R, Notice dot docx. Enter dabayein. Ab file aam file jaisi ho gayi, badlav bhi hoga aur delete bhi. Ek baat samajh lein, read only koi taala nahi hai. Ye sirf galti se hone wale badlav ko rokta hai."
+  },
+  {
+   "image": "pen drive virus kahani",
+   "narration": "Ab wohi asal dikkat, jisse humne shuruaat ki thi. Pen drive kisi dusre computer me lagi, aur wapas aane par saari file gayab, sirf shortcut bacha. Ye mashhoor shortcut virus ka kaam hai. Virus asli file par H, R aur S teeno nishaan laga deta hai. File delete nahi hoti, bas nazar se ojhal ho jati hai."
+  },
+  {
+   "image": "mashhoor command -h -r -s /s /d",
+   "narration": "Iska ilaaj ek hi mashhoor command hai. Pen drive wale drive me jaakar likhein, attrib, minus H, minus R, minus S, slash S, slash D, star dot star. Enter dabayein. Thodi der me saari file aur folder wapas aa jayenge. Slash S ka matlab hai andar ke saare folder me bhi kaam karo. Slash D ka matlab hai folder par bhi nishaan hatao."
+  },
+  {
+   "image": "savdhani shortcut antivirus",
+   "narration": "Teen savdhani pakki yaad rakhein. Pehli, ye command sahi drive me hi chalaye, galat drive me nahi. Dusri, file wapas aane ke baad woh nakli shortcut delete kar dein, use kholein bilkul nahi. Teesri, pen drive ko antivirus se jaanch lein, warna virus phir chhipa dega. Aur sabse badi baat, zaroori file ki ek copy hamesha dusri jagah rakhein."
+  },
+  {
+   "image": "saar aur abhyaas",
+   "narration": "Aaj ka saar yaad kar lein. Plus H se chhipao, minus H se wapas lao. Plus S se super chhipao, minus S minus H se nikalo. Plus R se read only lagao, minus R se hatao. Ab aapka abhyaas hai. Ek purani file par plus H lagakar dir aur dir slash A dono chalakar farak dekhein, phir minus H se wapas layein."
+  },
+  {
+   "image": "comment sawal, agla lesson disk",
+   "narration": "Comment me batayein, kya aapki pen drive ki file kabhi is tarah gayab hui hai? Aur kya woh wapas aayi? Agle lesson me hum disk ke command seekhenge. Chkdsk se disk ki jaanch, aur drive ka naam badalna. CMD Full Course ke saath jude rahiye, aur channel ko subscribe karna na bhoolein. Dhanyavaad."
+  }
+ ]
+}
