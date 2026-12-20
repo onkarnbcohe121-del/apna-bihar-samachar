@@ -1,0 +1,69 @@
+{
+ "genre": "computer-course",
+ "scenes": [
+  {
+   "image": "Disk slow hook, Lesson 7 title",
+   "narration": "Computer slow ho gaya, file khulne me der lag rahi hai, aur kabhi kabhi drive hi gayab dikhta hai. Kya disk kharab ho gayi? Ghabrayein mat. Namaskar, Computer Guruji ke CMD Full Course ke saatve lesson me swagat hai. Aaj hum disk ke command seekhenge. Disk ki jaanch, drive ka naam badalna, aur disk saaf karna, sab screen par chalta hua dikhega."
+  },
+  {
+   "image": "vol D: naam serial",
+   "narration": "Pehle drive ki pehchan jaanein. Likhein, vol, space, D, colon. Enter dabayein. Screen par drive ka naam aur serial number aaya. Volume ka matlab hai drive ka naam, jaise yahan DATA likha hai. Ye chhota command kisi bhi drive ko pehchanne ka pehla kadam hai, khaaskar jab kai pen drive lagi hon."
+  },
+  {
+   "image": "chkdsk D: jaanch",
+   "narration": "Ab aaj ka sabse bada command, chkdsk, matlab check disk. Likhein, chkdsk, space, D, colon. Enter dabayein. Computer disk ki file system jaanchna shuru kar dega. Dhyaan dein, bina slash F ke ye sirf jaanch karta hai, kuch badalta nahi. Isliye pehli baar hamesha aise hi chalana sabse surakshit hai."
+  },
+  {
+   "image": "chkdsk output padhna",
+   "narration": "Output ko padhna seekhein. Upar file system ka naam aata hai, jaise NTFS. Phir jaanch ke charan chalte hain. Aakhir me saaf likha aata hai, Windows ne file system jaanch liya, koi dikkat nahi mili. Agar galti mile, to woh bhi yahin likha aayega. Ghabrayein nahi, agla kadam usi ka ilaaj hai."
+  },
+  {
+   "image": "chkdsk /f fix, C par restart",
+   "narration": "Galti theek karne ke liye slash F lagta hai. Likhein, chkdsk, space, D, colon, space, slash F. Enter dabayein. Ab computer galtiyon ko sudhaarega. Ek khaas baat, C drive par ye turant nahi chalta, kyunki Windows wahi se chal raha hai. Computer restart par jaanch ka poochhega, wahan Y dabakar haan keh dein."
+  },
+  {
+   "image": "chkdsk /r bad sector",
+   "narration": "Agar disk se ajeeb awaaz aaye ya file baar baar atke, to slash R wala gehra test kaam aata hai. Likhein, chkdsk, space, D, colon, space, slash R. Ye kharab hisso, matlab bad sector, ko dhundhta hai aur padhne layak jaankari bachata hai. Isme samay zyada lagta hai, isliye ise khaali samay me chalaye."
+  },
+  {
+   "image": "label D: DATA naam badlo",
+   "narration": "Ab drive ka naam badalna seekhein. Likhein, label, space, D, colon, space, DATA. Enter dabayein. Screen par kuch nahi aaya, matlab naam badal gaya. Ab This PC me D drive ke saath DATA naam dikhega. Daftar me har drive ko kaam ke naam se rakhne se file dhundhna bahut aasan ho jata hai."
+  },
+  {
+   "image": "vol se verify",
+   "narration": "Naam badla ya nahi, jaanch lein. Likhein, vol, space, D, colon. Enter dabayein. Naya naam DATA saaf dikh raha hai. Ek aur tareeka hai, sirf label D colon likhne par computer khud naya naam poochhta hai. Naam chhota aur saaf rakhein, jaise DATA, BACKUP ya OFFICE, taaki pehchan me kabhi galti na ho."
+  },
+  {
+   "image": "format savdhani warning N",
+   "narration": "Ab sabse khatarnaak command, format. Ye drive ka saara data mita deta hai. Screen par hum sirf dikha rahe hain. Format likhne par computer chetaavni deta hai, aage badhne par saara data mit jayega. Hum yahan N dabakar ruk jayenge. Yaad rakhein, format se pehle drive ka akshar teen baar jaanchna hi asal samajhdari hai."
+  },
+  {
+   "image": "diskpart list disk exit",
+   "narration": "Diskpart disk ke hisse, matlab partition, banane aur mitane ka auzaar hai. Likhein, diskpart, phir list disk. Saari disk aur unka size dikh gaya. Hum sirf dekh rahe hain, kuch badal nahi rahe. Bahar aane ke liye exit likhein. Ek chetaavni pakki yaad rakhein, diskpart me clean command poori disk saaf kar deta hai, use kabhi galti se na chalaye."
+  },
+  {
+   "image": "defrag /A analysis",
+   "narration": "Samay ke saath file disk par bikhhar jati hain, aur computer slow padta hai. Defrag unhe jodkar rakhta hai. Pehle jaanch ke liye likhein, defrag, space, D, colon, space, slash A. Report batayegi ki defrag ki zaroorat hai ya nahi. Dhyaan dein, SSD wali disk par defrag ki zaroorat nahi hoti, wahan Windows khud dekhbhaal karta hai."
+  },
+  {
+   "image": "cleanmgr disk cleanup",
+   "narration": "Disk bhar jaye to cleanmgr kaam aata hai. Likhein, cleanmgr. Enter dabayein. Disk Cleanup ki khidki khul jayegi. Wahan asthaayi file, recycle bin aur purani update file saaf karke jagah khaali hoti hai. Jo cheez saaf karni hai, usi par nishaan lagaye. Ye daftar ke purane computer ko halka karne ka sabse aasan tareeka hai."
+  },
+  {
+   "image": "convert FAT32 to NTFS",
+   "narration": "Kuch pen drive purane FAT32 system par hoti hain, jinme chaar GB se badi file nahi jaati. Use bina format kiye NTFS me badalne ka command hai convert. Likhein, convert, space, D, colon, space, slash fs, colon, NTFS. Data aam taur par surakshit rehta hai, phir bhi pehle ek copy kahin aur rakhna hi sahi niyam hai."
+  },
+  {
+   "image": "savdhani saar backup",
+   "narration": "Aaj ki teen savdhani pakki yaad rakhein. Pehli, disk wala har command chalane se pehle drive ka akshar jaanch lein, C aur D me galti sabse bhaari padti hai. Dusri, format aur diskpart se pehle zaroori file ki copy dusri jagah rakhein. Teesri, jaanch hamesha pehle, ilaaj baad me. Yahi kram aapke data ko surakshit rakhega."
+  },
+  {
+   "image": "saar aur abhyaas",
+   "narration": "Aaj ka saar dohra lein. Vol se drive pehchano, chkdsk se jaancho, slash F se sudhaaro, label se naam badlo, defrag aur cleanmgr se disk halki rakho. Ab aapka abhyaas hai. Apne computer par vol C colon aur chkdsk D colon bina slash F ke chalakar output padhein, aur dekhein ki aapki disk kya kehti hai."
+  },
+  {
+   "image": "comment sawal agla lesson systeminfo",
+   "narration": "Comment me batayein, kya aapka computer bhi slow ho gaya hai, aur aapne kabhi chkdsk chalaya hai? Agle lesson me hum computer ki poori kundli nikaalna seekhenge, systeminfo command se. CMD Full Course ke saath jude rahiye, aur channel ko subscribe karna na bhoolein. Dhanyavaad."
+  }
+ ]
+}
