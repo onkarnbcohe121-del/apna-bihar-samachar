@@ -1,0 +1,8 @@
+card: 1029
+text: 1030
+proof: 1031
+proof: 1032
+proof: 1033
+proof: 1034
+proof: 1035
+proof: 1036
