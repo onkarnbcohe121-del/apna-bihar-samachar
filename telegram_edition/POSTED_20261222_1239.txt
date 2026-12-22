@@ -1,0 +1,14 @@
+card: 1045
+text: 1046
+proof_1: 1047
+proof_2: 1048
+proof_3: 1049
+proof_4: 1050
+proof_5: 1051
+
+
+
+
+
+
+
