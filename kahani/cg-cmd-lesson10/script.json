@@ -1,0 +1,71 @@
+{
+ "genre": "computer-course",
+ "scenes": [
+  {
+   "image": "taskkill hook Lesson 10 title",
+   "narration": "Program atak gaya, screen par kuch hil nahi raha, aur poora computer restart karne ka man nahi hai? Rukiye. CMD se sirf wahi atka program band ho sakta hai, baaki kaam chalta rahega. Aaj CMD Full Course ke tenth lesson me hum Program Control seekhenge, sab screen par chalta hua, asal output ke saath."
+  },
+  {
+   "image": "tasklist chalao",
+   "narration": "Pehle dekhein ki chal kya raha hai. Likhein, tasklist. Ek saath, bina space ke. Enter dabayein. Screen par chal rahe saare program ki list aa gayi. Task matlab kaam, aur list matlab suchi. Jo program screen par dikhai nahi deta, woh bhi peeche chal raha ho sakta hai, yahan sab dikhta hai."
+  },
+  {
+   "image": "tasklist PID Mem Usage columns",
+   "narration": "Har line me teen cheezein khaas hain. Image Name matlab program ka naam, jaise notepad dot exe. PID matlab Process ID, har program ka alag number, jaise roll number. Aur Mem Usage matlab woh program kitni memory kha raha hai. Computer slow ho to sabse zyada memory wala program yahin pakda jata hai."
+  },
+  {
+   "image": "tasklist fi notepad filter",
+   "narration": "List bahut lambi hai, sirf ek program dekhna hai. Likhein, tasklist, space, slash, f, i, space, double quote, imagename, barabar, notepad dot exe, double quote. Enter dabayein. Ab sirf Notepad ki line dikhi. Slash f i matlab filter, chhant kar sirf wahi dikhao jo chahiye. Bheed me apna program dhundhne ka yehi tareeka hai."
+  },
+  {
+   "image": "taskkill im notepad f",
+   "narration": "Ab atka program band karein. Likhein, taskkill, space, slash, i, m, space, notepad dot exe, space, slash, f. Enter dabayein. Sandesh aaya, SUCCESS, program band ho gaya. Slash i m matlab image name se pehchano, aur slash f matlab force, zabardasti band karo. Atka program khud band nahi hota, isliye force lagana padta hai."
+  },
+  {
+   "image": "taskkill savdhani save kaam",
+   "narration": "Ek badi savdhani. Force band karne par program save poochhega nahi, bina save kiya kaam ud jayega. Isliye taskkill sirf tab chalaye jab program sach me atak gaya ho aur aam tareeke se band na ho raha ho. Pehle band karne ki koshish karein, taskkill aakhri ilaaj hai, pehla nahi."
+  },
+  {
+   "image": "taskkill pid number se",
+   "narration": "Naam ki jagah number se bhi band kar sakte hain. Likhein, taskkill, space, slash, p, i, d, space, 4520, space, slash, f. Enter dabayein. Ye PID number wahi hai jo tasklist me dikha tha. Ek hi program ki kai khidkiyan khuli hon aur sirf ek band karni ho, to PID wala tareeka sahi hai."
+  },
+  {
+   "image": "start notepad kholo",
+   "narration": "Band karna seekha, ab kholna bhi seekhein. Likhein, start, space, notepad. Enter dabayein. Notepad khul gaya, aur CMD apni jagah khaali ho gaya, agle command ke liye taiyaar. Start matlab shuru karo. CMD band kiye bina koi bhi program yahan se khul sakta hai, daftar me ye roz kaam aata hai."
+  },
+  {
+   "image": "start calc start dot folder",
+   "narration": "Do aur kaam ke start dekhein. Start, space, calc likhne se Calculator khulta hai. Aur start, space, dot likhne se wahi folder khul jata hai jisme aap khade hain. Dot matlab yehi jagah. File dhundhne ke liye baar baar mouse ghumane ki jagah, ek command aur folder saamne."
+  },
+  {
+   "image": "start title wali khidki savdhani",
+   "narration": "Ek chhoti si baat start ke baare me. Agar program ke naam me space ho, jaise My Program, to pehle khaali double quote lagana padta hai, phir double quote me program ka naam. Warna CMD pehle hisse ko khidki ka title samajh leta hai. Ye chhoti galti naye seekhne walon ko bahut pareshan karti hai. Naam me space dikhe, to khaali quote pehle."
+  },
+  {
+   "image": "shutdown s t sixty",
+   "narration": "Ab computer band karne ka command. Likhein, shutdown, space, slash, s, space, slash, t, space, 60. Enter dabayein. Sandesh aayega ki computer sixty second me band hoga. Slash s matlab shutdown, band karo. Slash t matlab time, kitne second baad. Itni der me apna kaam save kar lein."
+  },
+  {
+   "image": "shutdown a rokna",
+   "narration": "Galti se shutdown chal gaya, ya man badal gaya? Ghabrayein nahi. Likhein, shutdown, space, slash, a. Enter dabayein. Sandesh aaya, shutdown ruk gaya. Slash a matlab abort, rok do. Ye command yaad rakhna sabse zaroori hai, kyunki band hone se pehle rokne ka yehi ek tareeka hai."
+  },
+  {
+   "image": "shutdown r restart",
+   "narration": "Restart karna ho to slash s ki jagah slash r lagaye. Likhein, shutdown, space, slash, r, space, slash, t, space, 60. Computer sixty second me restart hoga. Slash r matlab restart, band hokar khud dobara chalu. Update ke baad ya computer dheema padne par ye kaam aata hai. Rokna ho to wahi shutdown slash a."
+  },
+  {
+   "image": "shutdown savdhani doosre ka computer nahi",
+   "narration": "Shutdown par ek saaf savdhani. Ye command sirf apne computer par, apne kaam ke liye chalaye. Doosre ke computer ko band karna ya kisi ke kaam ke beech me band karna galat hai, uska bina save kiya kaam ud sakta hai. Pehle sab kaam save karein, phir hi shutdown chalaye."
+  },
+  {
+   "image": "branch diagram program control saar",
+   "narration": "Ab poora lesson ek tasveer me dekhein. Beech me hai Program Control. Pehli shakha tasklist, chal raha program dekho. Doosri PID, har program ka number. Teesri taskkill, atka program band karo. Chauthi start, CMD se program kholo. Aur paanchvi shutdown, samay dekar band karo, rokna ho to slash a. Screenshot le lein, yehi aaj ka saar hai."
+  },
+  {
+   "image": "comment sawal agla lesson user accounts",
+   "narration": "Comment me batayein, aapke computer me sabse zyada memory kaun sa program kha raha tha? Agle lesson me hum User Accounts seekhenge, net user se computer ke saare user dekhna. CMD Full Course ke saath jude rahiye. Dhanyavaad."
+  }
+ ],
+ "voice": "Leda",
+ "yt_title": "अटका Program बंद करो बिना Restart | tasklist, taskkill | CMD Course Lesson 10"
+}
