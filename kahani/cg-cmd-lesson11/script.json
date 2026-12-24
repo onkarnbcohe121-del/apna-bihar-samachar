@@ -1,0 +1,70 @@
+{
+ "genre": "computer-course",
+ "voice": "Leda",
+ "scenes": [
+  {
+   "image": "net user hook Lesson 11",
+   "narration": "Aapke computer me kaun kaun ghus sakta hai, kya aapko pata hai? Ek purana user account abhi bhi khula ho sakta hai, aur aapko khabar bhi nahi. Aaj CMD Full Course ke eleventh lesson me hum User Accounts seekhenge. Ek command se saare user dikhenge, naya user banana aur band karna bhi, sab screen par chalta hua."
+  },
+  {
+   "image": "net user list samjho",
+   "narration": "Pehle saare user dekhein. Likhein, net, space, user. Enter dabayein. Screen par is computer ke saare user account aa gaye. User matlab upyog karne wala, aur account matlab uska khaata. Administrator sabse bada malik hai, Computer aapka apna account hai, aur Guest matlab mehmaan ke liye khaata."
+  },
+  {
+   "image": "net user Computer detail",
+   "narration": "Kisi ek user ki poori jaankari chahiye to naam jod dein. Likhein, net, space, user, space, Computer. Enter dabayein. Account active hai ya nahi, password kab badla, aakhri baar kab login hua, sab dikh gaya. Daftar me kisi ka account jaanchna ho to yehi command kaam aata hai, bina settings khole."
+  },
+  {
+   "image": "whoami apna naam",
+   "narration": "Ab ye jaanein ki is samay aap khud kaun se user se baithe hain. Likhein, whoami. Ek shabd, bina space ke. Enter dabayein. Jawab aaya, computer-pc, backslash, computer. Pehla hissa computer ka naam hai, dusra aapka user naam. Who am I matlab, main kaun hoon. Shared computer par ye jaanch roz kaam aati hai."
+  },
+  {
+   "image": "Admin CMD jaruri",
+   "narration": "User banana ya band karna bade adhikar ka kaam hai, iske liye CMD ko Administrator ke roop me kholna padega. Start menu me CMD khojein, right click karein, aur Run as administrator chunein. Khidki ke title me Administrator likha dikhe to samjhein sahi khula hai. Bina iske aage ke command par Access is denied aayega."
+  },
+  {
+   "image": "net user naya add",
+   "narration": "Naya user banayein. Likhein, net, space, user, space, Ramesh, space, phir uska password, space, slash, add. Enter dabayein. Sandesh aaya, command poora ho gaya, Ramesh naam ka naya user ban gaya. Slash add matlab jodo. Ghar me bachche ya daftar me naye karmchari ke liye alag account banana yehi tareeka hai."
+  },
+  {
+   "image": "password savdhani",
+   "narration": "Ek badi savdhani password par. Upar wala password sirf misaal hai, asal me aisa aasan password kabhi mat rakhein. Password me bade chhote akshar, ank aur nishan milayein, aur kisi ko batayein nahi. Screen par type karte samay password dikhai deta hai, isliye peeche koi khada ho to ye kaam na karein."
+  },
+  {
+   "image": "net localgroup administrators",
+   "narration": "Ab dekhein ki malik wale samooh me kaun kaun hai. Likhein, net, space, localgroup, space, administrators. Enter dabayein. Is samooh ke sadasya computer par sab kuch kar sakte hain, program lagana, user banana, sab. Localgroup matlab isi computer ka samooh. Is suchi me anjaan naam dikhe to turant jaanch karein."
+  },
+  {
+   "image": "localgroup add Ramesh",
+   "narration": "Kisi ko malik banana ho to use is samooh me jodein. Likhein, net, space, localgroup, space, administrators, space, Ramesh, space, slash, add. Enter dabayein. Ab Ramesh bhi administrator ban gaya. Lekin ye adhikar soch samajh kar dein, kyunki administrator galti se ya jaan bujh kar poora computer badal sakta hai."
+  },
+  {
+   "image": "localgroup delete adhikar hatao",
+   "narration": "Adhikar wapas lena ho to slash delete lagayein. Likhein, net, space, localgroup, space, administrators, space, Ramesh, space, slash, delete. Enter dabayein. Ramesh ka malik adhikar gaya, lekin uska account aur file waise ke waise rahe. Kaam khatm hone par adhikar wapas lena hi suraksha ka sahi tareeka hai."
+  },
+  {
+   "image": "net user active no band",
+   "narration": "User ko mitaye bina band karna ho to account band karein. Likhein, net, space, user, space, Ramesh, space, slash, active, colon, no. Enter dabayein. Ab Ramesh login nahi kar payega, lekin uski file aur setting surakshit rahegi. Chhutti par gaye karmchari ka account aise hi band kiya jata hai."
+  },
+  {
+   "image": "net user active yes kholo",
+   "narration": "Wapas kholna ho to bas no ki jagah yes kar dein. Likhein, net, space, user, space, Ramesh, space, slash, active, colon, yes. Enter dabayein. Account phir chalu ho gaya. Band karna aur kholna, dono ek hi command se hota hai, sirf aakhri shabd badalta hai. Ye jodi yaad kar lein, daftar me bahut kaam aayegi."
+  },
+  {
+   "image": "password badlo",
+   "narration": "Password badalna ho to net user ke baad naam aur naya password likh dein, bina slash add ke. Likhein, net, space, user, space, Ramesh, space, naya password. Enter dabayein, password badal gaya. Koi apna password bhool jaye to administrator yehi karke naya password de deta hai. Ye kaam sirf apne computer par karein."
+  },
+  {
+   "image": "net user delete savdhani",
+   "narration": "User hamesha ke liye mitana ho to slash delete lagayein. Likhein, net, space, user, space, Ramesh, space, slash, delete. Enter dabayein, account mit gaya. Savdhani ye hai ki mitane se pehle us user ki zaroori file kahin aur rakh lein, aur ye kaam sirf apne computer par, poori jaankari ke saath karein."
+  },
+  {
+   "image": "branch diagram sar",
+   "narration": "Aaj ka saar ek nazar me dekh lein, screenshot ke liye taiyaar. Pehla, net user se saare user dekho. Dusra, naam jodkar ek user ki jaankari. Teesra, slash add se naya user. Chautha, localgroup se malik adhikar do ya lo. Paanchva, active no se band aur yes se chalu. Ye paanch point yaad rahe to user account ka poora kaam aapke haath me hai."
+  },
+  {
+   "image": "agle lesson network advance",
+   "narration": "Comment me batayein, aapke computer me kul kitne user account dikhe, aur koi anjaan naam to nahi mila. Agle lesson me hum Network Advance seekhenge, netstat se dekhenge ki computer kis kis se juda hai. CMD Full Course ki playlist me pichhle saare lesson milenge, kram se dekhein aur abhyaas apne hi computer par karein."
+  }
+ ]
+}
