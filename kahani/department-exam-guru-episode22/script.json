@@ -1,0 +1,71 @@
+{
+ "genre": "departmental-exam",
+ "title": "Refund कब मिलेगा? ब्याज 0.5% हर माह | आयकर विधि (Income Tax Law) Paper-I",
+ "voice": "Leda",
+ "scenes": [
+  {
+   "image": "scene01.png",
+   "narration": "Refund, यानी वापसी — ज़्यादा भरा कर वापस मिलना — कब बनता है और उस पर ब्याज कितना मिलता है? आज आयकर विधि, यानी Income Tax Law, Paper one में section two thirty-seven से two forty-five और interest की धारा two forty-four A पूरी तरह समझेंगे। Assessment year twenty twenty-six twenty-seven के नियम लागू रहेंगे।"
+  },
+  {
+   "image": "scene02.png",
+   "narration": "प्रतिदाय, यानी Refund section two thirty-seven में बनता है। यदि किसी व्यक्ति ने उस वर्ष के लिए देय कर से अधिक कर दिया है, तो वह अधिक राशि वापस पाने का हकदार है। TDS, advance tax या self assessment tax, किसी से भी अधिक भुगतान हुआ हो, refund बन सकता है।"
+  },
+  {
+   "image": "scene03.png",
+   "narration": "Section two thirty-eight बताता है कि refund किसे मिलेगा। सामान्यतः जिसने कर दिया, उसी को मिलेगा। किसी की मृत्यु हो जाए तो legal representative, यानी कानूनी प्रतिनिधि — वारिस या निष्पादक — दावा कर सकता है। आय किसी और की आय में जुड़ी हो तो refund उसी व्यक्ति को मिलेगा जिस पर कर लगा।"
+  },
+  {
+   "image": "scene04.png",
+   "narration": "Section two thirty-nine में refund का दावा return के माध्यम से होता है। आज की व्यवस्था में अलग दावा-पत्र नहीं, return भरना ही दावा है। Return समय पर भरिए और verify कीजिए, क्योंकि unverified return पर refund प्रक्रिया आगे नहीं बढ़ती। यही सबसे आम रुकावट है।"
+  },
+  {
+   "image": "scene05.png",
+   "narration": "Section two forty कहता है कि अपील, संशोधन या अन्य कार्यवाही से refund बन जाए तो अधिकारी स्वयं, बिना अलग दावे के, refund देगा। यानी CIT Appeals या Tribunal के आदेश से कर घटा, तो अधिकारी को आदेश का प्रभाव देकर refund जारी करना होगा, नया दावा नहीं माँगा जाएगा।"
+  },
+  {
+   "image": "scene06.png",
+   "narration": "Section two forty-one A में refund रोका जा सकता है। Return में refund का दावा हो और section one forty-three two का notice जारी हो चुका हो, तो राजस्व की सुरक्षा के लिए Principal Commissioner या Commissioner की पूर्व स्वीकृति से refund निर्धारण पूरा होने तक रोका जा सकता है।"
+  },
+  {
+   "image": "scene07.png",
+   "narration": "Section two forty-five में set off, यानी समायोजन होता है। एक वर्ष का refund दूसरे वर्ष की बकाया माँग से काटा जा सकता है, लेकिन पहले करदाता को लिखित सूचना, यानी intimation देना आवश्यक है। Portal पर pending demand देखकर ही refund की सही स्थिति समझ आएगी।"
+  },
+  {
+   "image": "scene08.png",
+   "narration": "अब ब्याज। Section two forty-four A में refund पर simple interest, यानी साधारण ब्याज zero point five percent प्रति माह या माह के भाग पर मिलता है। TDS, TCS या advance tax के refund में, return नियत तिथि तक भरा हो तो ब्याज assessment year की one April से refund मिलने तक मिलेगा।"
+  },
+  {
+   "image": "scene09.png",
+   "narration": "Return नियत तिथि के बाद भरा हो तो ब्याज one April से नहीं, return भरने की तिथि से मिलेगा। Self assessment tax के refund में ब्याज return भरने या कर भुगतान, जो बाद में हो, उस तिथि से मिलेगा। इसलिए return समय पर भरना ब्याज की दृष्टि से भी लाभदायक है।"
+  },
+  {
+   "image": "scene10.png",
+   "narration": "एक महत्वपूर्ण शर्त याद रखिए। TDS, advance tax या self assessment tax वाले refund में, यदि refund राशि निर्धारित कर के ten percent से कम है, तो ब्याज नहीं मिलेगा। अन्य मामलों में, जैसे माँग से अधिक भुगतान, ब्याज भुगतान तिथि से refund तक zero point five percent प्रति माह मिलेगा।"
+  },
+  {
+   "image": "scene11.png",
+   "narration": "उदाहरण देखिए। Advance tax और TDS मिलाकर one lakh rupees दिए, कर बना sixty thousand, refund forty thousand। Return नियत तिथि तक भरा और refund six months बाद मिला, तो ब्याज forty thousand का zero point five percent गुणा six, यानी one thousand two hundred rupees होगा।"
+  },
+  {
+   "image": "scene12.png",
+   "narration": "अपील आदि के आदेश से refund बने और अधिकारी समय पर प्रभाव न दे, तो section two forty-four A one A में अतिरिक्त ब्याज three percent प्रति वर्ष मिलेगा। यह अवधि section one fifty-three five की समय-सीमा, यानी आदेश मिलने वाले माह के अंत से three months, के बाद से गिनी जाएगी।"
+  },
+  {
+   "image": "scene13.png",
+   "narration": "ब्याज उस अवधि का नहीं मिलेगा जिसकी देरी करदाता के कारण हुई हो। Section two forty-four A two यही कहता है। दस्तावेज़ देर से देना या जवाब न देना ब्याज घटा सकता है। देरी किसके कारण हुई, इस पर विवाद हो तो Principal Commissioner या Commissioner का निर्णय अंतिम होगा।"
+  },
+  {
+   "image": "scene14.png",
+   "narration": "Refund न मिलने के आम कारण हैं, bank account pre-validate न होना, PAN और Aadhaar link न होना, return verify न होना, या नाम में अंतर। Refund failure हो जाए तो portal पर सही bank विवरण देकर refund reissue, यानी पुनः जारी करने का अनुरोध कीजिए।"
+  },
+  {
+   "image": "scene15.png",
+   "narration": "आम गलतियाँ हैं, refund को आय समझना, ब्याज हर हाल में मिलेगा यह मानना, और pending demand न देखना। याद रखिए, refund पर मिला ब्याज अन्य स्रोतों की आय है और कर योग्य है। अब जाँचिए, refund निर्धारित कर के ten percent से कम हो तो ब्याज मिलेगा? उत्तर है, नहीं मिलेगा।"
+  },
+  {
+   "image": "scene16.png",
+   "narration": "मुख्य बिंदु दोहराइए। Refund section two thirty-seven, रोक two forty-one A, समायोजन two forty-five और ब्याज two forty-four A में zero point five percent प्रति माह है। टिप्पणी में बताइए, आपके refund में सबसे बड़ी रुकावट कौन सी रही, bank validation या return verification?"
+  }
+ ]
+}
