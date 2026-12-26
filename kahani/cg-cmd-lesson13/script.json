@@ -1,0 +1,70 @@
+{
+ "genre": "computer-course",
+ "voice": "Leda",
+ "scenes": [
+  {
+   "image": "wifi hook Lesson 13",
+   "narration": "Wi-Fi ka password bhool gaye, lekin computer usi Wi-Fi se roz judta hai. Password computer ke andar save hai, aur CMD se dikh sakta hai. Aaj CMD Full Course ke thirteenth lesson me hum Wi-Fi Commands seekhenge. Save hue Wi-Fi ki suchi, signal ki taakat, sab screen par chalta hua dikhega."
+  },
+  {
+   "image": "netsh wlan matlab",
+   "narration": "Pehle command ko todkar samjhein. netsh matlab network ki setting wala auzaar. wlan matlab wireless network, yani bina taar wala Wi-Fi. show matlab dikhao. Teeno jodein to netsh wlan show, matlab Wi-Fi ki jaankari dikhao. Iske aage jo shabd jodeinge, wahi cheez screen par aayegi. Ye teen shabd har Wi-Fi command ki neev hain."
+  },
+  {
+   "image": "show profiles suchi",
+   "narration": "Save hue saare Wi-Fi dekhne ke liye likhein, netsh, space, wlan, space, show, space, profiles. Enter dabayein. User profiles ke neeche har save Wi-Fi ka naam aa gaya. Is naam ko SSID kehte hain, matlab Wi-Fi ka naam jo phone me dikhta hai. Daftar, ghar, jahan jahan computer juda, sab yahan save hai."
+  },
+  {
+   "image": "show profile detail",
+   "narration": "Kisi ek Wi-Fi ki poori jaankari dekhne ke liye likhein, netsh wlan show profile, space, phir naam. Enter dabayein. Yahan dikhta hai connection apne aap judta hai ya nahi, suraksha WPA2 hai, aur Security key Present matlab password save hai. WPA2 Wi-Fi ki suraksha ka majboot tareeka hai, purana WEP kamzor maana jaata hai."
+  },
+  {
+   "image": "key clear password",
+   "narration": "Ab apne save Wi-Fi ka password dekhna hai to usi command ke aakhir me jodein, key barabar clear. Enter dabayein. Key Content ke saamne password aa gaya. Dhyaan dein, ye sirf apne computer me save apne Wi-Fi ke liye hai. Password kisi ko bhejna ya screen par dikhana suraksha ke khilaf hai."
+  },
+  {
+   "image": "password bhool gaye upyog",
+   "narration": "Iska asli upyog tab hai jab naya phone ya laptop jodna ho aur password yaad na ho. Computer pehle se juda hai, to yahin se password nikaal kar naye upkaran me daal dein. Router ko reset karne ki zaroorat nahi, aur baaki upkaran bhi bane rehte hain. Daftar me ye chhoti jaankari bada samay bachati hai."
+  },
+  {
+   "image": "show interfaces haalat",
+   "narration": "Is samay Wi-Fi ki haalat dekhne ke liye likhein, netsh wlan show interfaces. Enter dabayein. State connected matlab judav chalu hai. SSID se pata chalta hai kis Wi-Fi se jude hain. Signal eighty-two percent hai, matlab sanket majboot hai. Receive aur Transmit rate data aane jaane ki raftaar batate hain."
+  },
+  {
+   "image": "signal kam ilaaj",
+   "narration": "Signal kam ho to internet dheere chalta hai, video ruk ruk kar chalta hai. Signal fifty percent se neeche ho to router ke paas baithna, beech ki deewaar kam karna, ya router unchi jagah rakhna kaam karta hai. Channel woh rasta hai jis par Wi-Fi chalta hai. Aas paas ke Wi-Fi usi channel par hon to bheed badhti hai."
+  },
+  {
+   "image": "show networks aaspaas",
+   "narration": "Aas paas kaun kaun se Wi-Fi dikh rahe hain, ye dekhne ke liye likhein, netsh wlan show networks. Enter dabayein. Har Wi-Fi ka naam, signal aur channel aa gaya. Isse pata chalta hai apna Wi-Fi sabse majboot hai ya padosi ka signal zyada aa raha hai. Daftar me sahi Wi-Fi chunne me ye kaam aata hai."
+  },
+  {
+   "image": "channel bheed",
+   "narration": "Upar dekhein, apna OfficeWiFi aur padosi ka Wi-Fi dono channel forty-four par hain, yahi bheed hai. Aisi haalat me router ki setting me jaakar channel badalna kaam karta hai. Channel badalna router se hota hai, CMD sirf bheed dikhata hai. Pehchan CMD se, ilaaj router se, ye baat yaad rakhein."
+  },
+  {
+   "image": "delete profile purana",
+   "narration": "Purana Wi-Fi jo ab kaam ka nahi, use suchi se hatana bhi seekhein. Likhein, netsh wlan delete profile, space, name barabar, phir purana naam. Enter dabayein. Profile deleted ka sandesh aayega. Isse computer us purane Wi-Fi se apne aap judne ki koshish nahi karega. Naam sahi likhein, galat naam hataya to phir password daalna padega."
+  },
+  {
+   "image": "wlanreport report",
+   "narration": "Wi-Fi baar baar kat raha ho to poori report banayein. Likhein, netsh wlan show wlanreport. Enter dabayein. Windows ek report file bana deta hai, jisme judav kab kata, kab juda, sab likha hota hai. Daftar me shikayat bhejni ho to ye report saboot ka kaam karti hai. Report ka rasta screen par hi dikh jaata hai."
+  },
+  {
+   "image": "savdhani sar",
+   "narration": "Savdhani ki baatein pakki rakhein. Password sirf apne computer ke save Wi-Fi ka dekhein, dusre ke computer par ye jaanch na karein. Password screenshot me ya chat me kabhi na bhejein. Public jagah ke khule Wi-Fi par bank ka kaam na karein. Apna Wi-Fi majboot password aur WPA2 suraksha par rakhein."
+  },
+  {
+   "image": "daftar jaanch kram wifi",
+   "narration": "Daftar me Wi-Fi ki shikayat aaye to jaanch ka kram yaad rakhein. Pehle show interfaces se signal dekhein. Phir show networks se channel ki bheed dekhein. Phir ping se judav jaanchein, jo hum pehle seekh chuke hain. Har kadam ek sawal ka jawab deta hai, aur dikkat bina andaze ke pakdi jaati hai."
+  },
+  {
+   "image": "branch diagram sar",
+   "narration": "Aaj ka saar ek nazar me dekh lein, screenshot ke liye taiyaar. Pehla, show profiles se save Wi-Fi ki suchi. Dusra, key clear se apna save password. Teesra, show interfaces se signal ki taakat. Chautha, show networks se channel ki bheed. Paanchva, delete profile aur wlanreport se safai aur report. Ye paanch point yaad rahe to Wi-Fi ki jaanch aapke haath me hai."
+  },
+  {
+   "image": "agle lesson services",
+   "narration": "Comment me batayein, aapke computer par kul kitne save Wi-Fi dikhe. Agle lesson me hum Services aur Marammat seekhenge, band padi service chalana aur kharab system file theek karna CMD se seekhenge. CMD Full Course ki playlist me pichhle saare lesson milenge, kram se dekhein aur abhyaas apne hi computer par karein."
+  }
+ ]
+}
