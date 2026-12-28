@@ -30,10 +30,10 @@ RATE = "+8%"                  # universal Swara setting (user, 10 Nov)
 PITCH = "-8Hz"                # universal Swara setting (user, 10 Nov)
 W, H = 1280, 720
 
-CHANNEL_NAME = "Apna Bihar Samachar Live"
-CHANNEL_URL = "https://www.youtube.com/@ApnaBiharSamacharLive"
+CHANNEL_NAME = "Pariksha Timeline"
+CHANNEL_URL = "https://www.youtube.com/@ParikshaTimeline"
 TELEGRAM_URL = "https://t.me/ApnaBiharSamachar"
-INSTAGRAM_URL = "https://www.instagram.com/apnabiharsamacharlive"
+INSTAGRAM_URL = "https://www.instagram.com/parikshatimeline"
 
 SCRIPT_ENV = os.environ.get("SCRIPT_FILE", "").strip()
 
@@ -212,10 +212,9 @@ def make_desc(script):
             f"Watch the full video for complete details in simple language.\n"
             f"\n"
             f"Channel: {CHANNEL_URL}\n"
-            f"Telegram: {TELEGRAM_URL}\n"
             f"Instagram: {INSTAGRAM_URL}\n"
             f"\n"
-            f"#ApnaBiharSamacharLive\n"
+            f"#ParikshaTimeline\n"
         )
     assert len(desc) < 5000, f"Description 5000 akshar se lambi hai ({len(desc)})"
     return desc
@@ -411,7 +410,7 @@ def scene_slide(scene, idx, total, script, photo=None):
 
     # Footer
     draw_mixed(d, 40, H - 44, CHANNEL_NAME, 22, True, GRAY)
-    mk = "@ApnaBiharSamacharLive"
+    mk = "@ParikshaTimeline"
     draw_mixed(d, W - 40 - text_w(d, mk, 22, True), H - 44, mk, 22, True, GRAY)
     return img
 
